@@ -23,18 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-9ccca715dbe6@calendar-sync.conwaypto.org
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=America/Chicago:20261126T160000
-DTEND;TZID=America/Chicago:20261126T170000
-SUMMARY:Lady Cats All Star Game (Braylin & Addy)
-CATEGORIES:ATHLETICS
-LOCATION:Greenbrier High School
-DESCRIPTION:Two Conway Lady Cats play in the All Star game at Greenbrier H
- igh School. Tickets available via GoFan\; live stream on Greenbrier's Hudl
-  Fan.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-f8745c812ccb@calendar-sync.conwaypto.org
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=America/Chicago:20261130T170000
@@ -373,7 +361,8 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly. Contact pagem@conwayschools.info with questions.
+ oaded to DragonFly before attending. Contact pagem@conwayschools.info with
+  questions.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -404,7 +393,8 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly. Contact pagem@conwayschools.info with questions.
+ oaded to DragonFly before attending. Contact pagem@conwayschools.info with
+  questions.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1670,5 +1660,35 @@ SUMMARY:Girls JV Basketball vs Bryant
 CATEGORIES:ATHLETICS
 LOCATION:Buzz Bolding Arena
 DESCRIPTION:Girls JV Basketball vs Bryant
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-0fad10fcdfeb@calendar-sync.conwaypto.org
+DTSTAMP:20270226T000000Z
+DTSTART;TZID=America/Chicago:20270226T000000
+DTEND;TZID=America/Chicago:20270226T030000
+SUMMARY:Girls Varsity Swim and Dive at State
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville
+DESCRIPTION:Girls Varsity Swim and Dive at State
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-1c5578c6c961@calendar-sync.conwaypto.org
+DTSTAMP:20270226T000000Z
+DTSTART;TZID=America/Chicago:20270226T000000
+DTEND;TZID=America/Chicago:20270226T030000
+SUMMARY:Boys Varsity Swim and Dive at State
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville
+DESCRIPTION:Boys Varsity Swim and Dive at State
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-f3a3c1fbbc4b@calendar-sync.conwaypto.org
+DTSTAMP:20270226T000000Z
+DTSTART;TZID=America/Chicago:20270226T163000
+DTEND;TZID=America/Chicago:20270226T193000
+SUMMARY:Girls Varsity Softball at Beebe Benefit Game
+CATEGORIES:ATHLETICS
+LOCATION:Beebe High School
+DESCRIPTION:Girls Varsity Softball at Beebe Benefit Game
 END:VEVENT
 END:VCALENDAR
