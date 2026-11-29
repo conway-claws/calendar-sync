@@ -50,9 +50,9 @@ DTSTART;TZID=America/Chicago:20261130T163000
 DTEND;TZID=America/Chicago:20261130T173000
 SUMMARY:ACT Prep Class - English and Reading
 CATEGORIES:ACADEMICS
-LOCATION:Room 114\, Mr. Johnson
-DESCRIPTION:ACT Prep Class focusing on English and Reading with Mr. Johnso
- n.
+LOCATION:Room 114\, Conway High School
+DESCRIPTION:ACT Prep Class with Mr. Johnson focusing on English and Readin
+ g.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-2ae92d29c996@calendar-sync.conwaypto.org
@@ -102,7 +102,8 @@ DTEND;VALUE=DATE:20261202
 SUMMARY:Angel Paws Spirit Week: Sock It to Me\, Santa!
 CATEGORIES:ACTIVITIES
 LOCATION:Conway High School
-DESCRIPTION:Wear crazy Christmas socks and bring hats and gloves.
+DESCRIPTION:Wear crazy Christmas socks and bring hats and gloves for donat
+ ion.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-7e98bbe4605d@calendar-sync.conwaypto.org
@@ -111,7 +112,7 @@ DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Young Democrats Meeting
 CATEGORIES:ACTIVITIES
-LOCATION:Room 263
+LOCATION:Room 263\, Conway High School
 DESCRIPTION:The Young Democrats will meet during 1st and 2nd lunches with 
  a guest speaker.
 END:VEVENT
@@ -134,7 +135,8 @@ DTEND;VALUE=DATE:20261203
 SUMMARY:Angel Paws Spirit Week: Have a "Blue" Christmas
 CATEGORIES:ACTIVITIES
 LOCATION:Conway High School
-DESCRIPTION:Wear Conway Blue and bring deodorant or face wash.
+DESCRIPTION:Wear Conway Blue and bring deodorant or face wash for donation
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-19dae3c61c96@calendar-sync.conwaypto.org
@@ -255,8 +257,8 @@ DTEND;VALUE=DATE:20261205
 SUMMARY:Angel Paws Spirit Week: Christmas with the Cats
 CATEGORIES:ACTIVITIES
 LOCATION:Conway High School
-DESCRIPTION:Wear your Caring Cat shirt and Santa hat\, bring gifts. Last d
- ay to pick up a paw.
+DESCRIPTION:Wear your Caring Cat shirt and Santa hat and bring gifts. Last
+  day to pick up a paw.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-b749dd950952@calendar-sync.conwaypto.org
@@ -265,9 +267,9 @@ DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Deadline: Free ACT Prep Day Registration Deadline
 CATEGORIES:ACADEMICS
-DESCRIPTION:Registration deadline for the free ACT Prep Day for CHS studen
- ts in grades 10-12. Limited to 50 students\; scan the QR code on the flyer
-  to register.
+DESCRIPTION:Deadline to register for the free ACT Prep Day for CHS student
+ s in grades 10-12. Scan the QR code on the flyer to register\; limited to 
+ 50 students.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-385dae6e649c@calendar-sync.conwaypto.org
@@ -439,23 +441,23 @@ UID:newsletter-beabf405ab3c@calendar-sync.conwaypto.org
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=America/Chicago:20261209T090000
 DTEND;TZID=America/Chicago:20261209T143000
-SUMMARY:FREE ACT Prep Day
+SUMMARY:Free ACT Prep Day
 CATEGORIES:ACADEMICS
 LOCATION:Arch Ford Education Service Cooperative\, Plumerville\, AR
-DESCRIPTION:Free ACT preparation provided by Cantrell & Waller Preparatory
-  Services for CHS students in grades 10-12. Transportation provided\; stud
- ents must bring their own lunch.
+DESCRIPTION:Free ACT preparation for grades 10-12 provided by Cantrell & W
+ aller Preparatory Services. Transportation provided\; students must bring 
+ their own lunch.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c4dc5bd3ee8b@calendar-sync.conwaypto.org
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Deadline: Last Day to Turn in Doctor's Notes for Exam Exemption
+SUMMARY:Deadline: Doctor's Notes for Exam Exemption
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Last day to turn in doctor's notes toward semester exam exempt
- ion status.
+DESCRIPTION:Last day to turn in doctor's notes toward exam exemption statu
+ s. Notes will be accepted for credit until 12/18.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-6dc2ef650520@calendar-sync.conwaypto.org
@@ -519,11 +521,11 @@ UID:newsletter-128e6ef1ec3b@calendar-sync.conwaypto.org
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: Key Club T-Shirt Drive Deadline
+SUMMARY:Deadline: Key Club T-Shirt Collection Deadline
 CATEGORIES:ACADEMICS
-LOCATION:Room 266 (Lancaster)
-DESCRIPTION:Last day to drop off old t-shirts for Key Club's project with 
- the Faulkner County Animal Shelter.
+LOCATION:Room 266 (Lancaster)\, Conway High School
+DESCRIPTION:Last day to drop off old t-shirts for the Key Club project wit
+ h the Faulkner County Animal Shelter.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-7fd7e8ff2518@calendar-sync.conwaypto.org
@@ -1880,7 +1882,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir tryouts\, all day.
+DESCRIPTION:All-day All-State Choir tryouts for CHS choir students.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-c66734cbe102@calendar-sync.conwaypto.org
@@ -2340,5 +2342,25 @@ SUMMARY:Girls Varsity Softball at Beebe Benefit Game
 CATEGORIES:ATHLETICS
 LOCATION:Beebe High School
 DESCRIPTION:Girls Varsity Softball at Beebe Benefit Game
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-107def489877@calendar-sync.conwaypto.org
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=America/Chicago:20270227T000000
+DTEND;TZID=America/Chicago:20270227T030000
+SUMMARY:Boys Varsity Swim and Dive at State
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville
+DESCRIPTION:Boys Varsity Swim and Dive at State
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-e9667e85f921@calendar-sync.conwaypto.org
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=America/Chicago:20270227T000000
+DTEND;TZID=America/Chicago:20270227T030000
+SUMMARY:Girls Varsity Swim and Dive at State
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville
+DESCRIPTION:Girls Varsity Swim and Dive at State
 END:VEVENT
 END:VCALENDAR

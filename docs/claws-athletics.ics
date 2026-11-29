@@ -1691,4 +1691,24 @@ CATEGORIES:ATHLETICS
 LOCATION:Beebe High School
 DESCRIPTION:Girls Varsity Softball at Beebe Benefit Game
 END:VEVENT
+BEGIN:VEVENT
+UID:athletics-107def489877@calendar-sync.conwaypto.org
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=America/Chicago:20270227T000000
+DTEND;TZID=America/Chicago:20270227T030000
+SUMMARY:Boys Varsity Swim and Dive at State
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville
+DESCRIPTION:Boys Varsity Swim and Dive at State
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-e9667e85f921@calendar-sync.conwaypto.org
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=America/Chicago:20270227T000000
+DTEND;TZID=America/Chicago:20270227T030000
+SUMMARY:Girls Varsity Swim and Dive at State
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville
+DESCRIPTION:Girls Varsity Swim and Dive at State
+END:VEVENT
 END:VCALENDAR
