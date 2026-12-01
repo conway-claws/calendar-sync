@@ -361,8 +361,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Contact pagem@conwayschools.info with
-  questions.
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -393,8 +392,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Contact pagem@conwayschools.info with
-  questions.
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1710,5 +1708,35 @@ SUMMARY:Girls Varsity Swim and Dive at State
 CATEGORIES:ATHLETICS
 LOCATION:Bentonville
 DESCRIPTION:Girls Varsity Swim and Dive at State
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-0faf6429a966@calendar-sync.conwaypto.org
+DTSTAMP:20270301T000000Z
+DTSTART;TZID=America/Chicago:20270301T190000
+DTEND;TZID=America/Chicago:20270301T220000
+SUMMARY:Girls Varsity Soccer vs Joe T. Robinson
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls Varsity Soccer vs Joe T. Robinson
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2f9dbc83a2da@calendar-sync.conwaypto.org
+DTSTAMP:20270301T000000Z
+DTSTART;TZID=America/Chicago:20270301T170000
+DTEND;TZID=America/Chicago:20270301T200000
+SUMMARY:Girls Varsity Softball at Sheridan
+CATEGORIES:ATHLETICS
+LOCATION:Sheridan High School
+DESCRIPTION:Girls Varsity Softball at Sheridan
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-91fd0cd34826@calendar-sync.conwaypto.org
+DTSTAMP:20270301T000000Z
+DTSTART;TZID=America/Chicago:20270301T173000
+DTEND;TZID=America/Chicago:20270301T203000
+SUMMARY:Boys Varsity Soccer vs Robinson JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Boys Varsity Soccer vs Robinson JVB/VB/VG
 END:VEVENT
 END:VCALENDAR

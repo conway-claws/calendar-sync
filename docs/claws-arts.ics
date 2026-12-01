@@ -47,10 +47,10 @@ DTEND;TZID=America/Chicago:20261204T200000
 SUMMARY:CHS Choir: Home for the Holidays
 CATEGORIES:ARTS
 LOCATION:Conway High School Cafeteria
-DESCRIPTION:2nd annual Home for the Holidays holiday concert featuring CHS
-  Choir performing traditional carols and contemporary seasonal favorites\,
-  with dessert hors d'oeuvres in a festive setting. Tickets available onlin
- e only through GoFan.
+DESCRIPTION:The CHS Choir presents its 2nd annual Home for the Holidays co
+ ncert\, featuring traditional carols and contemporary seasonal favorites i
+ n a vintage holiday setting\, with dessert hors d'oeuvres. Tickets availab
+ le online only through GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:feed-744ed7d5d147@calendar-sync.conwaypto.org
@@ -60,10 +60,10 @@ DTEND;TZID=America/Chicago:20261205T200000
 SUMMARY:CHS Choir: Home for the Holidays
 CATEGORIES:ARTS
 LOCATION:Conway High School Cafeteria
-DESCRIPTION:2nd annual Home for the Holidays holiday concert featuring CHS
-  Choir performing traditional carols and contemporary seasonal favorites\,
-  with dessert hors d'oeuvres in a festive setting. Tickets available onlin
- e only through GoFan.
+DESCRIPTION:Second night of the CHS Choir's 2nd annual Home for the Holida
+ ys concert\, featuring traditional carols and contemporary seasonal favori
+ tes with dessert hors d'oeuvres. Tickets available online only through GoF
+ an.
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-dc95329c608c@calendar-sync.conwaypto.org
@@ -169,7 +169,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-day All-State Choir tryouts for CHS choir students.
+DESCRIPTION:All-State Choir tryouts\, all day.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-c374efd4b992@calendar-sync.conwaypto.org
