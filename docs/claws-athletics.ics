@@ -23,56 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-f8745c812ccb@calendar-sync.conwaypto.org
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=America/Chicago:20261130T170000
-DTEND;TZID=America/Chicago:20261130T200000
-SUMMARY:Boys JV Wrestling at Challenge Matches
-CATEGORIES:ATHLETICS
-LOCATION:Searcy
-DESCRIPTION:Boys JV Wrestling at Challenge Matches
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-2ae92d29c996@calendar-sync.conwaypto.org
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=America/Chicago:20261201T170000
-DTEND;TZID=America/Chicago:20261201T200000
-SUMMARY:Girls Varsity Basketball vs Marion
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Girls Varsity Basketball vs Marion
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-2b5648138789@calendar-sync.conwaypto.org
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=America/Chicago:20261201T164500
-DTEND;TZID=America/Chicago:20261201T194500
-SUMMARY:Boys JV Basketball vs Fort Smith Southside
-CATEGORIES:ATHLETICS
-LOCATION:CHS PE Gym
-DESCRIPTION:Boys JV Basketball vs Fort Smith Southside
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-2de148724ef9@calendar-sync.conwaypto.org
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=America/Chicago:20261201T170000
-DTEND;TZID=America/Chicago:20261201T200000
-SUMMARY:Girls JV Basketball vs Marion
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Girls JV Basketball vs Marion
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-44af430d054d@calendar-sync.conwaypto.org
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=America/Chicago:20261201T193000
-DTEND;TZID=America/Chicago:20261201T223000
-SUMMARY:Boys Varsity Basketball vs Fort Smith Southside
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Boys Varsity Basketball vs Fort Smith Southside
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-80b5b6be48bf@calendar-sync.conwaypto.org
 DTSTAMP:20261203T000000Z
 DTSTART;TZID=America/Chicago:20261203T160000
@@ -1738,5 +1688,45 @@ SUMMARY:Boys Varsity Soccer vs Robinson JVB/VB/VG
 CATEGORIES:ATHLETICS
 LOCATION:John McConnell Stadium
 DESCRIPTION:Boys Varsity Soccer vs Robinson JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-358c8412473e@calendar-sync.conwaypto.org
+DTSTAMP:20270302T000000Z
+DTSTART;TZID=America/Chicago:20270302T190000
+DTEND;TZID=America/Chicago:20270302T220000
+SUMMARY:Girls Varsity Soccer vs Searcy Lions
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls Varsity Soccer vs Searcy Lions
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-56907b918c57@calendar-sync.conwaypto.org
+DTSTAMP:20270302T000000Z
+DTSTART;TZID=America/Chicago:20270302T170000
+DTEND;TZID=America/Chicago:20270302T200000
+SUMMARY:Boys JV Baseball vs Bryant
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys JV Baseball vs Bryant
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-5b4627e58a89@calendar-sync.conwaypto.org
+DTSTAMP:20270302T000000Z
+DTSTART;TZID=America/Chicago:20270302T173000
+DTEND;TZID=America/Chicago:20270302T203000
+SUMMARY:Boys Varsity Soccer vs Searcy JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Boys Varsity Soccer vs Searcy JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-b2dcf490bf6a@calendar-sync.conwaypto.org
+DTSTAMP:20270302T000000Z
+DTSTART;TZID=America/Chicago:20270302T170000
+DTEND;TZID=America/Chicago:20270302T200000
+SUMMARY:Boys Varsity Baseball vs Bryant
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys Varsity Baseball vs Bryant
 END:VEVENT
 END:VCALENDAR

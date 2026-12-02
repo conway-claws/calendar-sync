@@ -23,17 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:newsletter-223e2645d9a8@calendar-sync.conwaypto.org
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Angel Paws Spirit Week: Christmas Morning Monday
-CATEGORIES:ACTIVITIES
-LOCATION:Conway High School
-DESCRIPTION:Wear your comfy clothes and bring shampoo\, body wash\, or soa
- p for the Angel Paws donation drive.
-END:VEVENT
-BEGIN:VEVENT
 UID:newsletter-64592dc616a2@calendar-sync.conwaypto.org
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -63,8 +52,8 @@ DTEND;VALUE=DATE:20261203
 SUMMARY:Angel Paws Spirit Week: Have a "Blue" Christmas
 CATEGORIES:ACTIVITIES
 LOCATION:Conway High School
-DESCRIPTION:Wear Conway Blue and bring deodorant or face wash to donate fo
- r the Angel Paws drive.
+DESCRIPTION:Wear Conway Blue and bring deodorant or face wash for the Ange
+ l Paws donation drive.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a4c29c685c8a@calendar-sync.conwaypto.org
@@ -75,7 +64,7 @@ SUMMARY:Angel Paws Spirit Week: Ugly Sweater Party
 CATEGORIES:ACTIVITIES
 LOCATION:Conway High School
 DESCRIPTION:Wear your ugliest Christmas sweater and bring toothbrushes and
-  toothpaste to donate.
+  toothpaste for the Angel Paws donation drive.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-55fdda4c7ba7@calendar-sync.conwaypto.org
@@ -116,6 +105,33 @@ SUMMARY:Last required day for exempt students
 CATEGORIES:ACTIVITIES
 DESCRIPTION:<p><span>*Students will be notified each period by their teach
  er for exam exemption status.</span></p><p></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-3f53900bd3e6@calendar-sync.conwaypto.org
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: CATS in Community Food Drive Donation Deadline
+CATEGORIES:ACTIVITIES
+LOCATION:Conway High School and other drop-off locations (Kroger – Princ
+ e Street\, Walmart – Highway 65\, United Way – 1107 Main Street)
+DESCRIPTION:Last day to donate non-perishable food items for the CATS in C
+ ommunity Food Drive. Items collected include peanut butter\, canned tuna\,
+  soups\, mac and cheese\, pasta\, pasta sauce\, instant mashed potatoes\, 
+ ramen\, boxed meal kits\, canned vegetables and fruit\, applesauce\, crack
+ ers\, granola bars\, cereal\, and breakfast bars. All items must be sealed
+  and unexpired.
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-a4e15976f0af@calendar-sync.conwaypto.org
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=America/Chicago:20261218T100000
+DTEND;TZID=America/Chicago:20261218T120000
+SUMMARY:CATS in Community Food Distribution
+CATEGORIES:ACTIVITIES
+LOCATION:Conway High School Roundabout
+DESCRIPTION:Food distribution for school families in need of food and reso
+ urces over the December holiday break\, hosted by CATS in Community.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-345f1ec3c798@calendar-sync.conwaypto.org
