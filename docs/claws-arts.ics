@@ -44,26 +44,26 @@ UID:feed-d83ae6751a6b@calendar-sync.conwaypto.org
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=America/Chicago:20261204T190000
 DTEND;TZID=America/Chicago:20261204T200000
-SUMMARY:CHS Choir: Home for the Holidays
+SUMMARY:CHS Choir Presents: Home for the Holidays
 CATEGORIES:ARTS
 LOCATION:Conway High School Cafeteria
-DESCRIPTION:The 2nd annual Home for the Holidays concert featuring CHS Cho
- ir performing traditional carols and contemporary seasonal favorites in a 
- festive\, vintage holiday setting with dessert hors d'oeuvres. Tickets ava
- ilable online only through GoFan.
+DESCRIPTION:The CHS Choir's 2nd annual Home for the Holidays concert featu
+ ring traditional and contemporary holiday music in a festive\, vintage-dec
+ orated setting\, with dessert hors d'oeuvres served. Tickets available onl
+ ine only through GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:feed-744ed7d5d147@calendar-sync.conwaypto.org
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=America/Chicago:20261205T190000
 DTEND;TZID=America/Chicago:20261205T200000
-SUMMARY:CHS Choir: Home for the Holidays
+SUMMARY:CHS Choir Presents: Home for the Holidays
 CATEGORIES:ARTS
 LOCATION:Conway High School Cafeteria
-DESCRIPTION:The 2nd annual Home for the Holidays concert featuring CHS Cho
- ir performing traditional carols and contemporary seasonal favorites in a 
- festive\, vintage holiday setting with dessert hors d'oeuvres. Tickets ava
- ilable online only through GoFan.
+DESCRIPTION:The CHS Choir's 2nd annual Home for the Holidays concert featu
+ ring traditional and contemporary holiday music in a festive\, vintage-dec
+ orated setting\, with dessert hors d'oeuvres served. Tickets available onl
+ ine only through GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-dc95329c608c@calendar-sync.conwaypto.org
@@ -77,6 +77,18 @@ DESCRIPTION:The State Dance Championships were postponed due to nationwide
   travel issues and will now be held Dec. 5 at Alma High School. Tickets al
  ready purchased will be valid on the new date\; a full schedule will be re
  leased later.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-3d37ab16b0e7@calendar-sync.conwaypto.org
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261207T183000
+DTEND;TZID=America/Chicago:20261207T193000
+SUMMARY:CHS Band Concerts
+CATEGORIES:ARTS
+LOCATION:James H. Clark Auditorium
+DESCRIPTION:Conway High School Band Concerts\, featuring the Wind Symphony
+  performing John Mackey's "Sheltering Sky\," which the composer rehearsed 
+ with students during his UCA residency.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-e7a85b1f1531@calendar-sync.conwaypto.org
