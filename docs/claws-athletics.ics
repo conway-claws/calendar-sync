@@ -23,56 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-80b5b6be48bf@calendar-sync.conwaypto.org
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=America/Chicago:20261203T160000
-DTEND;TZID=America/Chicago:20261203T190000
-SUMMARY:Girls Varsity Bowling vs Vilonia
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Girls Varsity Bowling vs Vilonia
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-926440ecdd10@calendar-sync.conwaypto.org
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=America/Chicago:20261203T000000
-DTEND;TZID=America/Chicago:20261203T030000
-SUMMARY:Girls Varsity Swim and Dive at Bixby
-CATEGORIES:ATHLETICS
-LOCATION:Bixby High School
-DESCRIPTION:Girls Varsity Swim and Dive at Bixby
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-98eeddb699e8@calendar-sync.conwaypto.org
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=America/Chicago:20261203T000000
-DTEND;TZID=America/Chicago:20261203T030000
-SUMMARY:Boys Varsity Basketball at Sylvan Hills
-CATEGORIES:ATHLETICS
-LOCATION:Vilonia HS
-DESCRIPTION:Boys Varsity Basketball at Sylvan Hills
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-be35b88c2e43@calendar-sync.conwaypto.org
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=America/Chicago:20261203T160000
-DTEND;TZID=America/Chicago:20261203T190000
-SUMMARY:Boys Varsity Bowling vs Vilonia
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Boys Varsity Bowling vs Vilonia
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-c36ad742df6d@calendar-sync.conwaypto.org
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=America/Chicago:20261203T000000
-DTEND;TZID=America/Chicago:20261203T030000
-SUMMARY:Boys Varsity Swim and Dive at Bixby
-CATEGORIES:ATHLETICS
-LOCATION:Bixby High School
-DESCRIPTION:Boys Varsity Swim and Dive at Bixby
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-0345fe46c4e5@calendar-sync.conwaypto.org
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=America/Chicago:20261204T160000
@@ -173,6 +123,17 @@ LOCATION:Central Bowling Lanes
 DESCRIPTION:Girls Varsity Bowling at Benton
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-340726e64bf3@calendar-sync.conwaypto.org
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Senior Girls Track Meeting
+CATEGORIES:ATHLETICS
+LOCATION:Coach Frazier's classroom\, Room 363
+DESCRIPTION:Mandatory senior girls track meeting. Students needing a WIN P
+ ass should come by Coach Frazier's room beforehand.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-437f895e9ea1@calendar-sync.conwaypto.org
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=America/Chicago:20261209T183000
@@ -221,6 +182,17 @@ SUMMARY:Boys Varsity Swim and Dive vs Conway Meet
 CATEGORIES:ATHLETICS
 LOCATION:Hendrix Pool
 DESCRIPTION:Boys Varsity Swim and Dive vs Conway Meet
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-ac39213eeef1@calendar-sync.conwaypto.org
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Bowling vs. Vilonia Eagles
+CATEGORIES:ATHLETICS
+LOCATION:Conway Family Bowl
+DESCRIPTION:First bowling match of the season as the Wampus Cats take on t
+ he Vilonia Eagles. Come out and support your favorite bowler.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0d7bea834ef3@calendar-sync.conwaypto.org
@@ -273,6 +245,16 @@ LOCATION:Springdale High School
 DESCRIPTION:Girls Varsity Basketball at Springdale
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-30c6c0e48cc8@calendar-sync.conwaypto.org
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Footprints Floors Lady Cat Invitational
+CATEGORIES:ATHLETICS
+DESCRIPTION:Lady Cats compete in the Footprints Floors Lady Cat Invitation
+ al. Tickets available on GoFan.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-8617a1e96422@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=America/Chicago:20261212T160000
@@ -309,9 +291,9 @@ DTSTART;TZID=America/Chicago:20261214T160000
 DTEND;TZID=America/Chicago:20261214T173000
 SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
-LOCATION:Conway High School field
-DESCRIPTION:Student-athletes must have a physical uploaded to DragonFly be
- fore attending tryouts. Questions: pagem@conwayschools.info.
+LOCATION:Conway High School soccer field
+DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -340,9 +322,9 @@ DTSTART;TZID=America/Chicago:20261215T160000
 DTEND;TZID=America/Chicago:20261215T173000
 SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
-LOCATION:Conway High School field
-DESCRIPTION:Student-athletes must have a physical uploaded to DragonFly be
- fore attending tryouts. Questions: pagem@conwayschools.info.
+LOCATION:Conway High School soccer field
+DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1690,6 +1672,16 @@ LOCATION:John McConnell Stadium
 DESCRIPTION:Boys Varsity Soccer vs Robinson JVB/VB/VG
 END:VEVENT
 BEGIN:VEVENT
+UID:athletics-c9d1495a39a5@calendar-sync.conwaypto.org
+DTSTAMP:20270301T000000Z
+DTSTART;TZID=America/Chicago:20270301T160000
+DTEND;TZID=America/Chicago:20270301T190000
+SUMMARY:Boys JV Soccer vs Robinson JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Boys JV Soccer vs Robinson JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-358c8412473e@calendar-sync.conwaypto.org
 DTSTAMP:20270302T000000Z
 DTSTART;TZID=America/Chicago:20270302T190000
@@ -1698,6 +1690,16 @@ SUMMARY:Girls Varsity Soccer vs Searcy Lions
 CATEGORIES:ATHLETICS
 LOCATION:John McConnell Stadium
 DESCRIPTION:Girls Varsity Soccer vs Searcy Lions
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-384d81ea2a69@calendar-sync.conwaypto.org
+DTSTAMP:20270302T000000Z
+DTSTART;TZID=America/Chicago:20270302T160000
+DTEND;TZID=America/Chicago:20270302T190000
+SUMMARY:Boys JV Soccer vs Searcy JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Boys JV Soccer vs Searcy JVB/VB/VG
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-56907b918c57@calendar-sync.conwaypto.org
@@ -1728,5 +1730,45 @@ SUMMARY:Boys Varsity Baseball vs Bryant
 CATEGORIES:ATHLETICS
 LOCATION:Conway
 DESCRIPTION:Boys Varsity Baseball vs Bryant
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2f91db500d9b@calendar-sync.conwaypto.org
+DTSTAMP:20270304T000000Z
+DTSTART;TZID=America/Chicago:20270304T173000
+DTEND;TZID=America/Chicago:20270304T203000
+SUMMARY:Girls Varsity Soccer at Little Rock Central *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:Little Rock Central
+DESCRIPTION:Girls Varsity Soccer at Little Rock Central *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-5f54c4114194@calendar-sync.conwaypto.org
+DTSTAMP:20270304T000000Z
+DTSTART;TZID=America/Chicago:20270304T170000
+DTEND;TZID=America/Chicago:20270304T200000
+SUMMARY:Boys JV Baseball at Bryant
+CATEGORIES:ATHLETICS
+LOCATION:Bryant
+DESCRIPTION:Boys JV Baseball at Bryant
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-692a6dbae151@calendar-sync.conwaypto.org
+DTSTAMP:20270304T000000Z
+DTSTART;TZID=America/Chicago:20270304T170000
+DTEND;TZID=America/Chicago:20270304T200000
+SUMMARY:Boys Varsity Baseball at Bryant
+CATEGORIES:ATHLETICS
+LOCATION:Bryant
+DESCRIPTION:Boys Varsity Baseball at Bryant
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-a2085cd12149@calendar-sync.conwaypto.org
+DTSTAMP:20270304T000000Z
+DTSTART;TZID=America/Chicago:20270304T190000
+DTEND;TZID=America/Chicago:20270304T220000
+SUMMARY:Boys Varsity Soccer at Central VG/VB
+CATEGORIES:ATHLETICS
+LOCATION:Little Rock Central
+DESCRIPTION:Boys Varsity Soccer at Central VG/VB
 END:VEVENT
 END:VCALENDAR

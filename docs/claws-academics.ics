@@ -27,11 +27,12 @@ UID:newsletter-b749dd950952@calendar-sync.conwaypto.org
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Free ACT Prep Day Registration Deadline
+SUMMARY:Deadline: FREE ACT Prep Day Registration Deadline
 CATEGORIES:ACADEMICS
-DESCRIPTION:Last day for CHS students in grades 10-12 to register for the 
+DESCRIPTION:Deadline for CHS students in grades 10-12 to register for the 
  free ACT Prep Day. Scan the QR code on the flyer to register. Limited to 5
- 0 students\; selection based on ACT preparation needs.
+ 0 students\; selection is based on ACT preparation needs and registration 
+ does not guarantee a seat.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-f480f8db0a9b@calendar-sync.conwaypto.org
@@ -42,7 +43,9 @@ SUMMARY:Library Closed (Morning)
 CATEGORIES:ACADEMICS
 LOCATION:CHS Library
 DESCRIPTION:The library will be closed the morning of Friday\, December 4\
- , and should reopen no later than 6th period.
+ ; it should re-open no later than 6th period. Students with Chromebook iss
+ ues can get a pass from their teacher to visit the library during 3rd or 6
+ th period.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-4f0eb2fbbefc@calendar-sync.conwaypto.org
@@ -70,12 +73,12 @@ UID:newsletter-beabf405ab3c@calendar-sync.conwaypto.org
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=America/Chicago:20261209T090000
 DTEND;TZID=America/Chicago:20261209T143000
-SUMMARY:Free ACT Prep Day
+SUMMARY:FREE ACT Prep Day
 CATEGORIES:ACADEMICS
 LOCATION:Arch Ford Education Service Cooperative\, Plumerville\, AR
-DESCRIPTION:Free ACT preparation provided by Cantrell & Waller Preparatory
-  Services for grades 10-12. Transportation provided\; students must bring 
- their own lunch.
+DESCRIPTION:Free ACT preparation for CHS students in grades 10-12 provided
+  by Cantrell & Waller Preparatory Services. Transportation provided\; stud
+ ents must bring their own lunch.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c4dc5bd3ee8b@calendar-sync.conwaypto.org
@@ -85,8 +88,8 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Last Day to Turn in Doctor's Notes for Exam Exemption
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Final day to turn in doctor's notes toward exam exemption stat
- us. Notes will still be accepted for credit until 12/18.
+DESCRIPTION:Last day to turn in doctor's notes toward semester exam exempt
+ ion status. Notes will still be accepted for credit until 12/18.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-128e6ef1ec3b@calendar-sync.conwaypto.org
@@ -97,7 +100,8 @@ SUMMARY:Deadline: Key Club T-Shirt Collection Deadline
 CATEGORIES:ACADEMICS
 LOCATION:Room 266 (Lancaster)
 DESCRIPTION:Key Club is collecting old t-shirts for a project with the Fau
- lkner County Animal Shelter. Drop off old t-shirts in room 266 by Dec 10.
+ lkner County Animal Shelter. Drop off clean old t-shirts in room 266 by De
+ cember 10.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-64acd1399778@calendar-sync.conwaypto.org
@@ -142,11 +146,11 @@ UID:newsletter-de8a4d654c99@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Fall Semester Exams
+SUMMARY:Fall Semester Exams Day 1
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Semester exam day\; school will run a modified bell schedule (
- TBD).
+DESCRIPTION:Semester exam day\; a modified bell schedule will be used (TBD
+ ).
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-1698bb095b37@calendar-sync.conwaypto.org
@@ -161,11 +165,11 @@ UID:newsletter-5a6f5007818b@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Fall Semester Exams
+SUMMARY:Fall Semester Exams Day 2
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Semester exam day\; school will run a modified bell schedule (
- TBD).
+DESCRIPTION:Semester exam day\; a modified bell schedule will be used (TBD
+ ).
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-bc9027022add@calendar-sync.conwaypto.org

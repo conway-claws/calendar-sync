@@ -23,23 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:orchestra-19dae3c61c96@calendar-sync.conwaypto.org
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Chicago:20261202T154500
-DTEND;TZID=America/Chicago:20261202T173000
-SUMMARY:CHS Symphonic Orchestra Rehearsal
-CATEGORIES:ARTS
-LOCATION:CHS Large Ensemble Room
-END:VEVENT
-BEGIN:VEVENT
-UID:orchestra-e5f4b7d84aa1@calendar-sync.conwaypto.org
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:CHS trip deposit due ($150 non-refundable)
-CATEGORIES:ARTS
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-d83ae6751a6b@calendar-sync.conwaypto.org
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=America/Chicago:20261204T190000
@@ -86,9 +69,9 @@ DTEND;TZID=America/Chicago:20261207T193000
 SUMMARY:CHS Band Concerts
 CATEGORIES:ARTS
 LOCATION:James H. Clark Auditorium
-DESCRIPTION:Conway High School Band Concerts\, featuring the Wind Symphony
-  performing John Mackey's "Sheltering Sky\," which the composer rehearsed 
- with students during his UCA residency.
+DESCRIPTION:Conway High School Band Concerts featuring the Wind Symphony p
+ erforming John Mackey's "Sheltering Sky\," prepared with composer John Mac
+ key during his UCA residency.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-e7a85b1f1531@calendar-sync.conwaypto.org
@@ -215,5 +198,15 @@ DTSTART;TZID=America/Chicago:20270225T093000
 DTEND;TZID=America/Chicago:20270225T110000
 SUMMARY:Simon Recruiting Concert
 CATEGORIES:ARTS
+END:VEVENT
+BEGIN:VEVENT
+UID:orchestra-f1b25a76690e@calendar-sync.conwaypto.org
+DTSTAMP:20270304T000000Z
+DTSTART;TZID=America/Chicago:20270304T180000
+DTEND;TZID=America/Chicago:20270304T210000
+SUMMARY:Concert Assessment Preview Performances
+CATEGORIES:ARTS
+DESCRIPTION:5:30/6:00 pm CJHS 9th Grade\n6:15/6:45 pm CJHS 8th Grade\n7:00
+ /7:30 pm CHS Concert Orchestra\n7:45/8:15 pm CHS Chamber Orchestra
 END:VEVENT
 END:VCALENDAR
