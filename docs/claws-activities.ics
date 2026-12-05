@@ -23,17 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:newsletter-a4c29c685c8a@calendar-sync.conwaypto.org
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Angel Paws Spirit Week: Ugly Sweater Party
-CATEGORIES:ACTIVITIES
-LOCATION:Conway High School
-DESCRIPTION:Wear your ugliest Christmas sweater and bring toothbrushes and
-  toothpaste for the Angel Paws donation drive.
-END:VEVENT
-BEGIN:VEVENT
 UID:newsletter-55fdda4c7ba7@calendar-sync.conwaypto.org
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
@@ -52,9 +41,10 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:Club America Meeting
 CATEGORIES:ACTIVITIES
 LOCATION:Mr. S's classroom A104
-DESCRIPTION:Club America meets during WIN time to play Jeopardy with prize
- s. See Mrs. Rice (257)\, Mrs. Glover (364)\, Mrs. Imboden (109) or Mrs. Ha
- mmett (913) for a pass to give to your WIN teacher. Bring a friend.
+DESCRIPTION:Club America meets during WIN time in Room A104. Playing Jeopa
+ rdy with prizes. Get a pass from Mrs. Rice (257)\, Mrs. Glover (364)\, Mrs
+ . Imboden (109)\, or Mrs. Hammett (913) to give to your WIN teacher. Bring
+  a friend.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-7f3cb531ed6a@calendar-sync.conwaypto.org

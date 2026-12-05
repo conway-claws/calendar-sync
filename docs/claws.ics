@@ -23,37 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:newsletter-a4c29c685c8a@calendar-sync.conwaypto.org
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Angel Paws Spirit Week: Ugly Sweater Party
-CATEGORIES:ACTIVITIES
-LOCATION:Conway High School
-DESCRIPTION:Wear your ugliest Christmas sweater and bring toothbrushes and
-  toothpaste for the Angel Paws donation drive.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-0345fe46c4e5@calendar-sync.conwaypto.org
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=America/Chicago:20261204T160000
-DTEND;TZID=America/Chicago:20261204T190000
-SUMMARY:Girls Varsity Wrestling at Central Classic
-CATEGORIES:ATHLETICS
-LOCATION:Central High
-DESCRIPTION:Girls Varsity Wrestling at Central Classic
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-96bf86d6c274@calendar-sync.conwaypto.org
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=America/Chicago:20261204T183000
-DTEND;TZID=America/Chicago:20261204T213000
-SUMMARY:Girls Varsity Basketball at Duncanville\, TX
-CATEGORIES:ATHLETICS
-LOCATION:Texas High School
-DESCRIPTION:Girls Varsity Basketball at Duncanville\, TX
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-d83ae6751a6b@calendar-sync.conwaypto.org
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=America/Chicago:20261204T190000
@@ -146,6 +115,28 @@ DESCRIPTION:The CHS Choir's 2nd annual Home for the Holidays concert featu
  ine only through GoFan.
 END:VEVENT
 BEGIN:VEVENT
+UID:rss-161d75a2c342@calendar-sync.conwaypto.org
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=America/Chicago:20261205T183000
+DTEND;TZID=America/Chicago:20261205T193000
+SUMMARY:Lady Cats Basketball vs Duncanville\, TX (Red River Hoopfest)
+CATEGORIES:ATHLETICS
+LOCATION:Texas High School
+DESCRIPTION:Conway Lady Cats take on Duncanville\, TX High School at the R
+ ed River Hoopfest.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-2277c838467f@calendar-sync.conwaypto.org
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=America/Chicago:20261205T153000
+DTEND;TZID=America/Chicago:20261205T163000
+SUMMARY:Boys Basketball vs Muskogee\, OK (Red River Hoopfest)
+CATEGORIES:ATHLETICS
+LOCATION:Texas High School
+DESCRIPTION:Conway boys basketball plays Muskogee\, OK at the Red River Ho
+ opfest.
+END:VEVENT
+BEGIN:VEVENT
 UID:rss-dc95329c608c@calendar-sync.conwaypto.org
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205
@@ -176,9 +167,10 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:Club America Meeting
 CATEGORIES:ACTIVITIES
 LOCATION:Mr. S's classroom A104
-DESCRIPTION:Club America meets during WIN time to play Jeopardy with prize
- s. See Mrs. Rice (257)\, Mrs. Glover (364)\, Mrs. Imboden (109) or Mrs. Ha
- mmett (913) for a pass to give to your WIN teacher. Bring a friend.
+DESCRIPTION:Club America meets during WIN time in Room A104. Playing Jeopa
+ rdy with prizes. Get a pass from Mrs. Rice (257)\, Mrs. Glover (364)\, Mrs
+ . Imboden (109)\, or Mrs. Hammett (913) to give to your WIN teacher. Bring
+  a friend.
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-3d37ab16b0e7@calendar-sync.conwaypto.org
@@ -240,8 +232,8 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:Senior Girls Track Meeting
 CATEGORIES:ATHLETICS
 LOCATION:Coach Frazier's classroom\, Room 363
-DESCRIPTION:Mandatory senior girls track meeting. Students needing a WIN P
- ass should come by Coach Frazier's room beforehand.
+DESCRIPTION:Mandatory senior girls track meeting. If you need a WIN Pass\,
+  come by Coach Frazier's room beforehand.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-7f3cb531ed6a@calendar-sync.conwaypto.org
@@ -270,6 +262,16 @@ DTEND;TZID=America/Chicago:20261208T173000
 SUMMARY:CHS Symphonic Orchestra Rehearsal
 CATEGORIES:ARTS
 LOCATION:CHS Large Ensemble Room
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-f47c1c26f139@calendar-sync.conwaypto.org
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=America/Chicago:20261208T160000
+DTEND;TZID=America/Chicago:20261208T170000
+SUMMARY:Bowling at Central Lanes vs Benton
+CATEGORIES:ATHLETICS
+LOCATION:Central Lanes
+DESCRIPTION:Conway HS Bowling competes on the road against Benton.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-437f895e9ea1@calendar-sync.conwaypto.org
@@ -322,8 +324,8 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Last Day to Turn in Doctor's Notes for Exam Exemption
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Last day to turn in doctor's notes toward semester exam exempt
- ion status. Notes will still be accepted for credit until 12/18.
+DESCRIPTION:Final day to turn in doctor's notes toward exam exemption stat
+ us for fall semester exams.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-6dc2ef650520@calendar-sync.conwaypto.org
@@ -391,7 +393,7 @@ SUMMARY:Deadline: Key Club T-Shirt Collection Deadline
 CATEGORIES:ACADEMICS
 LOCATION:Room 266 (Lancaster)
 DESCRIPTION:Key Club is collecting old t-shirts for a project with the Fau
- lkner County Animal Shelter. Drop off clean old t-shirts in room 266 by De
+ lkner County Animal Shelter. Drop off clean old t-shirts in Room 266 by De
  cember 10.
 END:VEVENT
 BEGIN:VEVENT
@@ -527,6 +529,28 @@ LOCATION:Rogers HS
 DESCRIPTION:Boys Varsity Basketball at Rogers Arvest Hoopfest
 END:VEVENT
 BEGIN:VEVENT
+UID:rss-132b0cf86a07@calendar-sync.conwaypto.org
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PCSI Conway Invitational Wrestling
+CATEGORIES:ATHLETICS
+LOCATION:Buzz Bolding Arena
+DESCRIPTION:Conway Wrestling hosts the PCSI Conway Invitational. Tickets a
+ vailable on GoFan.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-648f338540ac@calendar-sync.conwaypto.org
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Footprints Floors Lady Cat Invitational
+CATEGORIES:ATHLETICS
+LOCATION:Buzz Bolding Arena
+DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
+ Invitational. Tickets on GoFan.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-7edcef5fd79b@calendar-sync.conwaypto.org
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=America/Chicago:20261214T170000
@@ -551,7 +575,7 @@ DTSTART;TZID=America/Chicago:20261214T160000
 DTEND;TZID=America/Chicago:20261214T173000
 SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
-LOCATION:Conway High School soccer field
+LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
  oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
@@ -588,11 +612,11 @@ UID:newsletter-de8a4d654c99@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Fall Semester Exams Day 1
+SUMMARY:Fall Semester Exams
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Semester exam day\; a modified bell schedule will be used (TBD
- ).
+DESCRIPTION:Semester exam day. A modified bell schedule will be used (TBD)
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-fa88d750d2a3@calendar-sync.conwaypto.org
@@ -601,7 +625,7 @@ DTSTART;TZID=America/Chicago:20261215T160000
 DTEND;TZID=America/Chicago:20261215T173000
 SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
-LOCATION:Conway High School soccer field
+LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
  oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
@@ -627,15 +651,28 @@ SUMMARY:Semester Test Exam Day (modified bell schedule- TBD)
 CATEGORIES:ACADEMICS
 END:VEVENT
 BEGIN:VEVENT
+UID:newsletter-3afa1155b9dc@calendar-sync.conwaypto.org
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Senior Transcript Request Deadline (Before Holiday Break
+ )
+CATEGORIES:ACADEMICS
+LOCATION:Counseling Center
+DESCRIPTION:Seniors needing a transcript mailed to a college prior to the 
+ Holiday break must submit requests to Mrs. Calvin in the counseling center
+  by December 16. Requests resume January 7.
+END:VEVENT
+BEGIN:VEVENT
 UID:newsletter-5a6f5007818b@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Fall Semester Exams Day 2
+SUMMARY:Fall Semester Exams
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Semester exam day\; a modified bell schedule will be used (TBD
- ).
+DESCRIPTION:Semester exam day. A modified bell schedule will be used (TBD)
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -757,11 +794,11 @@ UID:newsletter-850c4e16f1b2@calendar-sync.conwaypto.org
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Make-up Semester Exams / Final Day for Doctor's Notes for Credit
+SUMMARY:Deadline: Last Day to Turn in Doctor's Notes for Credit
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Make-up semester exams. Last day doctor's notes will be accept
- ed for credit.
+DESCRIPTION:Doctor's notes will be accepted for credit through December 18
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a31dc9932cb9@calendar-sync.conwaypto.org
@@ -1040,6 +1077,17 @@ SUMMARY:Boys Varsity Swim and Dive at Cabot
 CATEGORIES:ATHLETICS
 LOCATION:Cabot Veterans Park
 DESCRIPTION:Boys Varsity Swim and Dive at Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:newsletter-a0b747eda8c6@calendar-sync.conwaypto.org
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Transcript Requests Resume
+CATEGORIES:ACADEMICS
+LOCATION:Counseling Center
+DESCRIPTION:Transcript requests resume and will include first semester gra
+ des.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0e3604789356@calendar-sync.conwaypto.org
@@ -2412,5 +2460,45 @@ SUMMARY:Concert Assessment Preview Performances
 CATEGORIES:ARTS
 DESCRIPTION:5:30/6:00 pm CJHS 9th Grade\n6:15/6:45 pm CJHS 8th Grade\n7:00
  /7:30 pm CHS Concert Orchestra\n7:45/8:15 pm CHS Chamber Orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-3442f0f379c3@calendar-sync.conwaypto.org
+DTSTAMP:20270305T000000Z
+DTSTART;TZID=America/Chicago:20270305T104000
+DTEND;TZID=America/Chicago:20270305T134000
+SUMMARY:Girls Varsity Soccer at Bishop Kelley !NWA Invitational
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville West High School
+DESCRIPTION:Girls Varsity Soccer at Bishop Kelley !NWA Invitational
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-3c73665d033e@calendar-sync.conwaypto.org
+DTSTAMP:20270305T000000Z
+DTSTART;TZID=America/Chicago:20270305T172000
+DTEND;TZID=America/Chicago:20270305T202000
+SUMMARY:Girls Varsity Soccer at Bixby !NWA Invitational
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville West High School
+DESCRIPTION:Girls Varsity Soccer at Bixby !NWA Invitational
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-4d700dd70327@calendar-sync.conwaypto.org
+DTSTAMP:20270305T000000Z
+DTSTART;TZID=America/Chicago:20270305T080000
+DTEND;TZID=America/Chicago:20270305T110000
+SUMMARY:Boys Varsity Soccer at TBA VB
+CATEGORIES:ATHLETICS
+LOCATION:Metheny Field at Whitson Morgan Stadium
+DESCRIPTION:Boys Varsity Soccer at TBA VB
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-efbce30be645@calendar-sync.conwaypto.org
+DTSTAMP:20270305T000000Z
+DTSTART;TZID=America/Chicago:20270305T170000
+DTEND;TZID=America/Chicago:20270305T200000
+SUMMARY:Boys Freshman Baseball at Bryant
+CATEGORIES:ATHLETICS
+LOCATION:Bryant High School
+DESCRIPTION:Boys Freshman Baseball at Bryant
 END:VEVENT
 END:VCALENDAR
