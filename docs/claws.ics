@@ -23,85 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-d83ae6751a6b@calendar-sync.conwaypto.org
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=America/Chicago:20261204T190000
-DTEND;TZID=America/Chicago:20261204T200000
-SUMMARY:CHS Choir Presents: Home for the Holidays
-CATEGORIES:ARTS
-LOCATION:Conway High School Cafeteria
-DESCRIPTION:The CHS Choir's 2nd annual Home for the Holidays concert featu
- ring traditional and contemporary holiday music in a festive\, vintage-dec
- orated setting\, with dessert hors d'oeuvres served. Tickets available onl
- ine only through GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:newsletter-55fdda4c7ba7@calendar-sync.conwaypto.org
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Angel Paws Spirit Week: Christmas with the Cats
-CATEGORIES:ACTIVITIES
-LOCATION:Conway High School
-DESCRIPTION:Wear your Caring Cat shirt and Santa hat and bring gifts. Last
-  day to pick up a paw for the Angel Paws spirit week service drive.
-END:VEVENT
-BEGIN:VEVENT
-UID:newsletter-b749dd950952@calendar-sync.conwaypto.org
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: FREE ACT Prep Day Registration Deadline
-CATEGORIES:ACADEMICS
-DESCRIPTION:Deadline for CHS students in grades 10-12 to register for the 
- free ACT Prep Day. Scan the QR code on the flyer to register. Limited to 5
- 0 students\; selection is based on ACT preparation needs and registration 
- does not guarantee a seat.
-END:VEVENT
-BEGIN:VEVENT
-UID:newsletter-f480f8db0a9b@calendar-sync.conwaypto.org
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Library Closed (Morning)
-CATEGORIES:ACADEMICS
-LOCATION:CHS Library
-DESCRIPTION:The library will be closed the morning of Friday\, December 4\
- ; it should re-open no later than 6th period. Students with Chromebook iss
- ues can get a pass from their teacher to visit the library during 3rd or 6
- th period.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-385dae6e649c@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T153000
-DTEND;TZID=America/Chicago:20261205T183000
-SUMMARY:Girls Varsity Basketball at Muskogee\, OK
-CATEGORIES:ATHLETICS
-LOCATION:Texas High School
-DESCRIPTION:Girls Varsity Basketball at Muskogee\, OK
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-bdc30d88d225@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T000000
-DTEND;TZID=America/Chicago:20261205T030000
-SUMMARY:Girls Varsity Cheer at Lake Hamilton
-CATEGORIES:ATHLETICS
-LOCATION:Lake Hamilton
-DESCRIPTION:Girls Varsity Cheer at Lake Hamilton
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-fb58d24e89a4@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T160000
-DTEND;TZID=America/Chicago:20261205T190000
-SUMMARY:Boys Varsity Wrestling at Central Classic
-CATEGORIES:ATHLETICS
-LOCATION:Central High
-DESCRIPTION:Boys Varsity Wrestling at Central Classic
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-744ed7d5d147@calendar-sync.conwaypto.org
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=America/Chicago:20261205T190000
@@ -167,10 +88,9 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:Club America Meeting
 CATEGORIES:ACTIVITIES
 LOCATION:Mr. S's classroom A104
-DESCRIPTION:Club America meets during WIN time in Room A104. Playing Jeopa
- rdy with prizes. Get a pass from Mrs. Rice (257)\, Mrs. Glover (364)\, Mrs
- . Imboden (109)\, or Mrs. Hammett (913) to give to your WIN teacher. Bring
-  a friend.
+DESCRIPTION:Club America meets during WIN time to play Jeopardy with prize
+ s. Get a pass from Mrs. Rice (257)\, Mrs. Glover (364)\, Mrs. Imboden (109
+ ) or Mrs. Hammett (913) for your WIN teacher. Bring a friend.
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-3d37ab16b0e7@calendar-sync.conwaypto.org
@@ -232,8 +152,8 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:Senior Girls Track Meeting
 CATEGORIES:ATHLETICS
 LOCATION:Coach Frazier's classroom\, Room 363
-DESCRIPTION:Mandatory senior girls track meeting. If you need a WIN Pass\,
-  come by Coach Frazier's room beforehand.
+DESCRIPTION:Mandatory senior girls track meeting. Students needing a WIN P
+ ass should come by Coach Frazier's room beforehand.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-7f3cb531ed6a@calendar-sync.conwaypto.org
@@ -268,10 +188,11 @@ UID:rss-f47c1c26f139@calendar-sync.conwaypto.org
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=America/Chicago:20261208T160000
 DTEND;TZID=America/Chicago:20261208T170000
-SUMMARY:Bowling at Central Lanes vs Benton
+SUMMARY:Conway HS Bowling at Central Lanes vs. Benton
 CATEGORIES:ATHLETICS
 LOCATION:Central Lanes
-DESCRIPTION:Conway HS Bowling competes on the road against Benton.
+DESCRIPTION:Conway High School bowling team competes on the road against B
+ enton. Come out and support your favorite bowler!
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-437f895e9ea1@calendar-sync.conwaypto.org
@@ -321,7 +242,7 @@ UID:newsletter-c4dc5bd3ee8b@calendar-sync.conwaypto.org
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Deadline: Last Day to Turn in Doctor's Notes for Exam Exemption
+SUMMARY:Deadline: Last Day to Turn In Doctor's Notes for Exam Exemption
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
 DESCRIPTION:Final day to turn in doctor's notes toward exam exemption stat
@@ -393,8 +314,8 @@ SUMMARY:Deadline: Key Club T-Shirt Collection Deadline
 CATEGORIES:ACADEMICS
 LOCATION:Room 266 (Lancaster)
 DESCRIPTION:Key Club is collecting old t-shirts for a project with the Fau
- lkner County Animal Shelter. Drop off clean old t-shirts in Room 266 by De
- cember 10.
+ lkner County Animal Shelter. Drop off clean old t-shirts in room 266 by De
+ c 10.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-7fd7e8ff2518@calendar-sync.conwaypto.org
@@ -529,7 +450,7 @@ LOCATION:Rogers HS
 DESCRIPTION:Boys Varsity Basketball at Rogers Arvest Hoopfest
 END:VEVENT
 BEGIN:VEVENT
-UID:rss-132b0cf86a07@calendar-sync.conwaypto.org
+UID:feed-132b0cf86a07@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -549,6 +470,16 @@ CATEGORIES:ATHLETICS
 LOCATION:Buzz Bolding Arena
 DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
  Invitational. Tickets on GoFan.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-dbfdce9bbc6b@calendar-sync.conwaypto.org
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Footprints Floors Lady Cat Invitational
+CATEGORIES:ATHLETICS
+DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
+ Invitational. Tickets available on GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-7edcef5fd79b@calendar-sync.conwaypto.org
@@ -612,11 +543,11 @@ UID:newsletter-de8a4d654c99@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Fall Semester Exams
+SUMMARY:Fall Semester Exams - Day 1
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Semester exam day. A modified bell schedule will be used (TBD)
- .
+DESCRIPTION:Semester exam day\; school will run a modified bell schedule (
+ TBD).
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-fa88d750d2a3@calendar-sync.conwaypto.org
@@ -658,21 +589,21 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Senior Transcript Request Deadline (Before Holiday Break
  )
 CATEGORIES:ACADEMICS
-LOCATION:Counseling Center
-DESCRIPTION:Seniors needing a transcript mailed to a college prior to the 
- Holiday break must submit requests to Mrs. Calvin in the counseling center
-  by December 16. Requests resume January 7.
+LOCATION:CHS Counseling Center
+DESCRIPTION:Seniors needing a transcript mailed to a college before the ho
+ liday break must submit requests to Mrs. Calvin in the counseling center b
+ y this date.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-5a6f5007818b@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Fall Semester Exams
+SUMMARY:Fall Semester Exams - Day 2
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Semester exam day. A modified bell schedule will be used (TBD)
- .
+DESCRIPTION:Semester exam day\; school will run a modified bell schedule (
+ TBD).
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1085,7 +1016,7 @@ DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Transcript Requests Resume
 CATEGORIES:ACADEMICS
-LOCATION:Counseling Center
+LOCATION:CHS Counseling Center
 DESCRIPTION:Transcript requests resume and will include first semester gra
  des.
 END:VEVENT
@@ -2500,5 +2431,15 @@ SUMMARY:Boys Freshman Baseball at Bryant
 CATEGORIES:ATHLETICS
 LOCATION:Bryant High School
 DESCRIPTION:Boys Freshman Baseball at Bryant
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-fc19e78306cf@calendar-sync.conwaypto.org
+DTSTAMP:20270306T000000Z
+DTSTART;TZID=America/Chicago:20270306T160000
+DTEND;TZID=America/Chicago:20270306T190000
+SUMMARY:Girls Varsity Soccer at Broken Arrow !NWA Invitational
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville West High School
+DESCRIPTION:Girls Varsity Soccer at Broken Arrow !NWA Invitational
 END:VEVENT
 END:VCALENDAR

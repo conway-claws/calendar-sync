@@ -23,36 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-385dae6e649c@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T153000
-DTEND;TZID=America/Chicago:20261205T183000
-SUMMARY:Girls Varsity Basketball at Muskogee\, OK
-CATEGORIES:ATHLETICS
-LOCATION:Texas High School
-DESCRIPTION:Girls Varsity Basketball at Muskogee\, OK
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-bdc30d88d225@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T000000
-DTEND;TZID=America/Chicago:20261205T030000
-SUMMARY:Girls Varsity Cheer at Lake Hamilton
-CATEGORIES:ATHLETICS
-LOCATION:Lake Hamilton
-DESCRIPTION:Girls Varsity Cheer at Lake Hamilton
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-fb58d24e89a4@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T160000
-DTEND;TZID=America/Chicago:20261205T190000
-SUMMARY:Boys Varsity Wrestling at Central Classic
-CATEGORIES:ATHLETICS
-LOCATION:Central High
-DESCRIPTION:Boys Varsity Wrestling at Central Classic
-END:VEVENT
-BEGIN:VEVENT
 UID:rss-161d75a2c342@calendar-sync.conwaypto.org
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=America/Chicago:20261205T183000
@@ -132,18 +102,19 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:Senior Girls Track Meeting
 CATEGORIES:ATHLETICS
 LOCATION:Coach Frazier's classroom\, Room 363
-DESCRIPTION:Mandatory senior girls track meeting. If you need a WIN Pass\,
-  come by Coach Frazier's room beforehand.
+DESCRIPTION:Mandatory senior girls track meeting. Students needing a WIN P
+ ass should come by Coach Frazier's room beforehand.
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-f47c1c26f139@calendar-sync.conwaypto.org
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=America/Chicago:20261208T160000
 DTEND;TZID=America/Chicago:20261208T170000
-SUMMARY:Bowling at Central Lanes vs Benton
+SUMMARY:Conway HS Bowling at Central Lanes vs. Benton
 CATEGORIES:ATHLETICS
 LOCATION:Central Lanes
-DESCRIPTION:Conway HS Bowling competes on the road against Benton.
+DESCRIPTION:Conway High School bowling team competes on the road against B
+ enton. Come out and support your favorite bowler!
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-437f895e9ea1@calendar-sync.conwaypto.org
@@ -287,7 +258,7 @@ LOCATION:Rogers HS
 DESCRIPTION:Boys Varsity Basketball at Rogers Arvest Hoopfest
 END:VEVENT
 BEGIN:VEVENT
-UID:rss-132b0cf86a07@calendar-sync.conwaypto.org
+UID:feed-132b0cf86a07@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -307,6 +278,16 @@ CATEGORIES:ATHLETICS
 LOCATION:Buzz Bolding Arena
 DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
  Invitational. Tickets on GoFan.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-dbfdce9bbc6b@calendar-sync.conwaypto.org
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Footprints Floors Lady Cat Invitational
+CATEGORIES:ATHLETICS
+DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
+ Invitational. Tickets available on GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-7edcef5fd79b@calendar-sync.conwaypto.org
@@ -1844,5 +1825,15 @@ SUMMARY:Boys Freshman Baseball at Bryant
 CATEGORIES:ATHLETICS
 LOCATION:Bryant High School
 DESCRIPTION:Boys Freshman Baseball at Bryant
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-fc19e78306cf@calendar-sync.conwaypto.org
+DTSTAMP:20270306T000000Z
+DTSTART;TZID=America/Chicago:20270306T160000
+DTEND;TZID=America/Chicago:20270306T190000
+SUMMARY:Girls Varsity Soccer at Broken Arrow !NWA Invitational
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville West High School
+DESCRIPTION:Girls Varsity Soccer at Broken Arrow !NWA Invitational
 END:VEVENT
 END:VCALENDAR

@@ -23,19 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-d83ae6751a6b@calendar-sync.conwaypto.org
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=America/Chicago:20261204T190000
-DTEND;TZID=America/Chicago:20261204T200000
-SUMMARY:CHS Choir Presents: Home for the Holidays
-CATEGORIES:ARTS
-LOCATION:Conway High School Cafeteria
-DESCRIPTION:The CHS Choir's 2nd annual Home for the Holidays concert featu
- ring traditional and contemporary holiday music in a festive\, vintage-dec
- orated setting\, with dessert hors d'oeuvres served. Tickets available onl
- ine only through GoFan.
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-744ed7d5d147@calendar-sync.conwaypto.org
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=America/Chicago:20261205T190000
