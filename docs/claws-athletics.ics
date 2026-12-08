@@ -23,28 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rss-161d75a2c342@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T183000
-DTEND;TZID=America/Chicago:20261205T193000
-SUMMARY:Lady Cats Basketball vs Duncanville\, TX (Red River Hoopfest)
-CATEGORIES:ATHLETICS
-LOCATION:Texas High School
-DESCRIPTION:Conway Lady Cats take on Duncanville\, TX High School at the R
- ed River Hoopfest.
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-2277c838467f@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T153000
-DTEND;TZID=America/Chicago:20261205T163000
-SUMMARY:Boys Basketball vs Muskogee\, OK (Red River Hoopfest)
-CATEGORIES:ATHLETICS
-LOCATION:Texas High School
-DESCRIPTION:Conway boys basketball plays Muskogee\, OK at the Red River Ho
- opfest.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-027f37acf49b@calendar-sync.conwaypto.org
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261207T170000
@@ -102,8 +80,19 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:Senior Girls Track Meeting
 CATEGORIES:ATHLETICS
 LOCATION:Coach Frazier's classroom\, Room 363
-DESCRIPTION:Mandatory senior girls track meeting. Students needing a WIN P
- ass should come by Coach Frazier's room beforehand.
+DESCRIPTION:Mandatory meeting for senior girls track. If you need a WIN Pa
+ ss\, come by Coach Frazier's room beforehand.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-d3acd88800ea@calendar-sync.conwaypto.org
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=America/Chicago:20261208T153000
+DTEND;TZID=America/Chicago:20261208T163000
+SUMMARY:Basketball vs. Muskogee\, OK – Red River Hoopfest
+CATEGORIES:ATHLETICS
+LOCATION:Texas High School
+DESCRIPTION:Conway basketball plays Muskogee\, OK at the Red River Hoopfes
+ t at Texas High School.
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-f47c1c26f139@calendar-sync.conwaypto.org
@@ -113,8 +102,8 @@ DTEND;TZID=America/Chicago:20261208T170000
 SUMMARY:Conway HS Bowling at Central Lanes vs. Benton
 CATEGORIES:ATHLETICS
 LOCATION:Central Lanes
-DESCRIPTION:Conway High School bowling team competes on the road against B
- enton. Come out and support your favorite bowler!
+DESCRIPTION:Conway High School bowling travels to Central Lanes to compete
+  against Benton. Come out and support your favorite bowler.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-437f895e9ea1@calendar-sync.conwaypto.org
@@ -308,7 +297,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -331,6 +320,16 @@ LOCATION:Maumelle HS
 DESCRIPTION:Boys Varsity Basketball at Maumelle
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-530e1fd7467c@calendar-sync.conwaypto.org
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Footprints Floors Lady Cat Invitational
+CATEGORIES:ATHLETICS
+DESCRIPTION:Come cheer on the Lady Cats wrestlers at the Footprints Floors
+  Lady Cat Invitational. Tickets on GoFan.
+END:VEVENT
+BEGIN:VEVENT
 UID:newsletter-fa88d750d2a3@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=America/Chicago:20261215T160000
@@ -339,7 +338,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1835,5 +1834,15 @@ SUMMARY:Girls Varsity Soccer at Broken Arrow !NWA Invitational
 CATEGORIES:ATHLETICS
 LOCATION:Bentonville West High School
 DESCRIPTION:Girls Varsity Soccer at Broken Arrow !NWA Invitational
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2b060b6b94a0@calendar-sync.conwaypto.org
+DTSTAMP:20270308T000000Z
+DTSTART;TZID=America/Chicago:20270308T170000
+DTEND;TZID=America/Chicago:20270308T200000
+SUMMARY:Girls Varsity Softball at Russellville
+CATEGORIES:ATHLETICS
+LOCATION:Russellville High School
+DESCRIPTION:Girls Varsity Softball at Russellville
 END:VEVENT
 END:VCALENDAR

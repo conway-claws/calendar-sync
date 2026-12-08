@@ -23,32 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-744ed7d5d147@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T190000
-DTEND;TZID=America/Chicago:20261205T200000
-SUMMARY:CHS Choir Presents: Home for the Holidays
-CATEGORIES:ARTS
-LOCATION:Conway High School Cafeteria
-DESCRIPTION:The CHS Choir's 2nd annual Home for the Holidays concert featu
- ring traditional and contemporary holiday music in a festive\, vintage-dec
- orated setting\, with dessert hors d'oeuvres served. Tickets available onl
- ine only through GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-dc95329c608c@calendar-sync.conwaypto.org
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:2026 State Dance Championships (Postponed Date)
-CATEGORIES:ARTS
-LOCATION:Alma High School
-DESCRIPTION:The State Dance Championships were postponed due to nationwide
-  travel issues and will now be held Dec. 5 at Alma High School. Tickets al
- ready purchased will be valid on the new date\; a full schedule will be re
- leased later.
-END:VEVENT
-BEGIN:VEVENT
 UID:rss-3d37ab16b0e7@calendar-sync.conwaypto.org
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261207T183000
