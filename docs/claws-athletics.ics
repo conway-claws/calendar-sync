@@ -23,16 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-027f37acf49b@calendar-sync.conwaypto.org
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=America/Chicago:20261207T170000
-DTEND;TZID=America/Chicago:20261207T200000
-SUMMARY:Boys JV Wrestling at Challenge Matches
-CATEGORIES:ATHLETICS
-LOCATION:Unknown
-DESCRIPTION:Boys JV Wrestling at Challenge Matches
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-64df162cb0f3@calendar-sync.conwaypto.org
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=America/Chicago:20261208T180000
@@ -73,26 +63,36 @@ LOCATION:Central Bowling Lanes
 DESCRIPTION:Girls Varsity Bowling at Benton
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-04ff4af47506@calendar-sync.conwaypto.org
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=America/Chicago:20261208T183000
+DTEND;TZID=America/Chicago:20261208T193000
+SUMMARY:Lady Cats Basketball vs. Duncanville\, TX — Red River Hoopfest
+CATEGORIES:ATHLETICS
+LOCATION:Texas High School
+DESCRIPTION:Lady Cats travel to Texas to face Duncanville High School at t
+ he Red River Hoopfest.
+END:VEVENT
+BEGIN:VEVENT
 UID:feed-340726e64bf3@calendar-sync.conwaypto.org
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Senior Girls Track Meeting
+SUMMARY:Sr Girls Track Meeting
 CATEGORIES:ATHLETICS
 LOCATION:Coach Frazier's classroom\, Room 363
-DESCRIPTION:Mandatory meeting for senior girls track. If you need a WIN Pa
- ss\, come by Coach Frazier's room beforehand.
+DESCRIPTION:Mandatory senior girls track meeting. If you need a WIN Pass\,
+  come by Coach Frazier's room beforehand.
 END:VEVENT
 BEGIN:VEVENT
-UID:rss-d3acd88800ea@calendar-sync.conwaypto.org
+UID:feed-e275664980d4@calendar-sync.conwaypto.org
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=America/Chicago:20261208T153000
 DTEND;TZID=America/Chicago:20261208T163000
-SUMMARY:Basketball vs. Muskogee\, OK – Red River Hoopfest
+SUMMARY:Boys Basketball vs. Muskogee\, OK — Red River Hoopfest
 CATEGORIES:ATHLETICS
 LOCATION:Texas High School
-DESCRIPTION:Conway basketball plays Muskogee\, OK at the Red River Hoopfes
- t at Texas High School.
+DESCRIPTION:Wampus Cats play Muskogee\, OK at the Red River Hoopfest.
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-f47c1c26f139@calendar-sync.conwaypto.org
@@ -251,7 +251,7 @@ UID:feed-132b0cf86a07@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:PCSI Conway Invitational Wrestling
+SUMMARY:PCSI Conway Invitational (Wrestling)
 CATEGORIES:ATHLETICS
 LOCATION:Buzz Bolding Arena
 DESCRIPTION:Conway Wrestling hosts the PCSI Conway Invitational. Tickets a
@@ -326,8 +326,8 @@ DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Footprints Floors Lady Cat Invitational
 CATEGORIES:ATHLETICS
-DESCRIPTION:Come cheer on the Lady Cats wrestlers at the Footprints Floors
-  Lady Cat Invitational. Tickets on GoFan.
+DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
+ Invitational. Tickets available on GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-fa88d750d2a3@calendar-sync.conwaypto.org
