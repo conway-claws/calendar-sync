@@ -23,35 +23,29 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:newsletter-4f9948b15bcb@calendar-sync.conwaypto.org
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Club America Meeting
+UID:feed-d15522da316e@calendar-sync.conwaypto.org
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Chicago:20261210T080000
+DTEND;TZID=America/Chicago:20261210T113000
+SUMMARY:JROTC Black Hawk Helicopter Event
 CATEGORIES:ACTIVITIES
-LOCATION:Mr. S's classroom A104
-DESCRIPTION:Club America meets during WIN time to play Jeopardy with prize
- s. Get a pass from Mrs. Rice (257)\, Mrs. Glover (364)\, Mrs. Imboden (109
- ) or Mrs. Hammett (913) for your WIN teacher. Bring a friend.
+LOCATION:Conway High School front lawn
+DESCRIPTION:CHS will host Black Hawk helicopters on the front lawn as part
+  of a JROTC-sponsored event for students. The front drive will be closed t
+ o all traffic during the event.
 END:VEVENT
 BEGIN:VEVENT
-UID:ical-7f3cb531ed6a@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T180000
-DTEND;TZID=America/Chicago:20261208T200000
-SUMMARY:School Board Meeting
+UID:feed-ca80d527c061@calendar-sync.conwaypto.org
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:2nd Annual Free Haircut & Hair Event
 CATEGORIES:ACTIVITIES
-LOCATION:2220 Prince St\, Conway\, AR 72034\, USA
-DESCRIPTION:<p>School Board Information:Â <a rel="noopener noreferrer no
- follow" href="https://www.google.com/url?q=https://www.conwayschools.org/p
- age/schoolboard&amp\;sa=D&amp\;source=calendar&amp\;ust=1780949634467718&a
- mp\;usg=AOvVaw2KYqvaUrOPVDGxI8H6-YJd" target="_blank">https://www.conwaysc
- hools.org/page/schoolboard</a></p><p>View School Board meetings live at:Â
-  <a rel="noopener noreferrer nofollow" href="https://www.google.com/url?q
- =https://www.youtube.com/@conwaypublicschoolssocialm3021/featured&amp\;sa=
- D&amp\;source=calendar&amp\;ust=1780949634467718&amp\;usg=AOvVaw1qpIkKauOZ
- vayLVaiLfr6u" target="_blank">https://www.youtube.com/@conwaypublicschools
- socialm3021/featured</a></p>
+LOCATION:Conway High School
+DESCRIPTION:Barbers from Picture Perfect return to provide FREE haircuts f
+ or students\, with a stylist on-site offering edge touch-ups and trims. Mo
+ rning event\; spots are limited and registration is first-come\, first-ser
+ ved via the sign-up form.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-50729dc05a3a@calendar-sync.conwaypto.org
@@ -123,6 +117,25 @@ DESCRIPTION:<p>School Board Information:Â <a rel="noopener noreferrer no
  =https://www.youtube.com/@conwaypublicschoolssocialm3021/featured&amp\;sa=
  D&amp\;source=calendar&amp\;ust=1780949659984440&amp\;usg=AOvVaw1lmv1JTBuy
  odVln-5azBuc" target="_blank">https://www.youtube.com/@conwaypublicschools
+ socialm3021/featured</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:ical-71e5f64ec9af@calendar-sync.conwaypto.org
+DTSTAMP:20270309T000000Z
+DTSTART;TZID=America/Chicago:20270309T180000
+DTEND;TZID=America/Chicago:20270309T200000
+SUMMARY:School Board Meeting
+CATEGORIES:ACTIVITIES
+LOCATION:2220 Prince St\, Conway\, AR 72034\, USA
+DESCRIPTION:<p>School Board Information:Â <a rel="noopener noreferrer no
+ follow" href="https://www.google.com/url?q=https://www.conwayschools.org/p
+ age/schoolboard&amp\;sa=D&amp\;source=calendar&amp\;ust=1780949687937443&a
+ mp\;usg=AOvVaw3-IdBayhRgaJ76RBlBcMks" target="_blank">https://www.conwaysc
+ hools.org/page/schoolboard</a></p><p>View School Board meetings live at:Â
+  <a rel="noopener noreferrer nofollow" href="https://www.google.com/url?q
+ =https://www.youtube.com/@conwaypublicschoolssocialm3021/featured&amp\;sa=
+ D&amp\;source=calendar&amp\;ust=1780949687937443&amp\;usg=AOvVaw1mKarwUol0
+ 8JCZVxZKq0zZ" target="_blank">https://www.youtube.com/@conwaypublicschools
  socialm3021/featured</a></p>
 END:VEVENT
 END:VCALENDAR

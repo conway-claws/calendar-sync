@@ -23,89 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-64df162cb0f3@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T180000
-DTEND;TZID=America/Chicago:20261208T210000
-SUMMARY:Boys Varsity Basketball vs Bentonville
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Boys Varsity Basketball vs Bentonville
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-99faf54cc4ee@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T033000
-DTEND;TZID=America/Chicago:20261208T063000
-SUMMARY:Boys Varsity Bowling at Benton
-CATEGORIES:ATHLETICS
-LOCATION:Central Bowling Lanes
-DESCRIPTION:Boys Varsity Bowling at Benton
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-b156dac290e3@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T170000
-DTEND;TZID=America/Chicago:20261208T200000
-SUMMARY:Boys JV Basketball vs Bentonville
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Boys JV Basketball vs Bentonville
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-bed6870b9528@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T153000
-DTEND;TZID=America/Chicago:20261208T183000
-SUMMARY:Girls Varsity Bowling at Benton
-CATEGORIES:ATHLETICS
-LOCATION:Central Bowling Lanes
-DESCRIPTION:Girls Varsity Bowling at Benton
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-04ff4af47506@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T183000
-DTEND;TZID=America/Chicago:20261208T193000
-SUMMARY:Lady Cats Basketball vs. Duncanville\, TX — Red River Hoopfest
-CATEGORIES:ATHLETICS
-LOCATION:Texas High School
-DESCRIPTION:Lady Cats travel to Texas to face Duncanville High School at t
- he Red River Hoopfest.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-340726e64bf3@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Sr Girls Track Meeting
-CATEGORIES:ATHLETICS
-LOCATION:Coach Frazier's classroom\, Room 363
-DESCRIPTION:Mandatory senior girls track meeting. If you need a WIN Pass\,
-  come by Coach Frazier's room beforehand.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-e275664980d4@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T153000
-DTEND;TZID=America/Chicago:20261208T163000
-SUMMARY:Boys Basketball vs. Muskogee\, OK — Red River Hoopfest
-CATEGORIES:ATHLETICS
-LOCATION:Texas High School
-DESCRIPTION:Wampus Cats play Muskogee\, OK at the Red River Hoopfest.
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-f47c1c26f139@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T160000
-DTEND;TZID=America/Chicago:20261208T170000
-SUMMARY:Conway HS Bowling at Central Lanes vs. Benton
-CATEGORIES:ATHLETICS
-LOCATION:Central Lanes
-DESCRIPTION:Conway High School bowling travels to Central Lanes to compete
-  against Benton. Come out and support your favorite bowler.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-437f895e9ea1@calendar-sync.conwaypto.org
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=America/Chicago:20261209T183000
@@ -251,7 +168,7 @@ UID:feed-132b0cf86a07@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:PCSI Conway Invitational (Wrestling)
+SUMMARY:PCSI Conway Invitational Wrestling
 CATEGORIES:ATHLETICS
 LOCATION:Buzz Bolding Arena
 DESCRIPTION:Conway Wrestling hosts the PCSI Conway Invitational. Tickets a
@@ -295,9 +212,9 @@ DTSTART;TZID=America/Chicago:20261214T160000
 DTEND;TZID=America/Chicago:20261214T173000
 SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
-LOCATION:Conway High School field
-DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
+LOCATION:High School field
+DESCRIPTION:Student-athletes must have a physical uploaded to DragonFly be
+ fore attending tryouts. Questions: pagem@conwayschools.info
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -336,9 +253,9 @@ DTSTART;TZID=America/Chicago:20261215T160000
 DTEND;TZID=America/Chicago:20261215T173000
 SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
-LOCATION:Conway High School field
-DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
+LOCATION:High School field
+DESCRIPTION:Student-athletes must have a physical uploaded to DragonFly be
+ fore attending tryouts. Questions: pagem@conwayschools.info
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -359,6 +276,16 @@ SUMMARY:Girls Varsity Bowling vs Varsity Total Pin
 CATEGORIES:ATHLETICS
 LOCATION:Conway Family Bowl
 DESCRIPTION:Girls Varsity Bowling vs Varsity Total Pin
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-ce68d23cb943@calendar-sync.conwaypto.org
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Footprints Floors Lady Cat Invitational (Wrestling)
+CATEGORIES:ATHLETICS
+DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
+ Invitational. Tickets available on GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-228af9fa9ea4@calendar-sync.conwaypto.org
@@ -1844,5 +1771,55 @@ SUMMARY:Girls Varsity Softball at Russellville
 CATEGORIES:ATHLETICS
 LOCATION:Russellville High School
 DESCRIPTION:Girls Varsity Softball at Russellville
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-53ef6e144c2a@calendar-sync.conwaypto.org
+DTSTAMP:20270309T000000Z
+DTSTART;TZID=America/Chicago:20270309T160000
+DTEND;TZID=America/Chicago:20270309T190000
+SUMMARY:Boys JV Soccer vs Bryant JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Boys JV Soccer vs Bryant JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-544a7e80e8c6@calendar-sync.conwaypto.org
+DTSTAMP:20270309T000000Z
+DTSTART;TZID=America/Chicago:20270309T190000
+DTEND;TZID=America/Chicago:20270309T220000
+SUMMARY:Girls Varsity Soccer vs Bryant *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls Varsity Soccer vs Bryant *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-6082ac1c00f6@calendar-sync.conwaypto.org
+DTSTAMP:20270309T000000Z
+DTSTART;TZID=America/Chicago:20270309T170000
+DTEND;TZID=America/Chicago:20270309T200000
+SUMMARY:Boys JV Baseball vs LRCA
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys JV Baseball vs LRCA
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-9a62f4e6ed8d@calendar-sync.conwaypto.org
+DTSTAMP:20270309T000000Z
+DTSTART;TZID=America/Chicago:20270309T170000
+DTEND;TZID=America/Chicago:20270309T200000
+SUMMARY:Boys Varsity Baseball vs LRCA
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys Varsity Baseball vs LRCA
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-bb6e605ffb3e@calendar-sync.conwaypto.org
+DTSTAMP:20270309T000000Z
+DTSTART;TZID=America/Chicago:20270309T173000
+DTEND;TZID=America/Chicago:20270309T203000
+SUMMARY:Boys Varsity Soccer vs Bryant JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Boys Varsity Soccer vs Bryant JVB/VB/VG
 END:VEVENT
 END:VCALENDAR

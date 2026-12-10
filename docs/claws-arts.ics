@@ -23,27 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rss-3d37ab16b0e7@calendar-sync.conwaypto.org
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=America/Chicago:20261207T183000
-DTEND;TZID=America/Chicago:20261207T193000
-SUMMARY:CHS Band Concerts
-CATEGORIES:ARTS
-LOCATION:James H. Clark Auditorium
-DESCRIPTION:Conway High School Band Concerts featuring the Wind Symphony p
- erforming John Mackey's "Sheltering Sky\," prepared with composer John Mac
- key during his UCA residency.
-END:VEVENT
-BEGIN:VEVENT
-UID:orchestra-e7a85b1f1531@calendar-sync.conwaypto.org
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T154500
-DTEND;TZID=America/Chicago:20261208T173000
-SUMMARY:CHS Symphonic Orchestra Rehearsal
-CATEGORIES:ARTS
-LOCATION:CHS Large Ensemble Room
-END:VEVENT
-BEGIN:VEVENT
 UID:orchestra-6dc2ef650520@calendar-sync.conwaypto.org
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=America/Chicago:20261209T075500
@@ -125,7 +104,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir tryouts\, all day.
+DESCRIPTION:All-day All-State Choir tryouts.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-c374efd4b992@calendar-sync.conwaypto.org
