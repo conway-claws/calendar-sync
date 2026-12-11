@@ -23,23 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:orchestra-6dc2ef650520@calendar-sync.conwaypto.org
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Chicago:20261209T075500
-DTEND;TZID=America/Chicago:20261209T084000
-SUMMARY:Simon Orchestra Combined rehearsal
-CATEGORIES:ARTS
-END:VEVENT
-BEGIN:VEVENT
-UID:orchestra-9b541bcd6842@calendar-sync.conwaypto.org
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Chicago:20261209T154500
-DTEND;TZID=America/Chicago:20261209T173000
-SUMMARY:CHS Symphonic Orchestra Rehearsal
-CATEGORIES:ARTS
-LOCATION:CHS Large Ensemble Room
-END:VEVENT
-BEGIN:VEVENT
 UID:orchestra-7fd7e8ff2518@calendar-sync.conwaypto.org
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261210T093000
@@ -104,7 +87,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-day All-State Choir tryouts.
+DESCRIPTION:All-State Choir tryouts\, all day.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-c374efd4b992@calendar-sync.conwaypto.org

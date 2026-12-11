@@ -23,16 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-437f895e9ea1@calendar-sync.conwaypto.org
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Chicago:20261209T183000
-DTEND;TZID=America/Chicago:20261209T213000
-SUMMARY:Girls Varsity Basketball at Shiloh Christian Reddog Classic
-CATEGORIES:ATHLETICS
-LOCATION:Springdale High School
-DESCRIPTION:Girls Varsity Basketball at Shiloh Christian Reddog Classic
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-536d250c81d2@calendar-sync.conwaypto.org
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261210T193000
@@ -134,6 +124,17 @@ LOCATION:Springdale High School
 DESCRIPTION:Girls Varsity Basketball at Springdale
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-227dbcff45a2@calendar-sync.conwaypto.org
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Swim & Dive Meet at Hendrix
+CATEGORIES:ATHLETICS
+LOCATION:Hendrix College
+DESCRIPTION:Last meet for the Wampus Cat Swim & Dive team before Christmas
+  Break. Tickets available on GoFan.
+END:VEVENT
+BEGIN:VEVENT
 UID:feed-30c6c0e48cc8@calendar-sync.conwaypto.org
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -142,6 +143,39 @@ SUMMARY:Footprints Floors Lady Cat Invitational
 CATEGORIES:ATHLETICS
 DESCRIPTION:Lady Cats compete in the Footprints Floors Lady Cat Invitation
  al. Tickets available on GoFan.
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-7219cf4836c7@calendar-sync.conwaypto.org
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=America/Chicago:20261211T183000
+DTEND;TZID=America/Chicago:20261211T193000
+SUMMARY:Basketball at Reddog Invitational vs. Shiloh Christian
+CATEGORIES:ATHLETICS
+LOCATION:Springdale High School
+DESCRIPTION:Conway High School plays Shiloh Christian at the Reddog Invita
+ tional in Springdale. Streaming available via Hudl.
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-db758981b91d@calendar-sync.conwaypto.org
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=America/Chicago:20261211T193000
+DTEND;TZID=America/Chicago:20261211T203000
+SUMMARY:Boys/Girls Basketball at REDDOG Invitational vs. Van Buren
+CATEGORIES:ATHLETICS
+LOCATION:Springdale High School
+DESCRIPTION:Conway High School competes in the REDDOG Invitational against
+  Van Buren at Springdale High School. Streaming available via Hudl.
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-e13565748e98@calendar-sync.conwaypto.org
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=America/Chicago:20261211T153000
+DTEND;TZID=America/Chicago:20261211T163000
+SUMMARY:Basketball at Red River Hoopfest vs. Muskogee\, OK
+CATEGORIES:ATHLETICS
+LOCATION:Texas High School
+DESCRIPTION:Conway High School competes in the Red River Hoopfest against 
+ Muskogee\, OK at Texas High School.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-8617a1e96422@calendar-sync.conwaypto.org
@@ -168,7 +202,7 @@ UID:feed-132b0cf86a07@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:PCSI Conway Invitational Wrestling
+SUMMARY:PCSI Conway Invitational (Wrestling)
 CATEGORIES:ATHLETICS
 LOCATION:Buzz Bolding Arena
 DESCRIPTION:Conway Wrestling hosts the PCSI Conway Invitational. Tickets a
@@ -212,9 +246,9 @@ DTSTART;TZID=America/Chicago:20261214T160000
 DTEND;TZID=America/Chicago:20261214T173000
 SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
-LOCATION:High School field
-DESCRIPTION:Student-athletes must have a physical uploaded to DragonFly be
- fore attending tryouts. Questions: pagem@conwayschools.info
+LOCATION:Conway High School field
+DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -253,9 +287,9 @@ DTSTART;TZID=America/Chicago:20261215T160000
 DTEND;TZID=America/Chicago:20261215T173000
 SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
-LOCATION:High School field
-DESCRIPTION:Student-athletes must have a physical uploaded to DragonFly be
- fore attending tryouts. Questions: pagem@conwayschools.info
+LOCATION:Conway High School field
+DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -337,6 +371,17 @@ CATEGORIES:ATHLETICS
 LOCATION:Buzz Bolding Arena
 DESCRIPTION:Basketball tournament featuring the Wampus Cats and several ot
  her top teams from around the state.
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-e34110007ab1@calendar-sync.conwaypto.org
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Footprints Floors Lady Cat Invitational
+CATEGORIES:ATHLETICS
+LOCATION:Conway High School
+DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
+ Invitational. Tickets available on GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a31dc9932cb9@calendar-sync.conwaypto.org
@@ -1821,5 +1866,55 @@ SUMMARY:Boys Varsity Soccer vs Bryant JVB/VB/VG
 CATEGORIES:ATHLETICS
 LOCATION:John McConnell Stadium
 DESCRIPTION:Boys Varsity Soccer vs Bryant JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-11455fe8d214@calendar-sync.conwaypto.org
+DTSTAMP:20270311T000000Z
+DTSTART;TZID=America/Chicago:20270311T160000
+DTEND;TZID=America/Chicago:20270311T190000
+SUMMARY:Boys JV Soccer at Catholic JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:Little Rock Catholic High School for Boys
+DESCRIPTION:Boys JV Soccer at Catholic JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-1f0ffbd5f4c1@calendar-sync.conwaypto.org
+DTSTAMP:20270311T000000Z
+DTSTART;TZID=America/Chicago:20270311T170000
+DTEND;TZID=America/Chicago:20270311T200000
+SUMMARY:Boys JV Baseball at LRCA
+CATEGORIES:ATHLETICS
+LOCATION:LRCA
+DESCRIPTION:Boys JV Baseball at LRCA
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2870a151602c@calendar-sync.conwaypto.org
+DTSTAMP:20270311T000000Z
+DTSTART;TZID=America/Chicago:20270311T173000
+DTEND;TZID=America/Chicago:20270311T203000
+SUMMARY:Boys Varsity Soccer at Catholic JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:Little Rock Catholic High School for Boys
+DESCRIPTION:Boys Varsity Soccer at Catholic JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2c47eb03d548@calendar-sync.conwaypto.org
+DTSTAMP:20270311T000000Z
+DTSTART;TZID=America/Chicago:20270311T170000
+DTEND;TZID=America/Chicago:20270311T200000
+SUMMARY:Boys Varsity Baseball at LRCA
+CATEGORIES:ATHLETICS
+LOCATION:LRCA
+DESCRIPTION:Boys Varsity Baseball at LRCA
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-42bc6fdd669a@calendar-sync.conwaypto.org
+DTSTAMP:20270311T000000Z
+DTSTART;TZID=America/Chicago:20270311T190000
+DTEND;TZID=America/Chicago:20270311T220000
+SUMMARY:Girls Varsity Soccer at Mount St. Mary's *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:Little Rock Catholic High School for Boys
+DESCRIPTION:Girls Varsity Soccer at Mount St. Mary's *Conference Match
 END:VEVENT
 END:VCALENDAR
