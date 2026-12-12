@@ -23,89 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-536d250c81d2@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T193000
-DTEND;TZID=America/Chicago:20261210T223000
-SUMMARY:Girls Varsity Basketball at Van Buren  Reddog Classic
-CATEGORIES:ATHLETICS
-LOCATION:Springdale High School
-DESCRIPTION:Girls Varsity Basketball at Van Buren  Reddog Classic
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-85f0bcf2082c@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T000000
-DTEND;TZID=America/Chicago:20261210T030000
-SUMMARY:Girls Varsity Swim and Dive vs Conway Meet
-CATEGORIES:ATHLETICS
-LOCATION:Hendrix Pool
-DESCRIPTION:Girls Varsity Swim and Dive vs Conway Meet
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-eb215cc526b1@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T203000
-DTEND;TZID=America/Chicago:20261210T233000
-SUMMARY:Boys Varsity Basketball at Southmore\, OK Arvest Hoopfest
-CATEGORIES:ATHLETICS
-LOCATION:Rogers HS
-DESCRIPTION:Boys Varsity Basketball at Southmore\, OK Arvest Hoopfest
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-f6909d2d3d77@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T000000
-DTEND;TZID=America/Chicago:20261210T030000
-SUMMARY:Boys Varsity Swim and Dive vs Conway Meet
-CATEGORIES:ATHLETICS
-LOCATION:Hendrix Pool
-DESCRIPTION:Boys Varsity Swim and Dive vs Conway Meet
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-d15522da316e@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T080000
-DTEND;TZID=America/Chicago:20261210T113000
-SUMMARY:JROTC Black Hawk Helicopter Event
-CATEGORIES:ACTIVITIES
-LOCATION:Conway High School front lawn
-DESCRIPTION:CHS will host Black Hawk helicopters on the front lawn as part
-  of a JROTC-sponsored event for students. The front drive will be closed t
- o all traffic during the event.
-END:VEVENT
-BEGIN:VEVENT
-UID:newsletter-128e6ef1ec3b@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: Key Club T-Shirt Collection Deadline
-CATEGORIES:ACADEMICS
-LOCATION:Room 266 (Lancaster)
-DESCRIPTION:Drop off old t-shirts for a Key Club project with the Faulkner
-  County Animal Shelter.
-END:VEVENT
-BEGIN:VEVENT
-UID:orchestra-7fd7e8ff2518@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T093000
-DTEND;TZID=America/Chicago:20261210T113000
-SUMMARY:Simon Winter Concert
-CATEGORIES:ARTS
-LOCATION:1601 E Siebenmorgan Rd\nConway\, AR  72032\, United States
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-ac39213eeef1@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Bowling vs. Vilonia Eagles
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:First bowling match of the season as the Wampus Cats take on t
- he Vilonia Eagles. Come out and support your favorite bowler.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-0d7bea834ef3@calendar-sync.conwaypto.org
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=America/Chicago:20261211T160000
@@ -286,6 +203,28 @@ DESCRIPTION:Conway Wrestling hosts the PCSI Conway Invitational. Tickets a
  vailable on GoFan.
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-a30e88ff4baf@calendar-sync.conwaypto.org
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Swim & Dive Meet at Hendrix
+CATEGORIES:ATHLETICS
+LOCATION:Hendrix College
+DESCRIPTION:Conway High School Swim & Dive team competes at Hendrix — th
+ e last meet before Christmas Break. Tickets available via GoFan.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-43ef1953a8f8@calendar-sync.conwaypto.org
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CHS Bowling vs. Quitman
+CATEGORIES:ATHLETICS
+LOCATION:Conway Family Bowl
+DESCRIPTION:Conway High School bowling team competes against Quitman at Co
+ nway Family Bowl. Fans encouraged to come out and support.
+END:VEVENT
+BEGIN:VEVENT
 UID:rss-648f338540ac@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -333,7 +272,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -378,11 +317,11 @@ UID:newsletter-de8a4d654c99@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Semester Exam Day
+SUMMARY:Fall Semester Exams
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Fall semester exams\; a modified bell schedule will be run (TB
- D).
+DESCRIPTION:Semester exam day\; school will run a modified bell schedule (
+ TBD).
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-fa88d750d2a3@calendar-sync.conwaypto.org
@@ -393,7 +332,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
 UID:feed-3f53900bd3e6@calendar-sync.conwaypto.org
@@ -447,11 +386,11 @@ UID:newsletter-5a6f5007818b@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Semester Exam Day
+SUMMARY:Fall Semester Exams
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Fall semester exams\; a modified bell schedule will be run (TB
- D).
+DESCRIPTION:Semester exam day\; school will run a modified bell schedule (
+ TBD).
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-61710f6052ea@calendar-sync.conwaypto.org
@@ -1532,20 +1471,19 @@ SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
 DESCRIPTION:ACT Prep virtual sessions in English\, Science\, Math\, and Re
- ading run Monday through Thursday from February 1 until February 18\, with
-  sessions at 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all
-  four. Register at uca.edu/outreach/testprep/
+ ading\, Monday through Thursday through February 18\, from 5:00-6:20 pm or
+  6:30-7:50 pm. $40 per subject or $150 for all four. Register at uca.edu/o
+ utreach/testprep/.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Deadline: Jostens Online Order Price Increase
+SUMMARY:Deadline: Jostens Price Increase - Order Deadline
 CATEGORIES:ACADEMICS
-DESCRIPTION:Online orders only\; cap and gown/graduation order price incre
- ase begins Monday\, February 1. Jostens contact: (479) 968-3269\, harrello
- ffice@jostens.com
+DESCRIPTION:Jostens online orders only\; price increase begins Monday\, Fe
+ bruary 1. Contact: (479) 968-3269 or harrelloffice@jostens.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-40d28b30c725@calendar-sync.conwaypto.org
@@ -1696,6 +1634,17 @@ SUMMARY:Girls Varsity Wrestling vs Regionals
 CATEGORIES:ATHLETICS
 LOCATION:Conway
 DESCRIPTION:Girls Varsity Wrestling vs Regionals
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-9cb84a17dfd5@calendar-sync.conwaypto.org
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:National Education Leadership Awards – National Winner Announced
+CATEGORIES:ACTIVITIES
+DESCRIPTION:The national winner of the National Principals Association Sta
+ te Advocacy Champion of the Year will be announced\; CHS's Dr. Worley was 
+ named Arkansas's 2027 State Advocacy Champion of the Year.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-c374efd4b992@calendar-sync.conwaypto.org
@@ -2474,5 +2423,23 @@ SUMMARY:Girls Varsity Soccer at Mount St. Mary's *Conference Match
 CATEGORIES:ATHLETICS
 LOCATION:Little Rock Catholic High School for Boys
 DESCRIPTION:Girls Varsity Soccer at Mount St. Mary's *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-1c4bf438ce3e@calendar-sync.conwaypto.org
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=America/Chicago:20270312T170000
+DTEND;TZID=America/Chicago:20270312T200000
+SUMMARY:Girls Varsity Softball vs TBA Central Arkansas Shootout
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs TBA Central Arkansas Shootout
+END:VEVENT
+BEGIN:VEVENT
+UID:ical-a5c6c171b3e7@calendar-sync.conwaypto.org
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:End of 3rd 9 Weeks
+CATEGORIES:ACADEMICS
 END:VEVENT
 END:VCALENDAR

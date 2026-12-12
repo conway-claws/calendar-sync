@@ -23,57 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-536d250c81d2@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T193000
-DTEND;TZID=America/Chicago:20261210T223000
-SUMMARY:Girls Varsity Basketball at Van Buren  Reddog Classic
-CATEGORIES:ATHLETICS
-LOCATION:Springdale High School
-DESCRIPTION:Girls Varsity Basketball at Van Buren  Reddog Classic
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-85f0bcf2082c@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T000000
-DTEND;TZID=America/Chicago:20261210T030000
-SUMMARY:Girls Varsity Swim and Dive vs Conway Meet
-CATEGORIES:ATHLETICS
-LOCATION:Hendrix Pool
-DESCRIPTION:Girls Varsity Swim and Dive vs Conway Meet
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-eb215cc526b1@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T203000
-DTEND;TZID=America/Chicago:20261210T233000
-SUMMARY:Boys Varsity Basketball at Southmore\, OK Arvest Hoopfest
-CATEGORIES:ATHLETICS
-LOCATION:Rogers HS
-DESCRIPTION:Boys Varsity Basketball at Southmore\, OK Arvest Hoopfest
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-f6909d2d3d77@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T000000
-DTEND;TZID=America/Chicago:20261210T030000
-SUMMARY:Boys Varsity Swim and Dive vs Conway Meet
-CATEGORIES:ATHLETICS
-LOCATION:Hendrix Pool
-DESCRIPTION:Boys Varsity Swim and Dive vs Conway Meet
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-ac39213eeef1@calendar-sync.conwaypto.org
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Bowling vs. Vilonia Eagles
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:First bowling match of the season as the Wampus Cats take on t
- he Vilonia Eagles. Come out and support your favorite bowler.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-0d7bea834ef3@calendar-sync.conwaypto.org
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=America/Chicago:20261211T160000
@@ -209,6 +158,28 @@ DESCRIPTION:Conway Wrestling hosts the PCSI Conway Invitational. Tickets a
  vailable on GoFan.
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-a30e88ff4baf@calendar-sync.conwaypto.org
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Swim & Dive Meet at Hendrix
+CATEGORIES:ATHLETICS
+LOCATION:Hendrix College
+DESCRIPTION:Conway High School Swim & Dive team competes at Hendrix — th
+ e last meet before Christmas Break. Tickets available via GoFan.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-43ef1953a8f8@calendar-sync.conwaypto.org
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CHS Bowling vs. Quitman
+CATEGORIES:ATHLETICS
+LOCATION:Conway Family Bowl
+DESCRIPTION:Conway High School bowling team competes against Quitman at Co
+ nway Family Bowl. Fans encouraged to come out and support.
+END:VEVENT
+BEGIN:VEVENT
 UID:rss-648f338540ac@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -248,7 +219,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -289,7 +260,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1916,5 +1887,15 @@ SUMMARY:Girls Varsity Soccer at Mount St. Mary's *Conference Match
 CATEGORIES:ATHLETICS
 LOCATION:Little Rock Catholic High School for Boys
 DESCRIPTION:Girls Varsity Soccer at Mount St. Mary's *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-1c4bf438ce3e@calendar-sync.conwaypto.org
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=America/Chicago:20270312T170000
+DTEND;TZID=America/Chicago:20270312T200000
+SUMMARY:Girls Varsity Softball vs TBA Central Arkansas Shootout
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs TBA Central Arkansas Shootout
 END:VEVENT
 END:VCALENDAR
