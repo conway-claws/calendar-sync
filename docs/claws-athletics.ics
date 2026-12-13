@@ -23,110 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-0d7bea834ef3@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=America/Chicago:20261211T160000
-DTEND;TZID=America/Chicago:20261211T190000
-SUMMARY:Boys Varsity Bowling vs Quitman
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Boys Varsity Bowling vs Quitman
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-23b2b5ef4636@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=America/Chicago:20261211T203000
-DTEND;TZID=America/Chicago:20261211T233000
-SUMMARY:Boys Varsity Basketball at Nettleton Arvest Hoopfest
-CATEGORIES:ATHLETICS
-LOCATION:Rogers HS
-DESCRIPTION:Boys Varsity Basketball at Nettleton Arvest Hoopfest
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-358952d5c65d@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=America/Chicago:20261211T160000
-DTEND;TZID=America/Chicago:20261211T190000
-SUMMARY:Girls Varsity Wrestling vs Conway Invite
-CATEGORIES:ATHLETICS
-LOCATION:Conway
-DESCRIPTION:Girls Varsity Wrestling vs Conway Invite
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-427825cdacf2@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=America/Chicago:20261211T160000
-DTEND;TZID=America/Chicago:20261211T190000
-SUMMARY:Girls Varsity Bowling vs Quitman
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Girls Varsity Bowling vs Quitman
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-dc1af9937825@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=America/Chicago:20261211T193000
-DTEND;TZID=America/Chicago:20261211T223000
-SUMMARY:Girls Varsity Basketball at Springdale
-CATEGORIES:ATHLETICS
-LOCATION:Springdale High School
-DESCRIPTION:Girls Varsity Basketball at Springdale
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-227dbcff45a2@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Swim & Dive Meet at Hendrix
-CATEGORIES:ATHLETICS
-LOCATION:Hendrix College
-DESCRIPTION:Last meet for the Wampus Cat Swim & Dive team before Christmas
-  Break. Tickets available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-30c6c0e48cc8@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Footprints Floors Lady Cat Invitational
-CATEGORIES:ATHLETICS
-DESCRIPTION:Lady Cats compete in the Footprints Floors Lady Cat Invitation
- al. Tickets available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-7219cf4836c7@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=America/Chicago:20261211T183000
-DTEND;TZID=America/Chicago:20261211T193000
-SUMMARY:Basketball at Reddog Invitational vs. Shiloh Christian
-CATEGORIES:ATHLETICS
-LOCATION:Springdale High School
-DESCRIPTION:Conway High School plays Shiloh Christian at the Reddog Invita
- tional in Springdale. Streaming available via Hudl.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-db758981b91d@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=America/Chicago:20261211T193000
-DTEND;TZID=America/Chicago:20261211T203000
-SUMMARY:Boys/Girls Basketball at REDDOG Invitational vs. Van Buren
-CATEGORIES:ATHLETICS
-LOCATION:Springdale High School
-DESCRIPTION:Conway High School competes in the REDDOG Invitational against
-  Van Buren at Springdale High School. Streaming available via Hudl.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-e13565748e98@calendar-sync.conwaypto.org
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=America/Chicago:20261211T153000
-DTEND;TZID=America/Chicago:20261211T163000
-SUMMARY:Basketball at Red River Hoopfest vs. Muskogee\, OK
-CATEGORIES:ATHLETICS
-LOCATION:Texas High School
-DESCRIPTION:Conway High School competes in the Red River Hoopfest against 
- Muskogee\, OK at Texas High School.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-8617a1e96422@calendar-sync.conwaypto.org
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=America/Chicago:20261212T160000
@@ -219,7 +115,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
@@ -234,8 +130,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:athletics-81113391fd29@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T183000
-DTEND;TZID=America/Chicago:20261215T213000
+DTSTART;TZID=America/Chicago:20261215T180000
+DTEND;TZID=America/Chicago:20261215T210000
 SUMMARY:Boys Varsity Basketball at Maumelle
 CATEGORIES:ATHLETICS
 LOCATION:Maumelle HS
@@ -260,7 +156,7 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1897,5 +1793,45 @@ SUMMARY:Girls Varsity Softball vs TBA Central Arkansas Shootout
 CATEGORIES:ATHLETICS
 LOCATION:Lady Cat Field
 DESCRIPTION:Girls Varsity Softball vs TBA Central Arkansas Shootout
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-08bc290196cb@calendar-sync.conwaypto.org
+DTSTAMP:20270313T000000Z
+DTSTART;TZID=America/Chicago:20270313T170000
+DTEND;TZID=America/Chicago:20270313T200000
+SUMMARY:Girls Varsity Soccer vs Valley View %Conway Invitational
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls Varsity Soccer vs Valley View %Conway Invitational
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-30e42632a1e6@calendar-sync.conwaypto.org
+DTSTAMP:20270313T000000Z
+DTSTART;TZID=America/Chicago:20270313T120000
+DTEND;TZID=America/Chicago:20270313T150000
+SUMMARY:Girls Varsity Softball vs TBA Central Arkansas Shootout
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs TBA Central Arkansas Shootout
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-30e42632a1e6@calendar-sync.conwaypto.org
+DTSTAMP:20270313T000000Z
+DTSTART;TZID=America/Chicago:20270313T160000
+DTEND;TZID=America/Chicago:20270313T190000
+SUMMARY:Girls Varsity Softball vs TBA Central Arkansas Shootout
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs TBA Central Arkansas Shootout
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-b019051d463e@calendar-sync.conwaypto.org
+DTSTAMP:20270313T000000Z
+DTSTART;TZID=America/Chicago:20270313T090000
+DTEND;TZID=America/Chicago:20270313T120000
+SUMMARY:Girls Varsity Soccer vs Maumelle Charter %Conway Invitational
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls Varsity Soccer vs Maumelle Charter %Conway Invitational
 END:VEVENT
 END:VCALENDAR

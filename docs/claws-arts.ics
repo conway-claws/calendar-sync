@@ -123,4 +123,13 @@ CATEGORIES:ARTS
 DESCRIPTION:5:30/6:00 pm CJHS 9th Grade\n6:15/6:45 pm CJHS 8th Grade\n7:00
  /7:30 pm CHS Concert Orchestra\n7:45/8:15 pm CHS Chamber Orchestra
 END:VEVENT
+BEGIN:VEVENT
+UID:orchestra-e6cc728bbd77@calendar-sync.conwaypto.org
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:South Region Orchestra Concert Assessment
+CATEGORIES:ARTS
+LOCATION:Mills University Studies HS
+END:VEVENT
 END:VCALENDAR
