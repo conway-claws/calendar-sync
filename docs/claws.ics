@@ -23,70 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-8617a1e96422@calendar-sync.conwaypto.org
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=America/Chicago:20261212T160000
-DTEND;TZID=America/Chicago:20261212T190000
-SUMMARY:Boys Varsity Wrestling vs Conway Invite
-CATEGORIES:ATHLETICS
-LOCATION:Conway
-DESCRIPTION:Boys Varsity Wrestling vs Conway Invite
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-939909eeb1f7@calendar-sync.conwaypto.org
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=America/Chicago:20261212T153000
-DTEND;TZID=America/Chicago:20261212T183000
-SUMMARY:Boys Varsity Basketball at Rogers Arvest Hoopfest
-CATEGORIES:ATHLETICS
-LOCATION:Rogers HS
-DESCRIPTION:Boys Varsity Basketball at Rogers Arvest Hoopfest
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-132b0cf86a07@calendar-sync.conwaypto.org
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:PCSI Conway Invitational (Wrestling)
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Conway Wrestling hosts the PCSI Conway Invitational. Tickets a
- vailable on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-a30e88ff4baf@calendar-sync.conwaypto.org
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Swim & Dive Meet at Hendrix
-CATEGORIES:ATHLETICS
-LOCATION:Hendrix College
-DESCRIPTION:Conway High School Swim & Dive team competes at Hendrix — th
- e last meet before Christmas Break. Tickets available via GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-43ef1953a8f8@calendar-sync.conwaypto.org
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:CHS Bowling vs. Quitman
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Conway High School bowling team competes against Quitman at Co
- nway Family Bowl. Fans encouraged to come out and support.
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-648f338540ac@calendar-sync.conwaypto.org
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Footprints Floors Lady Cat Invitational
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
- Invitational. Tickets on GoFan.
-END:VEVENT
-BEGIN:VEVENT
 UID:rss-dbfdce9bbc6b@calendar-sync.conwaypto.org
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
@@ -168,24 +104,24 @@ UID:newsletter-3d6282bda4c4@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Library Closed Except for Chromebook Help
+SUMMARY:Library Closed (Except Chromebook Help)
 CATEGORIES:ACADEMICS
 LOCATION:CHS Library
-DESCRIPTION:Library closed Tuesday through Friday for all services except 
- Chromebook issues. Students may return books to the dropbox across from th
- e main office.
+DESCRIPTION:The library will be closed Tuesday through Friday for all serv
+ ices except Chromebook issues. Books may be returned to the dropbox across
+  from the main office.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-de8a4d654c99@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Fall Semester Exams
+SUMMARY:Fall Semester Exam Day
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Semester exam day\; modified bell schedule. Students may not t
- ake exams early\; no check-outs during exams except emergencies with admin
- istrator approval.
+DESCRIPTION:Semester exam day\; school will run a modified bell schedule. 
+ Students taking exams follow normal attendance procedures and may not take
+  exams early.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-fa88d750d2a3@calendar-sync.conwaypto.org
@@ -241,18 +177,17 @@ SUMMARY:Deadline: Senior Transcript Requests Before Holiday Break
 CATEGORIES:ACADEMICS
 LOCATION:CHS Counseling Center
 DESCRIPTION:Seniors needing a transcript mailed to a college before the ho
- liday break must submit requests to Mrs. Calvin in the counseling center b
- y December 16.
+ liday break must submit requests to Mrs. Calvin in the counseling center.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-5a6f5007818b@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Fall Semester Exams
+SUMMARY:Fall Semester Exam Day
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Semester exam day\; modified bell schedule.
+DESCRIPTION:Second day of fall semester exams\; modified bell schedule.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-61710f6052ea@calendar-sync.conwaypto.org
@@ -273,8 +208,8 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Notes Accepted for Credit
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Fall semester exams: notes will be accepted for credit until W
- ednesday\, December 16.
+DESCRIPTION:Last day notes will be accepted for credit for fall semester e
+ xams.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1344,9 +1279,19 @@ SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
 DESCRIPTION:ACT Prep virtual sessions in English\, Science\, Math and Read
- ing\, Monday through Thursday through February 18\, at 5:00-6:20 pm or 6:3
- 0-7:50 pm. $40 per subject or $150 for all four. Register at uca.edu/outre
- ach/testprep/
+ ing\, Monday through Thursday through February 18\, from 5:00-6:20 pm or 6
+ :30-7:50 pm. $40 per subject or $150 for all four. Register at uca.edu/out
+ reach/testprep/
+END:VEVENT
+BEGIN:VEVENT
+UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Jostens Price Increase (Cap & Gown / Graduation Orders)
+CATEGORIES:ACADEMICS
+DESCRIPTION:Online Jostens orders only\; price increase begins Monday\, Fe
+ bruary 1. Contact: (479) 968-3269 or harrelloffice@jostens.com
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
