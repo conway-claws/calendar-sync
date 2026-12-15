@@ -23,26 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rss-dbfdce9bbc6b@calendar-sync.conwaypto.org
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Footprints Floors Lady Cat Invitational
-CATEGORIES:ATHLETICS
-DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
- Invitational. Tickets available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-7edcef5fd79b@calendar-sync.conwaypto.org
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T170000
-DTEND;TZID=America/Chicago:20261214T200000
-SUMMARY:Boys JV Wrestling vs Challenge Matches
-CATEGORIES:ATHLETICS
-LOCATION:Conway (Arena)
-DESCRIPTION:Boys JV Wrestling vs Challenge Matches
-END:VEVENT
-BEGIN:VEVENT
 UID:newsletter-a38b93e83ca6@calendar-sync.conwaypto.org
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=America/Chicago:20261214T160000
@@ -92,7 +72,18 @@ SUMMARY:Boys Soccer Tryouts
 CATEGORIES:ATHLETICS
 LOCATION:Conway High School field
 DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
+ oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-732c080ef7ea@calendar-sync.conwaypto.org
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Jersey Mike's Fundraiser for CHS Bowling
+CATEGORIES:ATHLETICS
+LOCATION:Jersey Mike's
+DESCRIPTION:Eat subs and support Conway High School Bowling. Mention the C
+ onway High School Bowling Fundraiser or use the code JMGIVES in the app.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -228,6 +219,16 @@ DESCRIPTION:Second day of the John Stanton Classic basketball tournament\;
   the Wampus Cats play twice over the two days.
 END:VEVENT
 BEGIN:VEVENT
+UID:rss-f948e65f5be0@calendar-sync.conwaypto.org
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:John Stanton Classic
+CATEGORIES:ATHLETICS
+DESCRIPTION:The John Stanton Classic basketball event\, supported by title
+  and game sponsors.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-1cd7e5f54d66@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/Chicago:20261228T120000
@@ -242,12 +243,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:athletics-7182aa3b1d30@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T000000
-DTEND;TZID=America/Chicago:20261228T030000
-SUMMARY:Boys Varsity Basketball at TBA Bad Boy Mowers Tournament
+DTSTART;TZID=America/Chicago:20261228T150000
+DTEND;TZID=America/Chicago:20261228T180000
+SUMMARY:Boys Varsity Basketball at Flippin Bad Boy Mowers Tournament
 CATEGORIES:ATHLETICS
 LOCATION:Highland HS
-DESCRIPTION:Boys Varsity Basketball at TBA Bad Boy Mowers Tournament
+DESCRIPTION:Boys Varsity Basketball at Flippin Bad Boy Mowers Tournament
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -1060,6 +1061,16 @@ LOCATION:Buzz Bolding Arena
 DESCRIPTION:Boys JV Wrestling vs JV Tournament
 END:VEVENT
 BEGIN:VEVENT
+UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
+DTSTAMP:20270206T000000Z
+DTSTART;TZID=America/Chicago:20270206T093000
+DTEND;TZID=America/Chicago:20270206T123000
+SUMMARY:Coed Varsity Track and Field at State Indoor Meet
+CATEGORIES:ATHLETICS
+LOCATION:Randal Tyson Track Center
+DESCRIPTION:Coed Varsity Track and Field at State Indoor Meet
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-c66734cbe102@calendar-sync.conwaypto.org
 DTSTAMP:20270206T000000Z
 DTSTART;TZID=America/Chicago:20270206T000000
@@ -1341,6 +1352,16 @@ LOCATION:Jonesboro HS
 DESCRIPTION:Girls JV Basketball at Jonesboro
 END:VEVENT
 BEGIN:VEVENT
+UID:athletics-165d7a79843b@calendar-sync.conwaypto.org
+DTSTAMP:20270225T000000Z
+DTSTART;TZID=America/Chicago:20270225T153000
+DTEND;TZID=America/Chicago:20270225T183000
+SUMMARY:Coed Varsity Track and Field at Bentonville Distance Festival
+CATEGORIES:ATHLETICS
+LOCATION:Bentonville HS Track
+DESCRIPTION:Coed Varsity Track and Field at Bentonville Distance Festival
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-1d6b548e2aa3@calendar-sync.conwaypto.org
 DTSTAMP:20270225T000000Z
 DTSTART;TZID=America/Chicago:20270225T170000
@@ -1509,6 +1530,16 @@ SUMMARY:Boys Varsity Soccer vs Searcy JVB/VB/VG
 CATEGORIES:ATHLETICS
 LOCATION:John McConnell Stadium
 DESCRIPTION:Boys Varsity Soccer vs Searcy JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-7549cf65631a@calendar-sync.conwaypto.org
+DTSTAMP:20270302T000000Z
+DTSTART;TZID=America/Chicago:20270302T153000
+DTEND;TZID=America/Chicago:20270302T183000
+SUMMARY:Coed Varsity Track and Field at Panther Relays
+CATEGORIES:ATHLETICS
+LOCATION:Cabot Track
+DESCRIPTION:Coed Varsity Track and Field at Panther Relays
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-b2dcf490bf6a@calendar-sync.conwaypto.org
@@ -1769,5 +1800,55 @@ SUMMARY:Girls Varsity Soccer vs Maumelle Charter %Conway Invitational
 CATEGORIES:ATHLETICS
 LOCATION:John McConnell Stadium
 DESCRIPTION:Girls Varsity Soccer vs Maumelle Charter %Conway Invitational
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-17beb477684b@calendar-sync.conwaypto.org
+DTSTAMP:20270315T000000Z
+DTSTART;TZID=America/Chicago:20270315T170000
+DTEND;TZID=America/Chicago:20270315T200000
+SUMMARY:Boys Freshman Baseball at Cabot
+CATEGORIES:ATHLETICS
+LOCATION:Cabot High School
+DESCRIPTION:Boys Freshman Baseball at Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-895d96957d4b@calendar-sync.conwaypto.org
+DTSTAMP:20270315T000000Z
+DTSTART;TZID=America/Chicago:20270315T173000
+DTEND;TZID=America/Chicago:20270315T203000
+SUMMARY:Boys Varsity Soccer at Dardanelle JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:Bob Keenan Field
+DESCRIPTION:Boys Varsity Soccer at Dardanelle JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-caaa9fb19187@calendar-sync.conwaypto.org
+DTSTAMP:20270315T000000Z
+DTSTART;TZID=America/Chicago:20270315T190000
+DTEND;TZID=America/Chicago:20270315T220000
+SUMMARY:Girls JV Soccer at Dardanelle
+CATEGORIES:ATHLETICS
+LOCATION:Dardanelle High School
+DESCRIPTION:Girls JV Soccer at Dardanelle
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-dd3cd8c02b0c@calendar-sync.conwaypto.org
+DTSTAMP:20270315T000000Z
+DTSTART;TZID=America/Chicago:20270315T160000
+DTEND;TZID=America/Chicago:20270315T190000
+SUMMARY:Boys JV Soccer at Dardanelle JVB/VB/VG
+CATEGORIES:ATHLETICS
+LOCATION:Bob Keenan Field
+DESCRIPTION:Boys JV Soccer at Dardanelle JVB/VB/VG
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-de3eada65972@calendar-sync.conwaypto.org
+DTSTAMP:20270315T000000Z
+DTSTART;TZID=America/Chicago:20270315T170000
+DTEND;TZID=America/Chicago:20270315T200000
+SUMMARY:Girls Varsity Softball vs Bauxite
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs Bauxite
 END:VEVENT
 END:VCALENDAR
