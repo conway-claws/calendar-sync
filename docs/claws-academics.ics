@@ -82,8 +82,7 @@ UID:newsletter-3afa1155b9dc@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Deadline: Senior Transcript Request Deadline (Before Holiday Break
- )
+SUMMARY:Deadline: Senior Transcript Requests Before Holiday Break
 CATEGORIES:ACADEMICS
 LOCATION:CHS Counseling Center
 DESCRIPTION:Seniors needing a transcript mailed to a college before the ho
@@ -95,10 +94,13 @@ UID:newsletter-5a6f5007818b@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Fall Semester Exams
+SUMMARY:Fall Semester Exam Day
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Second semester exam day (modified bell schedule).
+DESCRIPTION:Semester exam day (modified bell schedule). Students taking ex
+ ams follow normal attendance procedures\; no check-outs from exam rooms ex
+ cept emergencies with administrator approval. Students may not take exams 
+ early.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-61710f6052ea@calendar-sync.conwaypto.org
@@ -116,11 +118,11 @@ UID:newsletter-fb20f43594ae@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Deadline: Notes Accepted for Exam Credit
+SUMMARY:Deadline: Notes Accepted for Semester Exam Credit
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Fall semester exams: notes will be accepted for CREDIT until W
- ednesday\, December 16.
+DESCRIPTION:Last day notes will be accepted for CREDIT for fall semester e
+ xams.
 END:VEVENT
 BEGIN:VEVENT
 UID:feed-711004a6ae86@calendar-sync.conwaypto.org
@@ -220,8 +222,8 @@ DTEND;VALUE=DATE:20270108
 SUMMARY:Transcript Requests Resume
 CATEGORIES:ACADEMICS
 LOCATION:CHS Counseling Center
-DESCRIPTION:Transcript requests resume Thursday\, January 7 and will inclu
- de first semester grades.
+DESCRIPTION:Transcript requests resume and will include first semester gra
+ des.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-ea40cfe1e18b@calendar-sync.conwaypto.org
@@ -277,10 +279,10 @@ DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
- eading\, Monday through Thursday beginning February 1 through February 18\
- , from 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all four.
-  Register at uca.edu/outreach/testprep/.
+DESCRIPTION:ACT Prep virtual sessions in English\, Science\, Math\, and Re
+ ading\, Monday through Thursday beginning February 1 through February 18\,
+  from 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all four. 
+ Register at uca.edu/outreach/testprep/.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -297,10 +299,11 @@ UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Deadline: Jostens Cap & Gown Price Increase
+SUMMARY:Deadline: Jostens Price Increase Begins
 CATEGORIES:ACADEMICS
-DESCRIPTION:Online orders only — Jostens price increase starts Monday\, 
- February 1. Contact: (479) 968-3269 or harrelloffice@jostens.com.
+DESCRIPTION:Online-only Jostens orders\; price increase starts Monday\, Fe
+ bruary 1. Order caps\, gowns\, and grad items before the increase. Contact
+ : (479) 968-3269\, harrelloffice@jostens.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-ea275b64cfe4@calendar-sync.conwaypto.org

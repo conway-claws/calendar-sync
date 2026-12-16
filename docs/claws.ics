@@ -23,17 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:newsletter-a38b93e83ca6@calendar-sync.conwaypto.org
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T160000
-DTEND;TZID=America/Chicago:20261214T173000
-SUMMARY:Boys Soccer Tryouts
-CATEGORIES:ATHLETICS
-LOCATION:Conway High School field
-DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=America/Chicago:20261215T173000
@@ -122,6 +111,17 @@ DESCRIPTION:Last day to donate non-perishable food items for the CATS in C
  treet.
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-796ac3384155@calendar-sync.conwaypto.org
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Swim & Dive Meet at Hendrix
+CATEGORIES:ATHLETICS
+LOCATION:Hendrix College
+DESCRIPTION:Last chance to see the Conway High Swim & Dive team compete be
+ fore Christmas Break. Tickets available via GoFan.
+END:VEVENT
+BEGIN:VEVENT
 UID:feed-b42bae165316@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -147,8 +147,7 @@ UID:newsletter-3afa1155b9dc@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Deadline: Senior Transcript Request Deadline (Before Holiday Break
- )
+SUMMARY:Deadline: Senior Transcript Requests Before Holiday Break
 CATEGORIES:ACADEMICS
 LOCATION:CHS Counseling Center
 DESCRIPTION:Seniors needing a transcript mailed to a college before the ho
@@ -160,10 +159,13 @@ UID:newsletter-5a6f5007818b@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Fall Semester Exams
+SUMMARY:Fall Semester Exam Day
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Second semester exam day (modified bell schedule).
+DESCRIPTION:Semester exam day (modified bell schedule). Students taking ex
+ ams follow normal attendance procedures\; no check-outs from exam rooms ex
+ cept emergencies with administrator approval. Students may not take exams 
+ early.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-61710f6052ea@calendar-sync.conwaypto.org
@@ -181,11 +183,11 @@ UID:newsletter-fb20f43594ae@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Deadline: Notes Accepted for Exam Credit
+SUMMARY:Deadline: Notes Accepted for Semester Exam Credit
 CATEGORIES:ACADEMICS
 LOCATION:Conway High School
-DESCRIPTION:Fall semester exams: notes will be accepted for CREDIT until W
- ednesday\, December 16.
+DESCRIPTION:Last day notes will be accepted for CREDIT for fall semester e
+ xams.
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-732c080ef7ea@calendar-sync.conwaypto.org
@@ -195,8 +197,9 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:Jersey Mike's Fundraiser for CHS Bowling
 CATEGORIES:ATHLETICS
 LOCATION:Jersey Mike's
-DESCRIPTION:Eat subs and support Conway High School Bowling. Mention the C
- onway High School Bowling Fundraiser or use the code JMGIVES in the app.
+DESCRIPTION:Support Conway High School Bowling by eating at Jersey Mike's.
+  Mention the Conway High School Bowling Fundraiser or use code JMGIVES in 
+ the app.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -607,6 +610,18 @@ SUMMARY:Start of 3rd 9 Weeks (Student Return to School)
 CATEGORIES:ACADEMICS
 END:VEVENT
 BEGIN:VEVENT
+UID:newsletter-06caccf045ba@calendar-sync.conwaypto.org
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Young Democrats Meeting
+CATEGORIES:ACTIVITIES
+LOCATION:Room 263
+DESCRIPTION:The Young Democrats meet during both lunches to discuss spring
+  semester events and updates around the city\, state\, nation\, and world.
+  New members welcome.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
 DTSTAMP:20270106T000000Z
 DTSTART;TZID=America/Chicago:20270106T160000
@@ -664,8 +679,8 @@ DTEND;VALUE=DATE:20270108
 SUMMARY:Transcript Requests Resume
 CATEGORIES:ACADEMICS
 LOCATION:CHS Counseling Center
-DESCRIPTION:Transcript requests resume Thursday\, January 7 and will inclu
- de first semester grades.
+DESCRIPTION:Transcript requests resume and will include first semester gra
+ des.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0e3604789356@calendar-sync.conwaypto.org
@@ -1298,10 +1313,10 @@ DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
- eading\, Monday through Thursday beginning February 1 through February 18\
- , from 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all four.
-  Register at uca.edu/outreach/testprep/.
+DESCRIPTION:ACT Prep virtual sessions in English\, Science\, Math\, and Re
+ ading\, Monday through Thursday beginning February 1 through February 18\,
+  from 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all four. 
+ Register at uca.edu/outreach/testprep/.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -1318,10 +1333,11 @@ UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Deadline: Jostens Cap & Gown Price Increase
+SUMMARY:Deadline: Jostens Price Increase Begins
 CATEGORIES:ACADEMICS
-DESCRIPTION:Online orders only — Jostens price increase starts Monday\, 
- February 1. Contact: (479) 968-3269 or harrelloffice@jostens.com.
+DESCRIPTION:Online-only Jostens orders\; price increase starts Monday\, Fe
+ bruary 1. Order caps\, gowns\, and grad items before the increase. Contact
+ : (479) 968-3269\, harrelloffice@jostens.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-40d28b30c725@calendar-sync.conwaypto.org
@@ -1451,7 +1467,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir Tryouts\, all day.
+DESCRIPTION:All-State Choir tryouts\, all day.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -2427,5 +2443,68 @@ DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Staat of 4th 9 Weeks
 CATEGORIES:ACADEMICS
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-5effd444d4e1@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T160000
+DTEND;TZID=America/Chicago:20270316T190000
+SUMMARY:Girls JV Soccer vs Little Rock Christian Academy *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls JV Soccer vs Little Rock Christian Academy *Conference M
+ atch
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-62a05c7a6dfe@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T170000
+DTEND;TZID=America/Chicago:20270316T200000
+SUMMARY:Girls Varsity Softball vs Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs Jonesboro
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-65a90fd34b22@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T173000
+DTEND;TZID=America/Chicago:20270316T203000
+SUMMARY:Girls Varsity Soccer vs Little Rock Christian Academy *Conference 
+ Match
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls Varsity Soccer vs Little Rock Christian Academy *Confere
+ nce Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-b148985ba64b@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T170000
+DTEND;TZID=America/Chicago:20270316T200000
+SUMMARY:Boys JV Baseball vs Cabot
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys JV Baseball vs Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-f5986f159975@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T153000
+DTEND;TZID=America/Chicago:20270316T183000
+SUMMARY:Coed Varsity Track and Field at Hornet Relays
+CATEGORIES:ATHLETICS
+LOCATION:Bryant Track
+DESCRIPTION:Coed Varsity Track and Field at Hornet Relays
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-fcdd12be3e7e@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T170000
+DTEND;TZID=America/Chicago:20270316T200000
+SUMMARY:Boys Varsity Baseball vs Cabot
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys Varsity Baseball vs Cabot
 END:VEVENT
 END:VCALENDAR

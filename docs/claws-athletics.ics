@@ -23,17 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:newsletter-a38b93e83ca6@calendar-sync.conwaypto.org
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T160000
-DTEND;TZID=America/Chicago:20261214T173000
-SUMMARY:Boys Soccer Tryouts
-CATEGORIES:ATHLETICS
-LOCATION:Conway High School field
-DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-0588200f022a@calendar-sync.conwaypto.org
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=America/Chicago:20261215T173000
@@ -75,6 +64,17 @@ DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
  oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-796ac3384155@calendar-sync.conwaypto.org
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Swim & Dive Meet at Hendrix
+CATEGORIES:ATHLETICS
+LOCATION:Hendrix College
+DESCRIPTION:Last chance to see the Conway High Swim & Dive team compete be
+ fore Christmas Break. Tickets available via GoFan.
+END:VEVENT
+BEGIN:VEVENT
 UID:rss-732c080ef7ea@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -82,8 +82,9 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:Jersey Mike's Fundraiser for CHS Bowling
 CATEGORIES:ATHLETICS
 LOCATION:Jersey Mike's
-DESCRIPTION:Eat subs and support Conway High School Bowling. Mention the C
- onway High School Bowling Fundraiser or use the code JMGIVES in the app.
+DESCRIPTION:Support Conway High School Bowling by eating at Jersey Mike's.
+  Mention the Conway High School Bowling Fundraiser or use code JMGIVES in 
+ the app.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
@@ -1850,5 +1851,68 @@ SUMMARY:Girls Varsity Softball vs Bauxite
 CATEGORIES:ATHLETICS
 LOCATION:Lady Cat Field
 DESCRIPTION:Girls Varsity Softball vs Bauxite
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-5effd444d4e1@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T160000
+DTEND;TZID=America/Chicago:20270316T190000
+SUMMARY:Girls JV Soccer vs Little Rock Christian Academy *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls JV Soccer vs Little Rock Christian Academy *Conference M
+ atch
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-62a05c7a6dfe@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T170000
+DTEND;TZID=America/Chicago:20270316T200000
+SUMMARY:Girls Varsity Softball vs Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs Jonesboro
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-65a90fd34b22@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T173000
+DTEND;TZID=America/Chicago:20270316T203000
+SUMMARY:Girls Varsity Soccer vs Little Rock Christian Academy *Conference 
+ Match
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls Varsity Soccer vs Little Rock Christian Academy *Confere
+ nce Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-b148985ba64b@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T170000
+DTEND;TZID=America/Chicago:20270316T200000
+SUMMARY:Boys JV Baseball vs Cabot
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys JV Baseball vs Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-f5986f159975@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T153000
+DTEND;TZID=America/Chicago:20270316T183000
+SUMMARY:Coed Varsity Track and Field at Hornet Relays
+CATEGORIES:ATHLETICS
+LOCATION:Bryant Track
+DESCRIPTION:Coed Varsity Track and Field at Hornet Relays
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-fcdd12be3e7e@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T170000
+DTEND;TZID=America/Chicago:20270316T200000
+SUMMARY:Boys Varsity Baseball vs Cabot
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys Varsity Baseball vs Cabot
 END:VEVENT
 END:VCALENDAR
