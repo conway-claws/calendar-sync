@@ -23,81 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-0588200f022a@calendar-sync.conwaypto.org
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T173000
-DTEND;TZID=America/Chicago:20261215T203000
-SUMMARY:Boys JV Basketball at Maumelle
-CATEGORIES:ATHLETICS
-LOCATION:Maumelle HS
-DESCRIPTION:Boys JV Basketball at Maumelle
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-81113391fd29@calendar-sync.conwaypto.org
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T180000
-DTEND;TZID=America/Chicago:20261215T210000
-SUMMARY:Boys Varsity Basketball at Maumelle
-CATEGORIES:ATHLETICS
-LOCATION:Maumelle HS
-DESCRIPTION:Boys Varsity Basketball at Maumelle
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-530e1fd7467c@calendar-sync.conwaypto.org
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Footprints Floors Lady Cat Invitational
-CATEGORIES:ATHLETICS
-DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
- Invitational. Tickets available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:ical-f7e959b555bf@calendar-sync.conwaypto.org
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T080000
-DTEND;TZID=America/Chicago:20261215T153500
-SUMMARY:Semester Test Exam Day (modified bell schedule- TBD)
-CATEGORIES:ACADEMICS
-END:VEVENT
-BEGIN:VEVENT
-UID:newsletter-3d6282bda4c4@calendar-sync.conwaypto.org
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Library Closed (Except Chromebook Help)
-CATEGORIES:ACADEMICS
-LOCATION:CHS Library
-DESCRIPTION:The library will be closed Tuesday-Friday for all services exc
- ept Chromebook issues. Students with Chromebook problems may get a pass fr
- om a teacher during 3rd or 6th period. Books may be returned to the dropbo
- x across from the main office.
-END:VEVENT
-BEGIN:VEVENT
-UID:newsletter-de8a4d654c99@calendar-sync.conwaypto.org
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Fall Semester Exams
-CATEGORIES:ACADEMICS
-LOCATION:Conway High School
-DESCRIPTION:Semester exam day (modified bell schedule). Students taking ex
- ams follow normal attendance procedures\; no check-outs during exams excep
- t emergencies with administrator approval. Students may not take exams ear
- ly.
-END:VEVENT
-BEGIN:VEVENT
-UID:newsletter-fa88d750d2a3@calendar-sync.conwaypto.org
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T160000
-DTEND;TZID=America/Chicago:20261215T173000
-SUMMARY:Boys Soccer Tryouts
-CATEGORIES:ATHLETICS
-LOCATION:Conway High School field
-DESCRIPTION:Boys soccer tryouts. Student-athletes must have a physical upl
- oaded to DragonFly before attending. Questions: pagem@conwayschools.info.
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-3f53900bd3e6@calendar-sync.conwaypto.org
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -133,14 +58,6 @@ DESCRIPTION:Holiday grazing tables for CHS teachers. 2-3 parent volunteers
   needed to help man the tables\; contact Catherine Wood at woodt@conwaysch
  ools.info. Sign up to bring items via SignUp Genius or the Amazon Wishlist
  .
-END:VEVENT
-BEGIN:VEVENT
-UID:ical-1698bb095b37@calendar-sync.conwaypto.org
-DTSTAMP:20261216T000000Z
-DTSTART;TZID=America/Chicago:20261216T080000
-DTEND;TZID=America/Chicago:20261216T153500
-SUMMARY:Semester Test Exam Day (modified bell schedule- TBD)
-CATEGORIES:ACADEMICS
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-3afa1155b9dc@calendar-sync.conwaypto.org
@@ -260,6 +177,17 @@ SUMMARY:CSMS Holiday Assembly
 CATEGORIES:ACADEMICS
 END:VEVENT
 BEGIN:VEVENT
+UID:rss-3ce69b2f59d6@calendar-sync.conwaypto.org
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=America/Chicago:20261217T160000
+DTEND;TZID=America/Chicago:20261217T170000
+SUMMARY:CHS Bowling Total Pin Match
+CATEGORIES:ATHLETICS
+LOCATION:Conway Family Bowl
+DESCRIPTION:Come out and support your favorite CHS bowler in the Total Pin
+  match at Conway Family Bowl starting at 4:00.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-228af9fa9ea4@calendar-sync.conwaypto.org
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261218T000000
@@ -372,6 +300,19 @@ DESCRIPTION:Doctor's notes will be accepted for credit through December 18
  .
 END:VEVENT
 BEGIN:VEVENT
+UID:rss-52eb5e738c94@calendar-sync.conwaypto.org
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=America/Chicago:20261218T110000
+DTEND;TZID=America/Chicago:20261218T120000
+SUMMARY:Conway Cheer State Competition Send-Off
+CATEGORIES:ATHLETICS
+LOCATION:Old Fieldhouse (departure)\; Bank OZK Arena\, Hot Springs (perfor
+ mance)
+DESCRIPTION:Conway Cheer heads to State. The team leaves the old fieldhous
+ e at 11:00 am — come help send them off. They perform at 1:45 PM at Bank
+  OZK Arena in Hot Springs. Tickets available on GoFan.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-a31dc9932cb9@calendar-sync.conwaypto.org
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Chicago:20261219T070000
@@ -413,6 +354,17 @@ DESCRIPTION:Second day of the John Stanton Classic basketball tournament\;
   the Wampus Cats play twice over the two days.
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-c6eb02789011@calendar-sync.conwaypto.org
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Holiday Break - No School
+CATEGORIES:ACADEMICS
+DESCRIPTION:Conway Public Schools will be closed for Holiday Break from Mo
+ nday\, December 21\, 2026\, through Monday\, January 4\, 2027. Students re
+ turn to class on Tuesday\, January 5\, 2027.
+END:VEVENT
+BEGIN:VEVENT
 UID:ical-91dcfda6b16a@calendar-sync.conwaypto.org
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -451,6 +403,28 @@ SUMMARY:Boys Varsity Basketball at Flippin Bad Boy Mowers Tournament
 CATEGORIES:ATHLETICS
 LOCATION:Highland HS
 DESCRIPTION:Boys Varsity Basketball at Flippin Bad Boy Mowers Tournament
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-bd7a186affb9@calendar-sync.conwaypto.org
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/Chicago:20261228T130000
+DTEND;TZID=America/Chicago:20261228T160000
+SUMMARY:Girls Varsity Basketball at Weiss\, TX
+CATEGORIES:ATHLETICS
+LOCATION:Duncanville High School
+DESCRIPTION:Girls Varsity Basketball at Weiss\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
+CATEGORIES:ATHLETICS
+LOCATION:Duncanville\, Texas
+DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
+ c\, December 28–30\, with 32 teams in the tournament field. They open pl
+ ay against Weiss (TX). A link to watch live will be shared soon.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -602,6 +576,15 @@ LOCATION:Buzz Bolding Arena
 DESCRIPTION:Girls JV Basketball vs Little Rock Southwest
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-2894d514d30e@calendar-sync.conwaypto.org
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Students Return from Holiday Break
+CATEGORIES:ACADEMICS
+DESCRIPTION:Students return to class following Holiday Break.
+END:VEVENT
+BEGIN:VEVENT
 UID:ical-2a55ffcc39a7@calendar-sync.conwaypto.org
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
@@ -616,7 +599,7 @@ DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Young Democrats Meeting
 CATEGORIES:ACTIVITIES
-LOCATION:Room 263
+LOCATION:Room 263\, Conway High School
 DESCRIPTION:The Young Democrats meet during both lunches to discuss spring
   semester events and updates around the city\, state\, nation\, and world.
   New members welcome.
@@ -679,8 +662,8 @@ DTEND;VALUE=DATE:20270108
 SUMMARY:Transcript Requests Resume
 CATEGORIES:ACADEMICS
 LOCATION:CHS Counseling Center
-DESCRIPTION:Transcript requests resume and will include first semester gra
- des.
+DESCRIPTION:Transcript requests resume in the counseling center and will i
+ nclude first semester grades.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0e3604789356@calendar-sync.conwaypto.org
@@ -1314,9 +1297,9 @@ SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
 DESCRIPTION:ACT Prep virtual sessions in English\, Science\, Math\, and Re
- ading\, Monday through Thursday beginning February 1 through February 18\,
-  from 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all four. 
- Register at uca.edu/outreach/testprep/.
+ ading run Monday through Thursday beginning February 1 through February 18
+ \, in sessions from 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 
+ for all four. Register at uca.edu/outreach/testprep/.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -1333,11 +1316,10 @@ UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Deadline: Jostens Price Increase Begins
+SUMMARY:Deadline: Jostens Online Order Price Increase
 CATEGORIES:ACADEMICS
-DESCRIPTION:Online-only Jostens orders\; price increase starts Monday\, Fe
- bruary 1. Order caps\, gowns\, and grad items before the increase. Contact
- : (479) 968-3269\, harrelloffice@jostens.com.
+DESCRIPTION:Price increase for Jostens online orders (cap & gown and gradu
+ ation items) begins Monday\, February 1. Order before the increase.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-40d28b30c725@calendar-sync.conwaypto.org
@@ -1467,7 +1449,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir tryouts\, all day.
+DESCRIPTION:All-day All-State Choir tryouts for CHS choir students.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -1728,8 +1710,8 @@ DTEND;TZID=America/Chicago:20270218T195000
 SUMMARY:UCA ACT Prep Virtual Sessions End
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:Final day of the UCA ACT Prep Virtual Sessions series held Mon
- day through Thursday.
+DESCRIPTION:Final day of the UCA ACT Prep virtual session series\, held Mo
+ nday through Thursday at 5:00-6:20 pm or 6:30-7:50 pm.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-faa9c22924a4@calendar-sync.conwaypto.org
@@ -1771,6 +1753,16 @@ SUMMARY:Boys JV Basketball vs Little Rock Central
 CATEGORIES:ATHLETICS
 LOCATION:CHS PE Gym
 DESCRIPTION:Boys JV Basketball vs Little Rock Central
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-69989186d86a@calendar-sync.conwaypto.org
+DTSTAMP:20270221T000000Z
+DTSTART;TZID=America/Chicago:20270221T153000
+DTEND;TZID=America/Chicago:20270221T183000
+SUMMARY:Girls JV Softball vs Blue Vs. White Game Intersquad Scrimmage
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls JV Softball vs Blue Vs. White Game Intersquad Scrimmage
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a5e48d9d1c64@calendar-sync.conwaypto.org
@@ -2011,6 +2003,16 @@ LOCATION:Sheridan High School
 DESCRIPTION:Girls Varsity Softball at Sheridan
 END:VEVENT
 BEGIN:VEVENT
+UID:athletics-36fb400ad332@calendar-sync.conwaypto.org
+DTSTAMP:20270301T000000Z
+DTSTART;TZID=America/Chicago:20270301T180000
+DTEND;TZID=America/Chicago:20270301T210000
+SUMMARY:Girls JV Softball at Sheridan
+CATEGORIES:ATHLETICS
+LOCATION:Sheridan High School
+DESCRIPTION:Girls JV Softball at Sheridan
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-91fd0cd34826@calendar-sync.conwaypto.org
 DTSTAMP:20270301T000000Z
 DTSTART;TZID=America/Chicago:20270301T173000
@@ -2201,6 +2203,16 @@ LOCATION:Russellville High School
 DESCRIPTION:Girls Varsity Softball at Russellville
 END:VEVENT
 BEGIN:VEVENT
+UID:athletics-f71db014a793@calendar-sync.conwaypto.org
+DTSTAMP:20270308T000000Z
+DTSTART;TZID=America/Chicago:20270308T183000
+DTEND;TZID=America/Chicago:20270308T213000
+SUMMARY:Girls JV Softball at Russellville
+CATEGORIES:ATHLETICS
+LOCATION:Russellville High School
+DESCRIPTION:Girls JV Softball at Russellville
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-53ef6e144c2a@calendar-sync.conwaypto.org
 DTSTAMP:20270309T000000Z
 DTSTART;TZID=America/Chicago:20270309T160000
@@ -2324,10 +2336,10 @@ UID:athletics-1c4bf438ce3e@calendar-sync.conwaypto.org
 DTSTAMP:20270312T000000Z
 DTSTART;TZID=America/Chicago:20270312T170000
 DTEND;TZID=America/Chicago:20270312T200000
-SUMMARY:Girls Varsity Softball vs TBA Central Arkansas Shootout
+SUMMARY:Girls Varsity Softball vs Rogers Central Arkansas Shootout
 CATEGORIES:ATHLETICS
 LOCATION:Lady Cat Field
-DESCRIPTION:Girls Varsity Softball vs TBA Central Arkansas Shootout
+DESCRIPTION:Girls Varsity Softball vs Rogers Central Arkansas Shootout
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-a5c6c171b3e7@calendar-sync.conwaypto.org
@@ -2350,22 +2362,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:athletics-30e42632a1e6@calendar-sync.conwaypto.org
 DTSTAMP:20270313T000000Z
-DTSTART;TZID=America/Chicago:20270313T120000
-DTEND;TZID=America/Chicago:20270313T150000
-SUMMARY:Girls Varsity Softball vs TBA Central Arkansas Shootout
+DTSTART;TZID=America/Chicago:20270313T140000
+DTEND;TZID=America/Chicago:20270313T170000
+SUMMARY:Girls Varsity Softball vs Valley View
 CATEGORIES:ATHLETICS
 LOCATION:Lady Cat Field
-DESCRIPTION:Girls Varsity Softball vs TBA Central Arkansas Shootout
+DESCRIPTION:Girls Varsity Softball vs Valley View
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-30e42632a1e6@calendar-sync.conwaypto.org
 DTSTAMP:20270313T000000Z
 DTSTART;TZID=America/Chicago:20270313T160000
 DTEND;TZID=America/Chicago:20270313T190000
-SUMMARY:Girls Varsity Softball vs TBA Central Arkansas Shootout
+SUMMARY:Girls Varsity Softball vs Sylvan Hills
 CATEGORIES:ATHLETICS
 LOCATION:Lady Cat Field
-DESCRIPTION:Girls Varsity Softball vs TBA Central Arkansas Shootout
+DESCRIPTION:Girls Varsity Softball vs Sylvan Hills
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-b019051d463e@calendar-sync.conwaypto.org
@@ -2395,6 +2407,16 @@ SUMMARY:Boys Freshman Baseball at Cabot
 CATEGORIES:ATHLETICS
 LOCATION:Cabot High School
 DESCRIPTION:Boys Freshman Baseball at Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-5b4910b00281@calendar-sync.conwaypto.org
+DTSTAMP:20270315T000000Z
+DTSTART;TZID=America/Chicago:20270315T183000
+DTEND;TZID=America/Chicago:20270315T213000
+SUMMARY:Girls JV Softball vs Bauxite
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls JV Softball vs Bauxite
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-895d96957d4b@calendar-sync.conwaypto.org
@@ -2443,6 +2465,16 @@ DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Staat of 4th 9 Weeks
 CATEGORIES:ACADEMICS
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-3ddc00ce96b4@calendar-sync.conwaypto.org
+DTSTAMP:20270316T000000Z
+DTSTART;TZID=America/Chicago:20270316T183000
+DTEND;TZID=America/Chicago:20270316T213000
+SUMMARY:Girls JV Softball vs Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls JV Softball vs Jonesboro
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-5effd444d4e1@calendar-sync.conwaypto.org
