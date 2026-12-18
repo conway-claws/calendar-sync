@@ -23,49 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-796ac3384155@calendar-sync.conwaypto.org
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Swim & Dive Meet at Hendrix
-CATEGORIES:ATHLETICS
-LOCATION:Hendrix College
-DESCRIPTION:Last chance to see the Conway High Swim & Dive team compete be
- fore Christmas Break. Tickets available via GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-732c080ef7ea@calendar-sync.conwaypto.org
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Jersey Mike's Fundraiser for CHS Bowling
-CATEGORIES:ATHLETICS
-LOCATION:Jersey Mike's
-DESCRIPTION:Support Conway High School Bowling by eating at Jersey Mike's.
-  Mention the Conway High School Bowling Fundraiser or use code JMGIVES in 
- the app.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-a0bda2a38f14@calendar-sync.conwaypto.org
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T160000
-DTEND;TZID=America/Chicago:20261217T190000
-SUMMARY:Boys Varsity Bowling vs Varsity Total Pin
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Boys Varsity Bowling vs Varsity Total Pin
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-e99a13d623d0@calendar-sync.conwaypto.org
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T160000
-DTEND;TZID=America/Chicago:20261217T190000
-SUMMARY:Girls Varsity Bowling vs Varsity Total Pin
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Girls Varsity Bowling vs Varsity Total Pin
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-ce68d23cb943@calendar-sync.conwaypto.org
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
@@ -157,9 +114,10 @@ SUMMARY:Conway Cheer State Competition Send-Off
 CATEGORIES:ATHLETICS
 LOCATION:Old Fieldhouse (departure)\; Bank OZK Arena\, Hot Springs (perfor
  mance)
-DESCRIPTION:Conway Cheer heads to State. The team leaves the old fieldhous
- e at 11:00 am — come help send them off. They perform at 1:45 PM at Bank
-  OZK Arena in Hot Springs. Tickets available on GoFan.
+DESCRIPTION:Conway Cheer heads to the State competition\, leaving the old 
+ fieldhouse at 11:00 a.m. Community members are invited to help send them o
+ ff. The team performs at 1:45 PM at Bank OZK Arena in Hot Springs. Tickets
+  available on GoFan.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-a31dc9932cb9@calendar-sync.conwaypto.org
@@ -249,12 +207,12 @@ UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
+SUMMARY:Lady Cats Basketball at 76th Annual Sandra Meadows Classic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c\, December 28–30\, with 32 teams in the tournament field. They open pl
- ay against Weiss (TX). A link to watch live will be shared soon.
+ c\, December 28-30\, with 32 teams in the field. They open play against We
+ iss (TX). A live-watch link will be shared.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -1969,5 +1927,75 @@ SUMMARY:Boys Varsity Baseball vs Cabot
 CATEGORIES:ATHLETICS
 LOCATION:Conway
 DESCRIPTION:Boys Varsity Baseball vs Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-4f8e633a22d7@calendar-sync.conwaypto.org
+DTSTAMP:20270318T000000Z
+DTSTART;TZID=America/Chicago:20270318T173000
+DTEND;TZID=America/Chicago:20270318T203000
+SUMMARY:Girls Varsity Soccer at Southwest *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:Little Rock Southwest High School
+DESCRIPTION:Girls Varsity Soccer at Southwest *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-7e3a4c67efc1@calendar-sync.conwaypto.org
+DTSTAMP:20270318T000000Z
+DTSTART;TZID=America/Chicago:20270318T170000
+DTEND;TZID=America/Chicago:20270318T200000
+SUMMARY:Girls Varsity Softball vs Central
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs Central
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-824e9f2aa725@calendar-sync.conwaypto.org
+DTSTAMP:20270318T000000Z
+DTSTART;TZID=America/Chicago:20270318T183000
+DTEND;TZID=America/Chicago:20270318T213000
+SUMMARY:Girls JV Softball vs Central
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls JV Softball vs Central
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-b2efbca22ec2@calendar-sync.conwaypto.org
+DTSTAMP:20270318T000000Z
+DTSTART;TZID=America/Chicago:20270318T170000
+DTEND;TZID=America/Chicago:20270318T200000
+SUMMARY:Boys JV Baseball at Cabot
+CATEGORIES:ATHLETICS
+LOCATION:Cabot
+DESCRIPTION:Boys JV Baseball at Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-d9c83cb8c758@calendar-sync.conwaypto.org
+DTSTAMP:20270318T000000Z
+DTSTART;TZID=America/Chicago:20270318T190000
+DTEND;TZID=America/Chicago:20270318T220000
+SUMMARY:Boys Varsity Soccer at SouthWest JVG/VG/VB
+CATEGORIES:ATHLETICS
+LOCATION:LR Southwest HS
+DESCRIPTION:Boys Varsity Soccer at SouthWest JVG/VG/VB
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-fc68b349c06e@calendar-sync.conwaypto.org
+DTSTAMP:20270318T000000Z
+DTSTART;TZID=America/Chicago:20270318T160000
+DTEND;TZID=America/Chicago:20270318T190000
+SUMMARY:Girls JV Soccer at Little Rock Southwest *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:Little Rock Southwest High School
+DESCRIPTION:Girls JV Soccer at Little Rock Southwest *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-fff686fcd630@calendar-sync.conwaypto.org
+DTSTAMP:20270318T000000Z
+DTSTART;TZID=America/Chicago:20270318T170000
+DTEND;TZID=America/Chicago:20270318T200000
+SUMMARY:Boys Varsity Baseball at Cabot
+CATEGORIES:ATHLETICS
+LOCATION:Cabot
+DESCRIPTION:Boys Varsity Baseball at Cabot
 END:VEVENT
 END:VCALENDAR
