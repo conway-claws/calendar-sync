@@ -23,86 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-711004a6ae86@calendar-sync.conwaypto.org
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Semester Exams
-CATEGORIES:ACADEMICS
-LOCATION:Conway High School
-DESCRIPTION:Semester exams — students should bring a fully charged Chrom
- ebook\; loaner Chromebooks will not be available.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-ce68d23cb943@calendar-sync.conwaypto.org
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Footprints Floors Lady Cat Invitational (Wrestling)
-CATEGORIES:ATHLETICS
-DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
- Invitational. Tickets available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:orchestra-89f04e180c38@calendar-sync.conwaypto.org
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T141000
-DTEND;TZID=America/Chicago:20261217T144000
-SUMMARY:CSMS Holiday Assembly
-CATEGORIES:ACADEMICS
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-3ce69b2f59d6@calendar-sync.conwaypto.org
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T160000
-DTEND;TZID=America/Chicago:20261217T170000
-SUMMARY:CHS Bowling Total Pin Match
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Come out and support your favorite CHS bowler in the Total Pin
-  match at Conway Family Bowl starting at 4:00.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-228af9fa9ea4@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T000000
-DTEND;TZID=America/Chicago:20261218T030000
-SUMMARY:Girls Varsity Cheer at State
-CATEGORIES:ATHLETICS
-LOCATION:Hot Springs
-DESCRIPTION:Girls Varsity Cheer at State
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-66b648e067d0@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T183000
-DTEND;TZID=America/Chicago:20261218T213000
-SUMMARY:Boys Varsity Basketball vs Lincoln Prep\, (KC) The Classic
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Boys Varsity Basketball vs Lincoln Prep\, (KC) The Classic
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-8fd86ac04cf9@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T150000
-DTEND;TZID=America/Chicago:20261218T180000
-SUMMARY:Girls Varsity Wrestling at Bring the Hammer
-CATEGORIES:ATHLETICS
-LOCATION:Cabot High
-DESCRIPTION:Girls Varsity Wrestling at Bring the Hammer
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-9db325c0a322@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T150000
-DTEND;TZID=America/Chicago:20261218T180000
-SUMMARY:Boys Varsity Wrestling at Bring the Hammer
-CATEGORIES:ATHLETICS
-LOCATION:Cabot High
-DESCRIPTION:Boys Varsity Wrestling at Bring the Hammer
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-51c3b2da9c5f@calendar-sync.conwaypto.org
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -148,22 +68,6 @@ CATEGORIES:ATHLETICS
 LOCATION:Conway High School
 DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
  Invitational. Tickets available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:ical-2439c1f93437@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:End of 2nd 9 Weeks
-CATEGORIES:ACADEMICS
-END:VEVENT
-BEGIN:VEVENT
-UID:ical-bc65622e37c8@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T080000
-DTEND;TZID=America/Chicago:20261218T153500
-SUMMARY:Make-up Semester Exams (*admin approval)
-CATEGORIES:ACADEMICS
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-850c4e16f1b2@calendar-sync.conwaypto.org
@@ -239,8 +143,7 @@ DTEND;VALUE=DATE:20261222
 SUMMARY:Holiday Break - Conway Public Schools Closed
 CATEGORIES:ACADEMICS
 DESCRIPTION:Conway Public Schools will be closed for Holiday Break from Mo
- nday\, December 21\, 2026\, through Monday\, January 4\, 2027. Students re
- turn to class Tuesday\, January 5\, 2027.
+ nday\, December 21\, 2026\, through Monday\, January 4\, 2027.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-91dcfda6b16a@calendar-sync.conwaypto.org
@@ -297,12 +200,12 @@ UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Lady Cats Basketball at 76th Annual Sandra Meadows Classic
+SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c\, December 28-30\, with 32 teams in the field. They open play against We
- iss (TX). A live-watch link will be shared.
+ c\, December 28-30\, with 32 teams in the field. Conway opens play against
+  Weiss (TX). A live-watch link will be shared.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -479,8 +382,8 @@ SUMMARY:Young Democrats Meeting
 CATEGORIES:ACTIVITIES
 LOCATION:Room 263
 DESCRIPTION:The Young Democrats meet during both lunches to discuss Spring
-  Semester events and updates on events around the city\, state\, nation\, 
- and world. New members welcome.
+  Semester events and updates around the city\, state\, nation\, and world.
+  New members welcome.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
@@ -1174,10 +1077,10 @@ DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:ACT Prep virtual sessions in English\, Science\, Math\, and Re
- ading run Monday through Thursday until February 18\, with sessions at 5:0
- 0-6:20 pm or 6:30-7:50 pm. $40 for one subject or $150 for all four. Regis
- ter at uca.edu/outreach/testprep/
+DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
+ eading\, Monday through Thursday through February 18\, from 5:00-6:20 pm o
+ r 6:30-7:50 pm. $40 per subject or $150 for all four. Register at uca.edu/
+ outreach/testprep/
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -1194,10 +1097,10 @@ UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Deadline: Jostens Online Order Price Increase
+SUMMARY:Deadline: Jostens Cap & Gown Price Increase
 CATEGORIES:ACADEMICS
-DESCRIPTION:Price increase begins for Jostens online cap\, gown\, and grad
- uation orders. Order before this date to avoid the increase.
+DESCRIPTION:Online orders only — Jostens price increase starts Monday\, 
+ February 1st. Order cap & gown before the increase.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-40d28b30c725@calendar-sync.conwaypto.org
@@ -1327,7 +1230,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-day All-State Choir tryouts for CHS choir students.
+DESCRIPTION:All-State Choir tryouts\, all day.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -1579,6 +1482,19 @@ SUMMARY:Girls Varsity Soccer vs Blue vs White Match
 CATEGORIES:ATHLETICS
 LOCATION:John McConnell Stadium
 DESCRIPTION:Girls Varsity Soccer vs Blue vs White Match
+END:VEVENT
+BEGIN:VEVENT
+UID:newsletter-c09a04c1b966@calendar-sync.conwaypto.org
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Arkansas Seal of Biliteracy Testing Session
+CATEGORIES:ACADEMICS
+LOCATION:Lecture Hall
+DESCRIPTION:Large testing session for students applying for the Arkansas S
+ eal of Biliteracy who lack a qualifying test score. Contact Mrs. Caplan (c
+ apland@conwayschools.info) or visit room 609 of the Annex building to rese
+ rve a test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
@@ -2486,5 +2402,15 @@ SUMMARY:Boys Varsity Baseball at Cabot
 CATEGORIES:ATHLETICS
 LOCATION:Cabot
 DESCRIPTION:Boys Varsity Baseball at Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-019f3a1594d4@calendar-sync.conwaypto.org
+DTSTAMP:20270319T000000Z
+DTSTART;TZID=America/Chicago:20270319T180000
+DTEND;TZID=America/Chicago:20270319T210000
+SUMMARY:Girls Varsity Softball at TBA Blazer Blast
+CATEGORIES:ATHLETICS
+LOCATION:Southside Sports Complex
+DESCRIPTION:Girls Varsity Softball at TBA Blazer Blast
 END:VEVENT
 END:VCALENDAR

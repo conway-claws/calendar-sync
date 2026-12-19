@@ -23,67 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-ce68d23cb943@calendar-sync.conwaypto.org
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Footprints Floors Lady Cat Invitational (Wrestling)
-CATEGORIES:ATHLETICS
-DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
- Invitational. Tickets available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-3ce69b2f59d6@calendar-sync.conwaypto.org
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T160000
-DTEND;TZID=America/Chicago:20261217T170000
-SUMMARY:CHS Bowling Total Pin Match
-CATEGORIES:ATHLETICS
-LOCATION:Conway Family Bowl
-DESCRIPTION:Come out and support your favorite CHS bowler in the Total Pin
-  match at Conway Family Bowl starting at 4:00.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-228af9fa9ea4@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T000000
-DTEND;TZID=America/Chicago:20261218T030000
-SUMMARY:Girls Varsity Cheer at State
-CATEGORIES:ATHLETICS
-LOCATION:Hot Springs
-DESCRIPTION:Girls Varsity Cheer at State
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-66b648e067d0@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T183000
-DTEND;TZID=America/Chicago:20261218T213000
-SUMMARY:Boys Varsity Basketball vs Lincoln Prep\, (KC) The Classic
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Boys Varsity Basketball vs Lincoln Prep\, (KC) The Classic
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-8fd86ac04cf9@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T150000
-DTEND;TZID=America/Chicago:20261218T180000
-SUMMARY:Girls Varsity Wrestling at Bring the Hammer
-CATEGORIES:ATHLETICS
-LOCATION:Cabot High
-DESCRIPTION:Girls Varsity Wrestling at Bring the Hammer
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-9db325c0a322@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T150000
-DTEND;TZID=America/Chicago:20261218T180000
-SUMMARY:Boys Varsity Wrestling at Bring the Hammer
-CATEGORIES:ATHLETICS
-LOCATION:Cabot High
-DESCRIPTION:Boys Varsity Wrestling at Bring the Hammer
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-51c3b2da9c5f@calendar-sync.conwaypto.org
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -207,12 +146,12 @@ UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Lady Cats Basketball at 76th Annual Sandra Meadows Classic
+SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c\, December 28-30\, with 32 teams in the field. They open play against We
- iss (TX). A live-watch link will be shared.
+ c\, December 28-30\, with 32 teams in the field. Conway opens play against
+  Weiss (TX). A live-watch link will be shared.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -1997,5 +1936,15 @@ SUMMARY:Boys Varsity Baseball at Cabot
 CATEGORIES:ATHLETICS
 LOCATION:Cabot
 DESCRIPTION:Boys Varsity Baseball at Cabot
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-019f3a1594d4@calendar-sync.conwaypto.org
+DTSTAMP:20270319T000000Z
+DTSTART;TZID=America/Chicago:20270319T180000
+DTEND;TZID=America/Chicago:20270319T210000
+SUMMARY:Girls Varsity Softball at TBA Blazer Blast
+CATEGORIES:ATHLETICS
+LOCATION:Southside Sports Complex
+DESCRIPTION:Girls Varsity Softball at TBA Blazer Blast
 END:VEVENT
 END:VCALENDAR
