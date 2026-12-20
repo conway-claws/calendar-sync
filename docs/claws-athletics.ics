@@ -23,72 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-51c3b2da9c5f@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:John Stanton Classic presented by Bank OZK (Day 1)
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Basketball tournament featuring the Wampus Cats and several ot
- her top teams from around the state.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-e34110007ab1@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Footprints Floors Lady Cat Invitational
-CATEGORIES:ATHLETICS
-LOCATION:Conway High School
-DESCRIPTION:Come cheer on the Lady Cats at the Footprints Floors Lady Cat 
- Invitational. Tickets available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-52eb5e738c94@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T110000
-DTEND;TZID=America/Chicago:20261218T120000
-SUMMARY:Conway Cheer State Competition Send-Off
-CATEGORIES:ATHLETICS
-LOCATION:Old Fieldhouse (departure)\; Bank OZK Arena\, Hot Springs (perfor
- mance)
-DESCRIPTION:Conway Cheer heads to the State competition\, leaving the old 
- fieldhouse at 11:00 a.m. Community members are invited to help send them o
- ff. The team performs at 1:45 PM at Bank OZK Arena in Hot Springs. Tickets
-  available on GoFan.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-a31dc9932cb9@calendar-sync.conwaypto.org
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=America/Chicago:20261219T070000
-DTEND;TZID=America/Chicago:20261219T100000
-SUMMARY:Girls Varsity Wrestling at Bring the Hammer
-CATEGORIES:ATHLETICS
-LOCATION:Cabot High
-DESCRIPTION:Girls Varsity Wrestling at Bring the Hammer
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-aef0e0ce2e7a@calendar-sync.conwaypto.org
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=America/Chicago:20261219T070000
-DTEND;TZID=America/Chicago:20261219T100000
-SUMMARY:Boys Varsity Wrestling at Bring the Hammer
-CATEGORIES:ATHLETICS
-LOCATION:Cabot High
-DESCRIPTION:Boys Varsity Wrestling at Bring the Hammer
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-bbb70f95c5ed@calendar-sync.conwaypto.org
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=America/Chicago:20261219T140000
-DTEND;TZID=America/Chicago:20261219T170000
-SUMMARY:Boys Varsity Basketball vs LR Catholic  The Classic
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Boys Varsity Basketball vs LR Catholic  The Classic
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-a80c68a28a50@calendar-sync.conwaypto.org
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -146,12 +80,12 @@ UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
+SUMMARY:Lady Cats at Sandra Meadows Classic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
  c\, December 28-30\, with 32 teams in the field. Conway opens play against
-  Weiss (TX). A live-watch link will be shared.
+  Weiss (TX).
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -1946,5 +1880,45 @@ SUMMARY:Girls Varsity Softball at TBA Blazer Blast
 CATEGORIES:ATHLETICS
 LOCATION:Southside Sports Complex
 DESCRIPTION:Girls Varsity Softball at TBA Blazer Blast
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2431764e9232@calendar-sync.conwaypto.org
+DTSTAMP:20270320T000000Z
+DTSTART;TZID=America/Chicago:20270320T130000
+DTEND;TZID=America/Chicago:20270320T160000
+SUMMARY:Boys Varsity Baseball at Shiloh Christian
+CATEGORIES:ATHLETICS
+LOCATION:Shiloh Christian
+DESCRIPTION:Boys Varsity Baseball at Shiloh Christian
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-8a7dbc2e324f@calendar-sync.conwaypto.org
+DTSTAMP:20270320T000000Z
+DTSTART;TZID=America/Chicago:20270320T120000
+DTEND;TZID=America/Chicago:20270320T150000
+SUMMARY:Girls Varsity Softball at TBA Blazer Blast
+CATEGORIES:ATHLETICS
+LOCATION:Southside Sports Complex
+DESCRIPTION:Girls Varsity Softball at TBA Blazer Blast
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-8a7dbc2e324f@calendar-sync.conwaypto.org
+DTSTAMP:20270320T000000Z
+DTSTART;TZID=America/Chicago:20270320T120000
+DTEND;TZID=America/Chicago:20270320T150000
+SUMMARY:Girls Varsity Softball at TBA Blazer Blast
+CATEGORIES:ATHLETICS
+LOCATION:Southside Sports Complex
+DESCRIPTION:Girls Varsity Softball at TBA Blazer Blast
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-8ddac82f4398@calendar-sync.conwaypto.org
+DTSTAMP:20270320T000000Z
+DTSTART;TZID=America/Chicago:20270320T130000
+DTEND;TZID=America/Chicago:20270320T160000
+SUMMARY:Boys Freshman Baseball at Shiloh Christian
+CATEGORIES:ATHLETICS
+LOCATION:Shiloh Christian
+DESCRIPTION:Boys Freshman Baseball at Shiloh Christian
 END:VEVENT
 END:VCALENDAR

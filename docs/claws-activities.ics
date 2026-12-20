@@ -23,31 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-a4e15976f0af@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T100000
-DTEND;TZID=America/Chicago:20261218T120000
-SUMMARY:CATS in Community Food Distribution
-CATEGORIES:ACTIVITIES
-LOCATION:Conway High School Roundabout (enter from Arena entrance off West
- ern Street)
-DESCRIPTION:CPSD food distribution to support families needing additional 
- food and resources during the December holiday break. Food boxes distribut
- ed first-come\, first-served while supplies last or until noon.
-END:VEVENT
-BEGIN:VEVENT
-UID:feed-c2fbaeb2d307@calendar-sync.conwaypto.org
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:2nd Annual Free Haircut & Hair Event
-CATEGORIES:ACTIVITIES
-LOCATION:Conway High School
-DESCRIPTION:Picture Perfect barbers return to provide free haircuts\, plus
-  a stylist offering edge touch-ups and trims. Spots are limited — sign u
- p via the Google Form.
-END:VEVENT
-BEGIN:VEVENT
 UID:newsletter-06caccf045ba@calendar-sync.conwaypto.org
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
@@ -56,8 +31,8 @@ SUMMARY:Young Democrats Meeting
 CATEGORIES:ACTIVITIES
 LOCATION:Room 263
 DESCRIPTION:The Young Democrats meet during both lunches to discuss Spring
-  Semester events and updates around the city\, state\, nation\, and world.
-  New members welcome.
+  Semester events and updates on events around the city\, state\, nation\, 
+ and world. New members welcome.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-345f1ec3c798@calendar-sync.conwaypto.org
