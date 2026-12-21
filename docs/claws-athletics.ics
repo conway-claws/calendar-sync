@@ -23,17 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-a80c68a28a50@calendar-sync.conwaypto.org
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:John Stanton Classic presented by Bank OZK (Day 2)
-CATEGORIES:ATHLETICS
-LOCATION:Buzz Bolding Arena
-DESCRIPTION:Second day of the John Stanton Classic basketball tournament\;
-  the Wampus Cats play twice over the two days.
-END:VEVENT
-BEGIN:VEVENT
 UID:rss-f948e65f5be0@calendar-sync.conwaypto.org
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261222
@@ -80,12 +69,12 @@ UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Lady Cats at Sandra Meadows Classic
+SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c\, December 28-30\, with 32 teams in the field. Conway opens play against
-  Weiss (TX).
+ c\, December 28-30\, with 32 teams in the field. They open play against We
+ iss (TX).
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -1920,5 +1909,15 @@ SUMMARY:Boys Freshman Baseball at Shiloh Christian
 CATEGORIES:ATHLETICS
 LOCATION:Shiloh Christian
 DESCRIPTION:Boys Freshman Baseball at Shiloh Christian
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2e7965f9d892@calendar-sync.conwaypto.org
+DTSTAMP:20270321T000000Z
+DTSTART;TZID=America/Chicago:20270321T000000
+DTEND;TZID=America/Chicago:20270321T030000
+SUMMARY:Boys Varsity Baseball at Spring Break Tournament
+CATEGORIES:ATHLETICS
+LOCATION:Orange Beach
+DESCRIPTION:Boys Varsity Baseball at Spring Break Tournament
 END:VEVENT
 END:VCALENDAR
