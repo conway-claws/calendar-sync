@@ -266,13 +266,12 @@ UID:newsletter-06caccf045ba@calendar-sync.conwaypto.org
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Young Democrats Spring Semester Meeting
-CATEGORIES:ACADEMICS
+SUMMARY:Young Democrats Meeting
+CATEGORIES:ACTIVITIES
 LOCATION:Room 263
-DESCRIPTION:The Young Democrats will meet during both lunches in room 263 
- to discuss events for the Spring Semester along with updates on events aro
- und the city\, state\, nation\, and world at the start of 2027. New member
- s are welcomed!
+DESCRIPTION:The Young Democrats meet during both lunches to discuss Spring
+  Semester events and updates on local\, state\, national\, and world news.
+  New members welcome.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
@@ -966,10 +965,10 @@ DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
- eading beginning February 1st\, Monday through Thursday until February 18t
- h\, from 5:00-6:20 pm or 6:30-7:50 pm. $40 for one subject or $150 for all
-  four. Register at uca.edu/outreach/testprep/.
+DESCRIPTION:ACT Prep virtual sessions in English\, Science\, Math\, and Re
+ ading run Monday through Thursday from February 1 until February 18\, offe
+ red 5:00-6:20 pm or 6:30-7:50 pm. $40 for one subject or $150 for all four
+ . Register at uca.edu/outreach/testprep/.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -988,9 +987,9 @@ DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Jostens Online Order Price Increase
 CATEGORIES:ACADEMICS
-DESCRIPTION:Jostens online orders only — price increase starts Monday\, 
- February 1st. Order caps\, gowns\, and graduation items before the increas
- e. Contact: (479) 968-3269 or harrelloffice@jostens.com.
+DESCRIPTION:Deadline to order cap\, gown\, and graduation items online fro
+ m Jostens before a price increase begins. Contact: (479) 968-3269 or harre
+ lloffice@jostens.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-40d28b30c725@calendar-sync.conwaypto.org
@@ -1120,7 +1119,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir Tryouts\, all day.
+DESCRIPTION:All-State Choir tryouts\, all day.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -1381,10 +1380,10 @@ DTEND;VALUE=DATE:20270218
 SUMMARY:Arkansas Seal of Biliteracy Testing Session
 CATEGORIES:ACADEMICS
 LOCATION:Lecture Hall
-DESCRIPTION:Large testing session for students who want to apply for the A
- rkansas Seal of Biliteracy but lack a qualifying test score. Almost any la
- nguage can be tested. Email Mrs. Caplan (capland@conwayschools.info) or vi
- sit room 609 of the Annex building to reserve a test.
+DESCRIPTION:Large testing session for students applying for the Arkansas S
+ eal of Biliteracy who lack a qualifying test score. Contact Mrs. Caplan (c
+ apland@conwayschools.info) or room 609 of the Annex building to reserve a 
+ test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
@@ -2352,5 +2351,33 @@ SUMMARY:Boys Varsity Baseball at Spring Break Tournament
 CATEGORIES:ATHLETICS
 LOCATION:Orange Beach
 DESCRIPTION:Boys Varsity Baseball at Spring Break Tournament
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-ac0fc4aa8300@calendar-sync.conwaypto.org
+DTSTAMP:20270322T000000Z
+DTSTART;TZID=America/Chicago:20270322T140000
+DTEND;TZID=America/Chicago:20270322T170000
+SUMMARY:Boys Varsity Baseball at Loretto
+CATEGORIES:ATHLETICS
+LOCATION:Orange Beach High School
+DESCRIPTION:Boys Varsity Baseball at Loretto
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-b8a4ee22ab4a@calendar-sync.conwaypto.org
+DTSTAMP:20270322T000000Z
+DTSTART;TZID=America/Chicago:20270322T163000
+DTEND;TZID=America/Chicago:20270322T193000
+SUMMARY:Boys Varsity Baseball at Tuscaloosa County
+CATEGORIES:ATHLETICS
+LOCATION:Orange Beach High School
+DESCRIPTION:Boys Varsity Baseball at Tuscaloosa County
+END:VEVENT
+BEGIN:VEVENT
+UID:ical-ea457339e17d@calendar-sync.conwaypto.org
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270327
+SUMMARY:Spring Break (Students & Staff Dismissed)
+CATEGORIES:ACADEMICS
 END:VEVENT
 END:VCALENDAR
