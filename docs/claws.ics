@@ -23,16 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rss-f948e65f5be0@calendar-sync.conwaypto.org
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:John Stanton Classic
-CATEGORIES:ATHLETICS
-DESCRIPTION:The John Stanton Classic basketball event\, supported by title
-  and game sponsors.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-1cd7e5f54d66@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/Chicago:20261228T120000
@@ -73,8 +63,8 @@ SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c December 28-30 against a 32-team field\, opening play against Weiss (TX)
- .
+ c December 28-30 with 32 teams in the field\, opening play against Weiss (
+ TX).
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -250,9 +240,9 @@ DTEND;VALUE=DATE:20270106
 SUMMARY:Young Democrats Meeting
 CATEGORIES:ACTIVITIES
 LOCATION:Room 263
-DESCRIPTION:The Young Democrats will meet during both lunches in room 263 
- to discuss Spring Semester events along with updates on events around the 
- city\, state\, nation\, and world. New members welcome.
+DESCRIPTION:The Young Democrats will meet during both lunches to discuss S
+ pring Semester events and updates on events around the city\, state\, nati
+ on\, and world. New members welcome.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
@@ -946,10 +936,10 @@ DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
- eading\, Monday through Thursday beginning February 1 until February 18\, 
- offered 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all four
- . Register at uca.edu/outreach/testprep/.
+DESCRIPTION:ACT Prep virtual sessions for English\, Science\, Math\, and R
+ eading run Monday through Thursday through February 18\, from 5:00-6:20 pm
+  or 6:30-7:50 pm. $40 for one subject or $150 for all four. Register at uc
+ a.edu/outreach/testprep/
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -958,8 +948,8 @@ DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Jostens Price Increase (Cap & Gown / Graduation Orders)
 CATEGORIES:ACADEMICS
-DESCRIPTION:Online Jostens orders only\; price increase begins Monday\, Fe
- bruary 1. Contact: (479) 968-3269 or harrelloffice@jostens.com
+DESCRIPTION:Online orders only — Jostens price increase starts Monday\, 
+ February 1. Order cap\, gown and graduation items before the increase.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
@@ -1362,9 +1352,9 @@ SUMMARY:Arkansas Seal of Biliteracy Testing Session
 CATEGORIES:ACADEMICS
 LOCATION:Lecture Hall
 DESCRIPTION:Large testing session for students applying for the Arkansas S
- eal of Biliteracy who lack a qualifying test score. Email Mrs. Caplan (cap
- land@conwayschools.info) or visit room 609 of the Annex building to reserv
- e a test.
+ eal of Biliteracy who lack a qualifying test score. Contact Mrs. Caplan (c
+ apland@conwayschools.info) or room 609 of the Annex building to reserve a 
+ test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
@@ -2370,5 +2360,15 @@ SUMMARY:Boys Varsity Baseball at Northridge
 CATEGORIES:ATHLETICS
 LOCATION:Fairhope High School
 DESCRIPTION:Boys Varsity Baseball at Northridge
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-d9aeea50117e@calendar-sync.conwaypto.org
+DTSTAMP:20270324T000000Z
+DTSTART;TZID=America/Chicago:20270324T113000
+DTEND;TZID=America/Chicago:20270324T143000
+SUMMARY:Boys Varsity Baseball at Northside (not Arkansas)
+CATEGORIES:ATHLETICS
+LOCATION:Spanish Fort High School
+DESCRIPTION:Boys Varsity Baseball at Northside (not Arkansas)
 END:VEVENT
 END:VCALENDAR
