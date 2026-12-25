@@ -63,8 +63,8 @@ SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c December 28-30 with 32 teams in the field\, opening play against Weiss (
- TX).
+ c\, December 28-30\, with 32 teams in the field. They open play against We
+ iss (TX).
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -1949,5 +1949,15 @@ SUMMARY:Boys Varsity Baseball at Northside (not Arkansas)
 CATEGORIES:ATHLETICS
 LOCATION:Spanish Fort High School
 DESCRIPTION:Boys Varsity Baseball at Northside (not Arkansas)
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-7fd9c40a4a9a@calendar-sync.conwaypto.org
+DTSTAMP:20270325T000000Z
+DTSTART;TZID=America/Chicago:20270325T000000
+DTEND;TZID=America/Chicago:20270325T030000
+SUMMARY:Boys Varsity Baseball at TBA
+CATEGORIES:ATHLETICS
+LOCATION:TBA
+DESCRIPTION:Boys Varsity Baseball at TBA
 END:VEVENT
 END:VCALENDAR

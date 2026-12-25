@@ -63,8 +63,8 @@ SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c December 28-30 with 32 teams in the field\, opening play against Weiss (
- TX).
+ c\, December 28-30\, with 32 teams in the field. They open play against We
+ iss (TX).
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -241,8 +241,8 @@ SUMMARY:Young Democrats Meeting
 CATEGORIES:ACTIVITIES
 LOCATION:Room 263
 DESCRIPTION:The Young Democrats will meet during both lunches to discuss S
- pring Semester events and updates on events around the city\, state\, nati
- on\, and world. New members welcome.
+ pring Semester events along with updates on events around the city\, state
+ \, nation\, and world. New members welcome.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
@@ -936,10 +936,10 @@ DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:ACT Prep virtual sessions for English\, Science\, Math\, and R
- eading run Monday through Thursday through February 18\, from 5:00-6:20 pm
-  or 6:30-7:50 pm. $40 for one subject or $150 for all four. Register at uc
- a.edu/outreach/testprep/
+DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
+ eading\, Monday through Thursday until February 18\, from 5:00-6:20 pm or 
+ 6:30-7:50 pm. $40 per subject or $150 for all four. Register at uca.edu/ou
+ treach/testprep/
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -958,9 +958,8 @@ DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Jostens Online Order Price Increase
 CATEGORIES:ACADEMICS
-DESCRIPTION:Price increase for Jostens online orders (cap & gown\, graduat
- ion items) begins Monday\, February 1. Order before this date to avoid the
-  increase. Contact: (479) 968-3269 or harrelloffice@jostens.com.
+DESCRIPTION:Deadline to order cap & gown and graduation items online from 
+ Jostens before the price increase begins.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-40d28b30c725@calendar-sync.conwaypto.org
@@ -1090,7 +1089,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir tryouts\, all day.
+DESCRIPTION:All-day All-State Choir tryouts for CHS choir students.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -1353,8 +1352,8 @@ CATEGORIES:ACADEMICS
 LOCATION:Lecture Hall
 DESCRIPTION:Large testing session for students applying for the Arkansas S
  eal of Biliteracy who lack a qualifying test score. Contact Mrs. Caplan (c
- apland@conwayschools.info) or room 609 of the Annex building to reserve a 
- test.
+ apland@conwayschools.info) or visit room 609 of the Annex building to rese
+ rve a test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
@@ -2370,5 +2369,15 @@ SUMMARY:Boys Varsity Baseball at Northside (not Arkansas)
 CATEGORIES:ATHLETICS
 LOCATION:Spanish Fort High School
 DESCRIPTION:Boys Varsity Baseball at Northside (not Arkansas)
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-7fd9c40a4a9a@calendar-sync.conwaypto.org
+DTSTAMP:20270325T000000Z
+DTSTART;TZID=America/Chicago:20270325T000000
+DTEND;TZID=America/Chicago:20270325T030000
+SUMMARY:Boys Varsity Baseball at TBA
+CATEGORIES:ATHLETICS
+LOCATION:TBA
+DESCRIPTION:Boys Varsity Baseball at TBA
 END:VEVENT
 END:VCALENDAR
