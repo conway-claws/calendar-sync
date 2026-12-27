@@ -64,7 +64,7 @@ CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, Texas
 DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
  c\, December 28-30\, with 32 teams in the field. They open play against We
- iss (TX).
+ iss (TX). A link to watch live will be shared.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -237,12 +237,13 @@ UID:newsletter-06caccf045ba@calendar-sync.conwaypto.org
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Young Democrats Meeting
-CATEGORIES:ACTIVITIES
+SUMMARY:Young Democrats Spring Semester Meeting
+CATEGORIES:ACADEMICS
 LOCATION:Room 263
-DESCRIPTION:The Young Democrats meet during both lunches to discuss Spring
-  Semester events and updates around the city\, state\, nation\, and world.
-  New members welcome.
+DESCRIPTION:The Young Democrats will meet during both lunches in room 263 
+ to discuss events for the Spring Semester along with updates on events aro
+ und the city\, state\, nation\, and world at the start of 2027. New member
+ s are welcomed!
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
@@ -936,10 +937,10 @@ DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:ACT Prep virtual sessions in English\, Science\, Math\, and Re
- ading\, Monday through Thursday through February 18\, from 5:00-6:20 pm or
-  6:30-7:50 pm. $40 per subject or $150 for all four. Register at uca.edu/o
- utreach/testprep/
+DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
+ eading\, Monday through Thursday beginning February 1st until February 18t
+ h\, offered 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all 
+ four. Register at uca.edu/outreach/testprep/.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -958,8 +959,9 @@ DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Jostens Online Order Price Increase
 CATEGORIES:ACADEMICS
-DESCRIPTION:Deadline to order cap & gown and graduation items online from 
- Jostens before the price increase begins.
+DESCRIPTION:Jostens online orders only — price increase starts Monday\, 
+ February 1st. Order cap & gown before the increase. Contact: (479) 968-326
+ 9 or harrelloffice@jostens.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-40d28b30c725@calendar-sync.conwaypto.org
@@ -1089,7 +1091,8 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir tryouts\, all day.
+DESCRIPTION:All-State Choir Tryouts\, all day at Henderson State Universit
+ y.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -1350,10 +1353,10 @@ DTEND;VALUE=DATE:20270218
 SUMMARY:Arkansas Seal of Biliteracy Testing Session
 CATEGORIES:ACADEMICS
 LOCATION:Lecture Hall
-DESCRIPTION:Large testing session for students applying for the Arkansas S
- eal of Biliteracy who lack a qualifying test score. Contact Mrs. Caplan (c
- apland@conwayschools.info) or room 609 of the Annex building to reserve a 
- test.
+DESCRIPTION:Large testing session for students who want to apply for the A
+ rkansas Seal of Biliteracy but lack a qualifying test score. Email Mrs. Ca
+ plan (capland@conwayschools.info) or visit room 609 of the Annex building 
+ to reserve a test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
