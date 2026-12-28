@@ -57,14 +57,27 @@ END:VEVENT
 BEGIN:VEVENT
 UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
+DTSTART;TZID=America/Chicago:20261228T203000
+DTEND;TZID=America/Chicago:20261228T213000
+SUMMARY:Lady Cats vs. Winner of Wakeland (TX)/Huntington (LA) — Sandra M
+ eadows Classic
 CATEGORIES:ATHLETICS
-LOCATION:Duncanville\, Texas
-DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c\, December 28-30\, with 32 teams in the field. They open play against We
- iss (TX). A link to watch live will be shared.
+LOCATION:Duncanville\, TX
+DESCRIPTION:Conway Lady Cats continue play at the 76th Annual Sandra Meado
+ ws Classic after defeating Weiss (TX) 56-54\, facing the winner of Wakelan
+ d (TX)/Huntington (LA).
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-ac005d07d0d9@calendar-sync.conwaypto.org
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/Chicago:20261228T130000
+DTEND;TZID=America/Chicago:20261228T140000
+SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic vs. Weiss\, TX
+CATEGORIES:ATHLETICS
+LOCATION:Duncanville\, TX
+DESCRIPTION:The Conway Lady Cats tip off the 76th Annual Sandra Meadows Cl
+ assic against Weiss\, TX. Broadcast on Kat Country 98.9/92.5 FM with JR Ru
+ nyon & Eric King live courtside\, and streaming live via Hudl.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -97,6 +110,17 @@ LOCATION:Harber High
 DESCRIPTION:Boys Varsity Wrestling at Diamond State
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-268bb69fd212@calendar-sync.conwaypto.org
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Lady Cats Basketball at Sandra Meadows Classic
+CATEGORIES:ATHLETICS
+LOCATION:Duncanville\, TX
+DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
+ c\, held December 28-30 with a 32-team field.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-1990dd7adfed@calendar-sync.conwaypto.org
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/Chicago:20261230T000000
@@ -125,6 +149,17 @@ SUMMARY:Boys Varsity Wrestling at Diamond State
 CATEGORIES:ATHLETICS
 LOCATION:Harber High
 DESCRIPTION:Boys Varsity Wrestling at Diamond State
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-3495961c309e@calendar-sync.conwaypto.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Lady Cats Basketball at Sandra Meadows Classic
+CATEGORIES:ATHLETICS
+LOCATION:Duncanville\, TX
+DESCRIPTION:Final day of the 76th Annual Sandra Meadows Classic for the Co
+ nway Lady Cats.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-0a97f9a52496@calendar-sync.conwaypto.org

@@ -57,14 +57,27 @@ END:VEVENT
 BEGIN:VEVENT
 UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic
+DTSTART;TZID=America/Chicago:20261228T203000
+DTEND;TZID=America/Chicago:20261228T213000
+SUMMARY:Lady Cats vs. Winner of Wakeland (TX)/Huntington (LA) — Sandra M
+ eadows Classic
 CATEGORIES:ATHLETICS
-LOCATION:Duncanville\, Texas
-DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c\, December 28-30\, with 32 teams in the field. They open play against We
- iss (TX). A link to watch live will be shared.
+LOCATION:Duncanville\, TX
+DESCRIPTION:Conway Lady Cats continue play at the 76th Annual Sandra Meado
+ ws Classic after defeating Weiss (TX) 56-54\, facing the winner of Wakelan
+ d (TX)/Huntington (LA).
+END:VEVENT
+BEGIN:VEVENT
+UID:rss-ac005d07d0d9@calendar-sync.conwaypto.org
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/Chicago:20261228T130000
+DTEND;TZID=America/Chicago:20261228T140000
+SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic vs. Weiss\, TX
+CATEGORIES:ATHLETICS
+LOCATION:Duncanville\, TX
+DESCRIPTION:The Conway Lady Cats tip off the 76th Annual Sandra Meadows Cl
+ assic against Weiss\, TX. Broadcast on Kat Country 98.9/92.5 FM with JR Ru
+ nyon & Eric King live courtside\, and streaming live via Hudl.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
@@ -97,6 +110,17 @@ LOCATION:Harber High
 DESCRIPTION:Boys Varsity Wrestling at Diamond State
 END:VEVENT
 BEGIN:VEVENT
+UID:feed-268bb69fd212@calendar-sync.conwaypto.org
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Lady Cats Basketball at Sandra Meadows Classic
+CATEGORIES:ATHLETICS
+LOCATION:Duncanville\, TX
+DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
+ c\, held December 28-30 with a 32-team field.
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-1990dd7adfed@calendar-sync.conwaypto.org
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/Chicago:20261230T000000
@@ -125,6 +149,17 @@ SUMMARY:Boys Varsity Wrestling at Diamond State
 CATEGORIES:ATHLETICS
 LOCATION:Harber High
 DESCRIPTION:Boys Varsity Wrestling at Diamond State
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-3495961c309e@calendar-sync.conwaypto.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Lady Cats Basketball at Sandra Meadows Classic
+CATEGORIES:ATHLETICS
+LOCATION:Duncanville\, TX
+DESCRIPTION:Final day of the 76th Annual Sandra Meadows Classic for the Co
+ nway Lady Cats.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-f73bf39624f1@calendar-sync.conwaypto.org
@@ -220,9 +255,12 @@ UID:feed-2894d514d30e@calendar-sync.conwaypto.org
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Students Return to Class
+SUMMARY:Students Return from Holiday Break
 CATEGORIES:ACADEMICS
-DESCRIPTION:Students return to class following Holiday Break.
+LOCATION:Conway Public Schools
+DESCRIPTION:Conway Public Schools closed for Holiday Break December 21\, 2
+ 026 through January 4\, 2027. Students return to class Tuesday\, January 5
+ \, 2027.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-2a55ffcc39a7@calendar-sync.conwaypto.org
@@ -237,13 +275,12 @@ UID:newsletter-06caccf045ba@calendar-sync.conwaypto.org
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Young Democrats Spring Semester Meeting
-CATEGORIES:ACADEMICS
+SUMMARY:Young Democrats Meeting
+CATEGORIES:ACTIVITIES
 LOCATION:Room 263
-DESCRIPTION:The Young Democrats will meet during both lunches in room 263 
- to discuss events for the Spring Semester along with updates on events aro
- und the city\, state\, nation\, and world at the start of 2027. New member
- s are welcomed!
+DESCRIPTION:The Young Democrats meet during both lunches to discuss Spring
+  Semester events and updates on city\, state\, national\, and world events
+ . New members welcome.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
@@ -936,21 +973,22 @@ DTSTART;TZID=America/Chicago:20270201T170000
 DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
-LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
- eading\, Monday through Thursday beginning February 1st until February 18t
- h\, offered 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all 
- four. Register at uca.edu/outreach/testprep/.
+LOCATION:Virtual (UCA Outreach)
+DESCRIPTION:UCA Outreach and Community Engagement hosts ACT Prep Virtual S
+ essions for English\, Science\, Math\, and Reading\, Monday through Thursd
+ ay through February 18. Sessions at 5:00-6:20 pm or 6:30-7:50 pm. $40 per 
+ subject or $150 for all four. Register at uca.edu/outreach/testprep/
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Deadline: Jostens Price Increase (Cap & Gown / Graduation Orders)
+SUMMARY:Deadline: Jostens Price Increase (Online Orders Only)
 CATEGORIES:ACADEMICS
-DESCRIPTION:Online orders only — Jostens price increase begins Monday\, 
- February 1. Order cap\, gown\, and graduation items before the increase.
+DESCRIPTION:Price increase for Jostens online orders of cap & gown and gra
+ duation items begins Monday\, February 1. Order before this date to avoid 
+ the increase.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
@@ -1091,8 +1129,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir Tryouts\, all day at Henderson State Universit
- y.
+DESCRIPTION:All-State Choir tryouts\, all day.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -1354,9 +1391,9 @@ SUMMARY:Arkansas Seal of Biliteracy Testing Session
 CATEGORIES:ACADEMICS
 LOCATION:Lecture Hall
 DESCRIPTION:Large testing session for students who want to apply for the A
- rkansas Seal of Biliteracy but lack a qualifying test score. Email Mrs. Ca
- plan (capland@conwayschools.info) or visit room 609 of the Annex building 
- to reserve a test.
+ rkansas Seal of Biliteracy but are lacking a qualifying test score. Email 
+ Mrs. Caplan (capland@conwayschools.info) or visit room 609 of the Annex bu
+ ilding to reserve a test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
