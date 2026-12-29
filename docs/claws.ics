@@ -23,38 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-1cd7e5f54d66@calendar-sync.conwaypto.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T120000
-DTEND;TZID=America/Chicago:20261228T150000
-SUMMARY:Girls Varsity Basketball at Sandra Meadows Classic Sandra Meadows 
- Classic
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville High School
-DESCRIPTION:Girls Varsity Basketball at Sandra Meadows Classic Sandra Mead
- ows Classic
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-7182aa3b1d30@calendar-sync.conwaypto.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T150000
-DTEND;TZID=America/Chicago:20261228T180000
-SUMMARY:Boys Varsity Basketball at Flippin Bad Boy Mowers Tournament
-CATEGORIES:ATHLETICS
-LOCATION:Highland HS
-DESCRIPTION:Boys Varsity Basketball at Flippin Bad Boy Mowers Tournament
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-bd7a186affb9@calendar-sync.conwaypto.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T130000
-DTEND;TZID=America/Chicago:20261228T160000
-SUMMARY:Girls Varsity Basketball at Weiss\, TX
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville High School
-DESCRIPTION:Girls Varsity Basketball at Weiss\, TX
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/Chicago:20261228T203000
@@ -112,13 +80,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:feed-268bb69fd212@calendar-sync.conwaypto.org
 DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Lady Cats Basketball at Sandra Meadows Classic
+DTSTART;TZID=America/Chicago:20261229T133000
+DTEND;TZID=America/Chicago:20261229T143000
+SUMMARY:Lady Cats Basketball vs. Orange Lutheran (CA) - Sandra Meadows Cla
+ ssic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, TX
-DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c\, held December 28-30 with a 32-team field.
+DESCRIPTION:Conway Lady Cats face Orange Lutheran (CA) at the Sandra Meado
+ ws Classic. Radio coverage on Kat Country 98.9/92.5 FM with JR Runyon & Er
+ ic King\; stream live on Hudl.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-1990dd7adfed@calendar-sync.conwaypto.org
@@ -257,10 +227,9 @@ DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Students Return from Holiday Break
 CATEGORIES:ACADEMICS
-LOCATION:Conway Public Schools
-DESCRIPTION:Conway Public Schools closed for Holiday Break December 21\, 2
- 026 through January 4\, 2027. Students return to class Tuesday\, January 5
- \, 2027.
+DESCRIPTION:Conway Public Schools Holiday Break runs December 21\, 2026 th
+ rough January 4\, 2027. Students return to class Tuesday\, January 5\, 202
+ 7.
 END:VEVENT
 BEGIN:VEVENT
 UID:ical-2a55ffcc39a7@calendar-sync.conwaypto.org
@@ -275,12 +244,13 @@ UID:newsletter-06caccf045ba@calendar-sync.conwaypto.org
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Young Democrats Meeting
-CATEGORIES:ACTIVITIES
+SUMMARY:Young Democrats Spring Semester Meeting
+CATEGORIES:ACADEMICS
 LOCATION:Room 263
-DESCRIPTION:The Young Democrats meet during both lunches to discuss Spring
-  Semester events and updates on city\, state\, national\, and world events
- . New members welcome.
+DESCRIPTION:The Young Democrats will meet during both lunches in room 263 
+ to discuss events for the Spring Semester along with updates on events aro
+ und the city\, state\, nation\, and world at the start of 2027. New member
+ s are welcomed!
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
@@ -973,22 +943,22 @@ DTSTART;TZID=America/Chicago:20270201T170000
 DTEND;TZID=America/Chicago:20270201T195000
 SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
-LOCATION:Virtual (UCA Outreach)
-DESCRIPTION:UCA Outreach and Community Engagement hosts ACT Prep Virtual S
- essions for English\, Science\, Math\, and Reading\, Monday through Thursd
- ay through February 18. Sessions at 5:00-6:20 pm or 6:30-7:50 pm. $40 per 
- subject or $150 for all four. Register at uca.edu/outreach/testprep/
+LOCATION:Virtual (UCA Outreach and Community Engagement)
+DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
+ eading\, Monday through Thursday from February 1 until February 18\, offer
+ ed 5:00-6:20 pm or 6:30-7:50 pm. $40 for one subject or $150 for all four.
+  Register at uca.edu/outreach/testprep/
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Deadline: Jostens Price Increase (Online Orders Only)
+SUMMARY:Deadline: Jostens Online Order Price Increase
 CATEGORIES:ACADEMICS
-DESCRIPTION:Price increase for Jostens online orders of cap & gown and gra
- duation items begins Monday\, February 1. Order before this date to avoid 
- the increase.
+DESCRIPTION:Jostens online orders only — price increase starts Monday\, 
+ February 1st. Order cap & gown before the increase. Contact: (479) 968-326
+ 9 or harrelloffice@jostens.com
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
@@ -1129,7 +1099,7 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir tryouts\, all day.
+DESCRIPTION:All-State Choir Tryouts\, all day.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -1390,10 +1360,10 @@ DTEND;VALUE=DATE:20270218
 SUMMARY:Arkansas Seal of Biliteracy Testing Session
 CATEGORIES:ACADEMICS
 LOCATION:Lecture Hall
-DESCRIPTION:Large testing session for students who want to apply for the A
- rkansas Seal of Biliteracy but are lacking a qualifying test score. Email 
- Mrs. Caplan (capland@conwayschools.info) or visit room 609 of the Annex bu
- ilding to reserve a test.
+DESCRIPTION:Large testing session for students applying for the Arkansas S
+ eal of Biliteracy who lack a qualifying test score. Nearly any language ca
+ n be tested. Email Mrs. Caplan (capland@conwayschools.info) or visit room 
+ 609 of the Annex building to reserve a test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
@@ -1403,8 +1373,8 @@ DTEND;TZID=America/Chicago:20270218T195000
 SUMMARY:UCA ACT Prep Virtual Sessions End
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
-DESCRIPTION:Final day of the UCA ACT Prep virtual session series\, held Mo
- nday through Thursday at 5:00-6:20 pm or 6:30-7:50 pm.
+DESCRIPTION:Final day of the UCA ACT Prep Virtual Sessions series running 
+ Monday through Thursday\, 5:00-6:20 pm or 6:30-7:50 pm.
 END:VEVENT
 BEGIN:VEVENT
 UID:orchestra-faa9c22924a4@calendar-sync.conwaypto.org
@@ -2419,5 +2389,25 @@ SUMMARY:Boys Varsity Baseball at TBA
 CATEGORIES:ATHLETICS
 LOCATION:TBA
 DESCRIPTION:Boys Varsity Baseball at TBA
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-0f93fbc9a800@calendar-sync.conwaypto.org
+DTSTAMP:20270329T000000Z
+DTSTART;TZID=America/Chicago:20270329T183000
+DTEND;TZID=America/Chicago:20270329T213000
+SUMMARY:Girls JV Softball vs Newport
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls JV Softball vs Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2bc574a1a2db@calendar-sync.conwaypto.org
+DTSTAMP:20270329T000000Z
+DTSTART;TZID=America/Chicago:20270329T170000
+DTEND;TZID=America/Chicago:20270329T200000
+SUMMARY:Girls Varsity Softball vs Newport
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs Newport
 END:VEVENT
 END:VCALENDAR

@@ -23,38 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:athletics-1cd7e5f54d66@calendar-sync.conwaypto.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T120000
-DTEND;TZID=America/Chicago:20261228T150000
-SUMMARY:Girls Varsity Basketball at Sandra Meadows Classic Sandra Meadows 
- Classic
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville High School
-DESCRIPTION:Girls Varsity Basketball at Sandra Meadows Classic Sandra Mead
- ows Classic
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-7182aa3b1d30@calendar-sync.conwaypto.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T150000
-DTEND;TZID=America/Chicago:20261228T180000
-SUMMARY:Boys Varsity Basketball at Flippin Bad Boy Mowers Tournament
-CATEGORIES:ATHLETICS
-LOCATION:Highland HS
-DESCRIPTION:Boys Varsity Basketball at Flippin Bad Boy Mowers Tournament
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-bd7a186affb9@calendar-sync.conwaypto.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T130000
-DTEND;TZID=America/Chicago:20261228T160000
-SUMMARY:Girls Varsity Basketball at Weiss\, TX
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville High School
-DESCRIPTION:Girls Varsity Basketball at Weiss\, TX
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/Chicago:20261228T203000
@@ -112,13 +80,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:feed-268bb69fd212@calendar-sync.conwaypto.org
 DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Lady Cats Basketball at Sandra Meadows Classic
+DTSTART;TZID=America/Chicago:20261229T133000
+DTEND;TZID=America/Chicago:20261229T143000
+SUMMARY:Lady Cats Basketball vs. Orange Lutheran (CA) - Sandra Meadows Cla
+ ssic
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, TX
-DESCRIPTION:The Lady Cats compete in the 76th Annual Sandra Meadows Classi
- c\, held December 28-30 with a 32-team field.
+DESCRIPTION:Conway Lady Cats face Orange Lutheran (CA) at the Sandra Meado
+ ws Classic. Radio coverage on Kat Country 98.9/92.5 FM with JR Runyon & Er
+ ic King\; stream live on Hudl.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-1990dd7adfed@calendar-sync.conwaypto.org
@@ -1994,5 +1964,25 @@ SUMMARY:Boys Varsity Baseball at TBA
 CATEGORIES:ATHLETICS
 LOCATION:TBA
 DESCRIPTION:Boys Varsity Baseball at TBA
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-0f93fbc9a800@calendar-sync.conwaypto.org
+DTSTAMP:20270329T000000Z
+DTSTART;TZID=America/Chicago:20270329T183000
+DTEND;TZID=America/Chicago:20270329T213000
+SUMMARY:Girls JV Softball vs Newport
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls JV Softball vs Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2bc574a1a2db@calendar-sync.conwaypto.org
+DTSTAMP:20270329T000000Z
+DTSTART;TZID=America/Chicago:20270329T170000
+DTEND;TZID=America/Chicago:20270329T200000
+SUMMARY:Girls Varsity Softball vs Newport
+CATEGORIES:ATHLETICS
+LOCATION:Lady Cat Field
+DESCRIPTION:Girls Varsity Softball vs Newport
 END:VEVENT
 END:VCALENDAR
