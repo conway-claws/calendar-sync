@@ -23,61 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-c3e44d1ee3e0@calendar-sync.conwaypto.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T203000
-DTEND;TZID=America/Chicago:20261228T213000
-SUMMARY:Lady Cats vs. Winner of Wakeland (TX)/Huntington (LA) — Sandra M
- eadows Classic
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville\, TX
-DESCRIPTION:Conway Lady Cats continue play at the 76th Annual Sandra Meado
- ws Classic after defeating Weiss (TX) 56-54\, facing the winner of Wakelan
- d (TX)/Huntington (LA).
-END:VEVENT
-BEGIN:VEVENT
-UID:rss-ac005d07d0d9@calendar-sync.conwaypto.org
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T130000
-DTEND;TZID=America/Chicago:20261228T140000
-SUMMARY:Lady Cats at 76th Annual Sandra Meadows Classic vs. Weiss\, TX
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville\, TX
-DESCRIPTION:The Conway Lady Cats tip off the 76th Annual Sandra Meadows Cl
- assic against Weiss\, TX. Broadcast on Kat Country 98.9/92.5 FM with JR Ru
- nyon & Eric King live courtside\, and streaming live via Hudl.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-04ce273177c1@calendar-sync.conwaypto.org
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=America/Chicago:20261229T000000
-DTEND;TZID=America/Chicago:20261229T030000
-SUMMARY:Boys Varsity Basketball at TBA Bad Boy Mowers Tournament
-CATEGORIES:ATHLETICS
-LOCATION:Highland HS
-DESCRIPTION:Boys Varsity Basketball at TBA Bad Boy Mowers Tournament
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-60276ccc1922@calendar-sync.conwaypto.org
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=America/Chicago:20261229T100000
-DTEND;TZID=America/Chicago:20261229T130000
-SUMMARY:Girls Varsity Wrestling at Diamond State
-CATEGORIES:ATHLETICS
-LOCATION:Harber High
-DESCRIPTION:Girls Varsity Wrestling at Diamond State
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-79dedd666e66@calendar-sync.conwaypto.org
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=America/Chicago:20261229T100000
-DTEND;TZID=America/Chicago:20261229T130000
-SUMMARY:Boys Varsity Wrestling at Diamond State
-CATEGORIES:ATHLETICS
-LOCATION:Harber High
-DESCRIPTION:Boys Varsity Wrestling at Diamond State
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-268bb69fd212@calendar-sync.conwaypto.org
 DTSTAMP:20261229T000000Z
 DTSTART;TZID=America/Chicago:20261229T133000
@@ -93,12 +38,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:athletics-1990dd7adfed@calendar-sync.conwaypto.org
 DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Chicago:20261230T000000
-DTEND;TZID=America/Chicago:20261230T030000
-SUMMARY:Boys Varsity Basketball at TBA Bad Boy Mowers Tournament
+DTSTART;TZID=America/Chicago:20261230T111500
+DTEND;TZID=America/Chicago:20261230T141500
+SUMMARY:Boys Varsity Basketball at Osceola Bad Boy Mowers Tournament
 CATEGORIES:ATHLETICS
 LOCATION:Highland HS
-DESCRIPTION:Boys Varsity Basketball at TBA Bad Boy Mowers Tournament
+DESCRIPTION:Boys Varsity Basketball at Osceola Bad Boy Mowers Tournament
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-1ae2e13c8b91@calendar-sync.conwaypto.org
@@ -123,13 +68,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:feed-3495961c309e@calendar-sync.conwaypto.org
 DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Lady Cats Basketball at Sandra Meadows Classic
+DTSTART;TZID=America/Chicago:20261230T103000
+DTEND;TZID=America/Chicago:20261230T113000
+SUMMARY:Lady Cats vs. Duncanville\, TX — Sandra Meadows Classic Semifina
+ ls
 CATEGORIES:ATHLETICS
 LOCATION:Duncanville\, TX
-DESCRIPTION:Final day of the 76th Annual Sandra Meadows Classic for the Co
- nway Lady Cats.
+DESCRIPTION:The Conway Lady Cats\, 3-0 in tournament play\, face Duncanvil
+ le\, TX in the semifinals of the 32-team Sandra Meadows Classic with a tri
+ p to the championship on the line.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-f73bf39624f1@calendar-sync.conwaypto.org
@@ -945,8 +892,8 @@ SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
 DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
- eading\, Monday through Thursday from February 1 until February 18\, offer
- ed 5:00-6:20 pm or 6:30-7:50 pm. $40 for one subject or $150 for all four.
+ eading\, Monday through Thursday beginning February 1 through February 18\
+ , from 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all four.
   Register at uca.edu/outreach/testprep/
 END:VEVENT
 BEGIN:VEVENT
@@ -957,8 +904,8 @@ DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Jostens Online Order Price Increase
 CATEGORIES:ACADEMICS
 DESCRIPTION:Jostens online orders only — price increase starts Monday\, 
- February 1st. Order cap & gown before the increase. Contact: (479) 968-326
- 9 or harrelloffice@jostens.com
+ February 1st. Order cap and gown before the increase. Contact: (479) 968-3
+ 269 or harrelloffice@jostens.com
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
@@ -1361,9 +1308,9 @@ SUMMARY:Arkansas Seal of Biliteracy Testing Session
 CATEGORIES:ACADEMICS
 LOCATION:Lecture Hall
 DESCRIPTION:Large testing session for students applying for the Arkansas S
- eal of Biliteracy who lack a qualifying test score. Nearly any language ca
- n be tested. Email Mrs. Caplan (capland@conwayschools.info) or visit room 
- 609 of the Annex building to reserve a test.
+ eal of Biliteracy who lack a qualifying test score. Email Mrs. Caplan (cap
+ land@conwayschools.info) or visit room 609 of the Annex building to reserv
+ e a test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
@@ -2409,5 +2356,55 @@ SUMMARY:Girls Varsity Softball vs Newport
 CATEGORIES:ATHLETICS
 LOCATION:Lady Cat Field
 DESCRIPTION:Girls Varsity Softball vs Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-1aac36d00318@calendar-sync.conwaypto.org
+DTSTAMP:20270330T000000Z
+DTSTART;TZID=America/Chicago:20270330T190000
+DTEND;TZID=America/Chicago:20270330T220000
+SUMMARY:Boys Varsity Soccer vs Cabot JVG/VG/VB
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Boys Varsity Soccer vs Cabot JVG/VG/VB
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-5167bc47bd00@calendar-sync.conwaypto.org
+DTSTAMP:20270330T000000Z
+DTSTART;TZID=America/Chicago:20270330T170000
+DTEND;TZID=America/Chicago:20270330T200000
+SUMMARY:Boys JV Baseball vs Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys JV Baseball vs Jonesboro
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-a6b8104142b9@calendar-sync.conwaypto.org
+DTSTAMP:20270330T000000Z
+DTSTART;TZID=America/Chicago:20270330T160000
+DTEND;TZID=America/Chicago:20270330T190000
+SUMMARY:Girls JV Soccer vs Cabot *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls JV Soccer vs Cabot *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-d04bf4c95e18@calendar-sync.conwaypto.org
+DTSTAMP:20270330T000000Z
+DTSTART;TZID=America/Chicago:20270330T173000
+DTEND;TZID=America/Chicago:20270330T203000
+SUMMARY:Girls Varsity Soccer vs Cabot *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:John McConnell Stadium
+DESCRIPTION:Girls Varsity Soccer vs Cabot *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-e9ada2aa7258@calendar-sync.conwaypto.org
+DTSTAMP:20270330T000000Z
+DTSTART;TZID=America/Chicago:20270330T170000
+DTEND;TZID=America/Chicago:20270330T200000
+SUMMARY:Boys Varsity Baseball vs Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Conway
+DESCRIPTION:Boys Varsity Baseball vs Jonesboro
 END:VEVENT
 END:VCALENDAR
