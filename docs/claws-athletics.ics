@@ -23,49 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-268bb69fd212@calendar-sync.conwaypto.org
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=America/Chicago:20261229T133000
-DTEND;TZID=America/Chicago:20261229T143000
-SUMMARY:Lady Cats Basketball vs. Orange Lutheran (CA) - Sandra Meadows Cla
- ssic
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville\, TX
-DESCRIPTION:Conway Lady Cats face Orange Lutheran (CA) at the Sandra Meado
- ws Classic. Radio coverage on Kat Country 98.9/92.5 FM with JR Runyon & Er
- ic King\; stream live on Hudl.
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-1990dd7adfed@calendar-sync.conwaypto.org
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Chicago:20261230T111500
-DTEND;TZID=America/Chicago:20261230T141500
-SUMMARY:Boys Varsity Basketball at Osceola Bad Boy Mowers Tournament
-CATEGORIES:ATHLETICS
-LOCATION:Highland HS
-DESCRIPTION:Boys Varsity Basketball at Osceola Bad Boy Mowers Tournament
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-1ae2e13c8b91@calendar-sync.conwaypto.org
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Chicago:20261230T093000
-DTEND;TZID=America/Chicago:20261230T123000
-SUMMARY:Girls Varsity Wrestling at Diamond State
-CATEGORIES:ATHLETICS
-LOCATION:Harber High
-DESCRIPTION:Girls Varsity Wrestling at Diamond State
-END:VEVENT
-BEGIN:VEVENT
-UID:athletics-8ec237407223@calendar-sync.conwaypto.org
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Chicago:20261230T093000
-DTEND;TZID=America/Chicago:20261230T123000
-SUMMARY:Boys Varsity Wrestling at Diamond State
-CATEGORIES:ATHLETICS
-LOCATION:Harber High
-DESCRIPTION:Boys Varsity Wrestling at Diamond State
-END:VEVENT
-BEGIN:VEVENT
 UID:feed-3495961c309e@calendar-sync.conwaypto.org
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/Chicago:20261230T103000
