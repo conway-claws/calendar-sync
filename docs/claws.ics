@@ -23,30 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-3495961c309e@calendar-sync.conwaypto.org
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Chicago:20261230T103000
-DTEND;TZID=America/Chicago:20261230T113000
-SUMMARY:Lady Cats vs. Duncanville\, TX — Sandra Meadows Classic Semifina
- ls
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville\, TX
-DESCRIPTION:The Conway Lady Cats\, 3-0 in tournament play\, face Duncanvil
- le\, TX in the semifinals of the 32-team Sandra Meadows Classic with a tri
- p to the championship on the line.
-END:VEVENT
-BEGIN:VEVENT
-UID:newsletter-f73bf39624f1@calendar-sync.conwaypto.org
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Chicago:20261230T163000
-DTEND;TZID=America/Chicago:20261230T173000
-SUMMARY:ACT Prep Class - English and Reading
-CATEGORIES:ACADEMICS
-LOCATION:Room 114
-DESCRIPTION:ACT Prep Class with Mr. Johnson focusing on English and Readin
- g.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-0a97f9a52496@calendar-sync.conwaypto.org
 DTSTAMP:20270104T000000Z
 DTSTART;TZID=America/Chicago:20270104T170000
@@ -153,7 +129,8 @@ CATEGORIES:ACADEMICS
 LOCATION:Room 263
 DESCRIPTION:The Young Democrats will meet during both lunches in room 263 
  to discuss events for the Spring Semester along with updates on events aro
- und the city\, state\, nation\, and world. New members welcome.
+ und the city\, state\, nation\, and world at the start of 2027. New member
+ s are welcomed!
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-431a627bd2e6@calendar-sync.conwaypto.org
@@ -848,9 +825,9 @@ SUMMARY:UCA ACT Prep Virtual Sessions Begin
 CATEGORIES:ACADEMICS
 LOCATION:Virtual (UCA Outreach and Community Engagement)
 DESCRIPTION:ACT Prep Virtual Sessions for English\, Science\, Math\, and R
- eading\, Monday through Thursday beginning February 1st through February 1
- 8th\, 5:00-6:20 pm or 6:30-7:50 pm. $40 per subject or $150 for all four. 
- Register at uca.edu/outreach/testprep/.
+ eading beginning February 1st\, Monday through Thursday until February 18t
+ h\, at 5:00-6:20 pm or 6:30-7:50 pm. $40 for one subject or $150 for all f
+ our. Register at uca.edu/outreach/testprep/.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-a65a3485b61e@calendar-sync.conwaypto.org
@@ -860,8 +837,8 @@ DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Jostens Online Order Price Increase
 CATEGORIES:ACADEMICS
 DESCRIPTION:Jostens online orders only — price increase starts Monday\, 
- February 1st. Order cap & gown before the increase. Contact: (479) 968-326
- 9 or harrelloffice@jostens.com.
+ February 1st. Order cap and gown before the increase. Contact: (479) 968-3
+ 269 or harrelloffice@jostens.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-c1e5f9241f5c@calendar-sync.conwaypto.org
@@ -1002,7 +979,8 @@ DTEND;VALUE=DATE:20270206
 SUMMARY:All-State Choir Tryouts
 CATEGORIES:ARTS
 LOCATION:Henderson State University
-DESCRIPTION:All-State Choir tryouts\, all day.
+DESCRIPTION:All-State Choir Tryouts\, all day\, at Henderson State Univers
+ ity.
 END:VEVENT
 BEGIN:VEVENT
 UID:athletics-98e7922f52fc@calendar-sync.conwaypto.org
@@ -1263,10 +1241,10 @@ DTEND;VALUE=DATE:20270218
 SUMMARY:Arkansas Seal of Biliteracy Testing Session
 CATEGORIES:ACADEMICS
 LOCATION:Lecture Hall
-DESCRIPTION:Large testing session for students applying for the Arkansas S
- eal of Biliteracy who lack a qualifying test score. Email Mrs. Caplan (cap
- land@conwayschools.info) or visit room 609 of the Annex building to reserv
- e a test.
+DESCRIPTION:Large testing session for students who want to apply for the A
+ rkansas Seal of Biliteracy but lack a qualifying test score. Nearly any la
+ nguage can be tested. Email Mrs. Caplan (capland@conwayschools.info) or vi
+ sit room 609 of the Annex building to reserve a test.
 END:VEVENT
 BEGIN:VEVENT
 UID:newsletter-9ff6a4a66f0d@calendar-sync.conwaypto.org
@@ -2362,5 +2340,85 @@ SUMMARY:Boys Varsity Baseball vs Jonesboro
 CATEGORIES:ATHLETICS
 LOCATION:Conway
 DESCRIPTION:Boys Varsity Baseball vs Jonesboro
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-10c41c662032@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T160000
+DTEND;TZID=America/Chicago:20270401T190000
+SUMMARY:Girls JV Soccer at North Little Rock *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:North Little Rock High School
+DESCRIPTION:Girls JV Soccer at North Little Rock *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2bf8326d210b@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T153000
+DTEND;TZID=America/Chicago:20270401T183000
+SUMMARY:Coed Varsity Track and Field at Badger Relays
+CATEGORIES:ATHLETICS
+LOCATION:Beebe Track
+DESCRIPTION:Coed Varsity Track and Field at Badger Relays
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-6e388de58a5e@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T170000
+DTEND;TZID=America/Chicago:20270401T200000
+SUMMARY:Girls Varsity Softball at North Little Rock
+CATEGORIES:ATHLETICS
+LOCATION:Burns Park
+DESCRIPTION:Girls Varsity Softball at North Little Rock
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-75757215de2d@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T170000
+DTEND;TZID=America/Chicago:20270401T200000
+SUMMARY:Boys JV Baseball at Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Jonesboro
+DESCRIPTION:Boys JV Baseball at Jonesboro
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-e2895302e80b@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T190000
+DTEND;TZID=America/Chicago:20270401T220000
+SUMMARY:Boys Varsity Soccer at North Little Rock VG/VB
+CATEGORIES:ATHLETICS
+LOCATION:North Little Rock High  School
+DESCRIPTION:Boys Varsity Soccer at North Little Rock VG/VB
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-e8f2b462dbb0@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T183000
+DTEND;TZID=America/Chicago:20270401T213000
+SUMMARY:Girls JV Softball at North Little Rock
+CATEGORIES:ATHLETICS
+LOCATION:Burns Park
+DESCRIPTION:Girls JV Softball at North Little Rock
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-f789bee008f5@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T173000
+DTEND;TZID=America/Chicago:20270401T203000
+SUMMARY:Girls Varsity Soccer at NLR *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:North Little Rock High School
+DESCRIPTION:Girls Varsity Soccer at NLR *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-f8b27ef07a9d@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T170000
+DTEND;TZID=America/Chicago:20270401T200000
+SUMMARY:Boys Varsity Baseball at Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Jonesboro
+DESCRIPTION:Boys Varsity Baseball at Jonesboro
 END:VEVENT
 END:VCALENDAR

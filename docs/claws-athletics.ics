@@ -23,19 +23,6 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feed-3495961c309e@calendar-sync.conwaypto.org
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Chicago:20261230T103000
-DTEND;TZID=America/Chicago:20261230T113000
-SUMMARY:Lady Cats vs. Duncanville\, TX — Sandra Meadows Classic Semifina
- ls
-CATEGORIES:ATHLETICS
-LOCATION:Duncanville\, TX
-DESCRIPTION:The Conway Lady Cats\, 3-0 in tournament play\, face Duncanvil
- le\, TX in the semifinals of the 32-team Sandra Meadows Classic with a tri
- p to the championship on the line.
-END:VEVENT
-BEGIN:VEVENT
 UID:athletics-0a97f9a52496@calendar-sync.conwaypto.org
 DTSTAMP:20270104T000000Z
 DTSTART;TZID=America/Chicago:20270104T170000
@@ -1938,5 +1925,85 @@ SUMMARY:Boys Varsity Baseball vs Jonesboro
 CATEGORIES:ATHLETICS
 LOCATION:Conway
 DESCRIPTION:Boys Varsity Baseball vs Jonesboro
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-10c41c662032@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T160000
+DTEND;TZID=America/Chicago:20270401T190000
+SUMMARY:Girls JV Soccer at North Little Rock *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:North Little Rock High School
+DESCRIPTION:Girls JV Soccer at North Little Rock *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2bf8326d210b@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T153000
+DTEND;TZID=America/Chicago:20270401T183000
+SUMMARY:Coed Varsity Track and Field at Badger Relays
+CATEGORIES:ATHLETICS
+LOCATION:Beebe Track
+DESCRIPTION:Coed Varsity Track and Field at Badger Relays
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-6e388de58a5e@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T170000
+DTEND;TZID=America/Chicago:20270401T200000
+SUMMARY:Girls Varsity Softball at North Little Rock
+CATEGORIES:ATHLETICS
+LOCATION:Burns Park
+DESCRIPTION:Girls Varsity Softball at North Little Rock
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-75757215de2d@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T170000
+DTEND;TZID=America/Chicago:20270401T200000
+SUMMARY:Boys JV Baseball at Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Jonesboro
+DESCRIPTION:Boys JV Baseball at Jonesboro
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-e2895302e80b@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T190000
+DTEND;TZID=America/Chicago:20270401T220000
+SUMMARY:Boys Varsity Soccer at North Little Rock VG/VB
+CATEGORIES:ATHLETICS
+LOCATION:North Little Rock High  School
+DESCRIPTION:Boys Varsity Soccer at North Little Rock VG/VB
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-e8f2b462dbb0@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T183000
+DTEND;TZID=America/Chicago:20270401T213000
+SUMMARY:Girls JV Softball at North Little Rock
+CATEGORIES:ATHLETICS
+LOCATION:Burns Park
+DESCRIPTION:Girls JV Softball at North Little Rock
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-f789bee008f5@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T173000
+DTEND;TZID=America/Chicago:20270401T203000
+SUMMARY:Girls Varsity Soccer at NLR *Conference Match
+CATEGORIES:ATHLETICS
+LOCATION:North Little Rock High School
+DESCRIPTION:Girls Varsity Soccer at NLR *Conference Match
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-f8b27ef07a9d@calendar-sync.conwaypto.org
+DTSTAMP:20270401T000000Z
+DTSTART;TZID=America/Chicago:20270401T170000
+DTEND;TZID=America/Chicago:20270401T200000
+SUMMARY:Boys Varsity Baseball at Jonesboro
+CATEGORIES:ATHLETICS
+LOCATION:Jonesboro
+DESCRIPTION:Boys Varsity Baseball at Jonesboro
 END:VEVENT
 END:VCALENDAR
